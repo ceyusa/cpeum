@@ -1,341 +1,921 @@
-/* CSS específico de la CPEUM: barra lateral de contenidos, área principal,
-   pie de página y lógica de visualización de secciones/artículos. El "chrome"
-   común (cuerpo, banner y hamburguesa) vive en css/sitio.css. */
+/* CSS específico de la CPEUM: portada, índice lateral, vista de lectura de los
+   artículos y búsqueda. La paleta y el "chrome" común viven en
+   css/sitio.css. */
 
-nav.contents {
-	position: fixed;
-	left: 0;
-	top: 40px;
-	width: 280px;
-	height: calc(100vh - 40px);
-	overflow-y: auto;
-	background: #f5f5f5;
-	padding: 5px;
-	box-sizing: border-box;
-	border-right: 1px solid #ddd;
-	z-index: 100;
-}
+/* --- Estructura ---------------------------------------------------------- */
 
-nav.contents > .topic-title {
-	display: none;
-}
-
-/* Main content area — optimized for reading */
 main {
-	margin-left: 280px;
-	padding: 28px 40px;
-	flex: 1;
-	min-width: 0;
+	--columna: 68ch;
 	box-sizing: border-box;
-	scroll-behavior: smooth;
-	max-width: 80ch;
+	max-width: calc(var(--columna) + 48px);
+	margin: 0 auto;
+	padding: 40px 24px 64px;
+	font-size: calc(1.125rem * var(--escala));
+	text-wrap: pretty;
+	overflow-wrap: break-word;
 }
 
-@media (min-width: 1200px) {
-	main {
-		margin-left: 280px;
-		margin-right: auto;
-	}
+.with-toc main {
+	max-width: none;
+	margin-left: 304px;
+	padding-inline: clamp(24px, 5vw, 72px);
 }
 
-@media (min-width: 80em) {
-	main {
-		font-size: 1.1em;
-	}
+.with-toc main > :is(section, .portada, h1) {
+	max-width: var(--columna);
 }
 
-@media (prefers-reduced-motion: reduce) {
-	main {
-		scroll-behavior: auto;
-	}
+footer {
+	padding: 16px 24px;
+	border-top: 1px solid var(--linea);
+	font-family: var(--sans);
+	font-size: 0.8125rem;
+	color: var(--tinta-suave);
 }
 
-/* Style for the aside sidebar */
-aside.sidebar {
-	margin: 1em 0 0;
-	padding: 10px;
-	background-color: #f9f9f9;
-	border: 1px solid #e0e0e0;
-	border-radius: 4px;
-	font-size: 0.85em;
-	line-height: 1.3;
+main img,
+main svg {
+	max-width: 100%;
 }
 
-aside.sidebar .sidebar-title {
-	margin: 0 0 6px;
-	font-size: 1em;
-	font-weight: bold;
-	color: #222;
+h1,
+h2,
+h3,
+h4,
+h5 {
+	line-height: 1.25;
+	text-wrap: balance;
 }
 
-aside.sidebar :where(li) {
-	margin-bottom: 0;
-	padding: 6px 0;
+h1.title {
+	margin: 0 0 0.5em;
+	font-size: clamp(1.9rem, 4vw, 2.75rem);
+	line-height: 1.1;
 }
 
-aside.sidebar a time {
-	font-weight: bold;
+main h2 {
+	margin: 2.2em 0 0.8em;
+	font-size: 1.6em;
 }
 
-aside.sidebar :where(li) p.decreto {
-	margin: 4px 0 0;
-	font-size: 0.8rem;
-	line-height: 1.35;
-	color: #333;
-	overflow-wrap: anywhere;
+main h3 {
+	margin: 2em 0 0.8em;
+	font-size: 1.3em;
 }
 
-aside.sidebar a {
-	text-decoration: none;
-	color: #0066cc;
+main h4 {
+	margin: 1.8em 0 0.8em;
+	font-size: 1.12em;
 }
 
-aside.sidebar a:hover {
+a.toc-backref:hover {
 	text-decoration: underline;
 }
 
-aside.sidebar .blame-link {
-	margin: 8px 0 0;
-	font-size: 0.85em;
+/* --- Texto de los artículos ---------------------------------------------- */
+
+section.articulo {
+	margin: 3em 0;
 }
 
-/* Make sure the table of contents is readable */
-nav.contents ul {
-	padding-left: 20px;
+main .articulo-titulo {
+	margin: 0;
+	font-size: 1.4em;
 }
 
-nav.contents :where(li) {
-	margin-bottom: 5px;
+.articulo-titulo a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.articulo-titulo a:hover {
+	text-decoration: underline;
+}
+
+.articulo-meta {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 2px 18px;
+	margin: 0.3em 0 1.2em;
+	font-family: var(--sans);
+	font-size: 0.875rem;
+	line-height: 1.6;
+	color: var(--tinta-suave);
+}
+
+.copiar-cita {
+	padding: 0;
+	border: 0;
+	background: none;
+	color: var(--acento);
+	font: inherit;
+	text-decoration: underline;
+	text-underline-offset: 0.15em;
+	cursor: pointer;
+}
+
+.transitorio-titulo {
+	margin-top: 2em;
+}
+
+/* Las fracciones e incisos cuelgan de su número para poder localizarlos de
+   un vistazo. El sangrado es fijo: los números romanos más largos crecen
+   hacia el margen. */
+.with-toc section ol {
+	margin: 0.8em 0;
+	padding-left: 2.6em;
+}
+
+.with-toc section ol ol {
+	padding-left: 1.9em;
+}
+
+.with-toc section ol > li {
+	margin: 0.7em 0;
+	padding-left: 0.25em;
+}
+
+.with-toc section ol > li::marker {
+	color: var(--acento);
+	font-weight: 700;
+}
+
+.with-toc section ol > li > p {
+	margin: 0.5em 0;
+}
+
+.with-toc section ol > li > p:first-child {
+	margin-top: 0;
+}
+
+/* Sólo se muestran al elegir un artículo */
+.articulo-nav,
+aside.git-history {
+	display: none;
+}
+
+/* --- Elegir un título, un capítulo o un artículo -------------------------- */
+
+/* Se oculta todo lo que no contiene al destino ni es parte de él. Al depender
+   de :target, los enlaces directos funcionan también sin JavaScript. */
+.with-toc
+	main:has(section:target)
+	> :not(nav, section:target, section:has(:target)),
+.with-toc main section:has(:target) > section:not(:target, :has(:target)) {
+	display: none;
+}
+
+/* Deja a la vista la ruta (título y capítulo) que precede al destino */
+.with-toc section:target {
+	scroll-margin-top: 240px;
+}
+
+/* Los encabezados que contienen al destino se vuelven su ruta */
+.with-toc section:has(:target) > :is(h2, h3, h4) {
+	margin: 0 0 0.35em;
+	font-family: var(--sans);
+	font-size: 0.875rem;
+	font-weight: 400;
+	line-height: 1.45;
+	color: var(--tinta-suave);
+	text-wrap: wrap;
+}
+
+.with-toc section:target > :is(h2, h3, h4):first-child {
+	margin-top: 0;
+}
+
+.with-toc main:has(section.articulo:target) {
+	padding-top: 28px;
+}
+
+section.articulo:target {
+	margin: 1.4em 0 0;
+}
+
+section.articulo:target > .articulo-titulo {
+	font-size: 2em;
+}
+
+section.articulo:target > .articulo-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin-top: 2.5em;
+	padding-top: 1em;
+	border-top: 1px solid var(--linea);
+	font-family: var(--sans);
+	font-size: 0.9375rem;
+}
+
+.articulo-nav a {
+	display: flex;
+	align-items: center;
+	min-height: 44px;
+	text-decoration: none;
+}
+
+.articulo-nav a:hover {
+	text-decoration: underline;
+}
+
+.articulo-nav a[rel="next"] {
+	margin-left: auto;
+}
+
+/* --- Reformas del artículo ------------------------------------------------ */
+
+section.articulo:target > aside.git-history {
+	display: block;
+	margin: 3em 0 0;
+	padding: 0;
+	border: 0;
+	font-family: var(--sans);
+	font-size: 0.8125rem;
+	line-height: 1.45;
+}
+
+.git-history .sidebar-title {
+	margin: 0 0 1em;
+	font-size: 0.9375rem;
+}
+
+.git-history ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+/* Línea de tiempo: una marca por decreto */
+.git-commit {
+	position: relative;
+	margin-left: 5px;
+	padding: 0 0 1.2em 18px;
+	border-left: 1px solid var(--linea);
+}
+
+.git-commit:last-child {
+	border-color: transparent;
+}
+
+.git-commit::before {
+	content: "";
+	position: absolute;
+	top: 0.3em;
+	left: -5px;
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	background: var(--acento);
+}
+
+.git-commit a {
+	font-weight: 600;
+	text-decoration: none;
+}
+
+.git-commit a:hover {
+	text-decoration: underline;
+}
+
+.git-commit .decreto {
+	display: -webkit-box;
+	margin: 2px 0 0;
+	overflow: hidden;
+	color: var(--tinta-suave);
+	-webkit-box-orient: vertical;
+	-webkit-line-clamp: 4;
+	line-clamp: 4;
+}
+
+/* Con espacio suficiente, las reformas acompañan al texto */
+@media screen and (min-width: 78em) {
+	.with-toc main:has(section.articulo:target) > section,
+	.with-toc main > section.articulo:target {
+		max-width: calc(var(--columna) + 320px);
+	}
+
+	section.articulo:target {
+		display: grid;
+		grid-template-columns: minmax(0, var(--columna)) 250px;
+		grid-template-rows: auto auto auto 1fr;
+		column-gap: clamp(32px, 4vw, 70px);
+	}
+
+	section.articulo:target > * {
+		grid-column: 1;
+	}
+
+	section.articulo:target > aside.git-history {
+		position: sticky;
+		top: calc(var(--banner) + 24px);
+		grid-column: 2;
+		grid-row: 3 / span 2;
+		align-self: start;
+		max-height: calc(100vh - var(--banner) - 48px);
+		margin: 0;
+		overflow-y: auto;
+	}
+}
+
+/* --- Índice lateral -------------------------------------------------------- */
+
+nav.contents {
+	position: fixed;
+	top: var(--banner);
+	bottom: 0;
+	left: 0;
+	width: 304px;
+	box-sizing: border-box;
+	padding: 12px 16px 32px;
+	overflow-y: auto;
+	overscroll-behavior: contain;
+	background: var(--fondo-suave);
+	border-right: 1px solid var(--linea);
+	font-family: var(--sans);
+	font-size: 0.875rem;
+	line-height: 1.4;
+	z-index: 100;
+}
+
+nav.contents p {
+	margin: 0;
 }
 
 nav.contents a {
+	color: inherit;
 	text-decoration: none;
-	color: #333;
+}
+
+.toc-suelto a,
+.toc-todo a,
+.toc-capitulo a {
 	display: block;
-	padding: 2px 5px;
+	padding: 7px 8px;
+	border-radius: 4px;
 }
 
 nav.contents a:hover {
-	background: #e0e0e0;
+	background: var(--acento-suave);
 }
 
-/* Footer */
-footer {
-	margin-left: 280px;
-	padding: 20px 40px;
+nav.contents a[aria-current] {
+	background: var(--acento);
+	color: var(--fondo);
+}
+
+.toc-sitio {
+	display: none;
+}
+
+.toc-escala {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	margin-bottom: 8px;
+	padding: 0 0 10px 8px;
+	border-bottom: 1px solid var(--linea);
+	color: var(--tinta-suave);
+}
+
+.toc-escala span {
+	margin-right: auto;
+}
+
+.toc-escala button {
+	min-width: 40px;
+	height: 34px;
+	border: 1px solid var(--linea);
+	border-radius: 4px;
+	background: var(--fondo);
+	color: var(--tinta);
+	font: inherit;
+	cursor: pointer;
+}
+
+.toc-escala button:disabled {
+	opacity: 0.45;
+	cursor: default;
+}
+
+.toc-grupo {
+	border-top: 1px solid var(--linea);
+}
+
+.toc-suelto + .toc-grupo {
+	margin-top: 8px;
+}
+
+.toc-grupo[open] {
+	padding-bottom: 12px;
+}
+
+.toc-grupo summary {
+	position: relative;
+	padding: 10px 24px 10px 8px;
+	font-weight: 600;
+	list-style: none;
+	cursor: pointer;
+}
+
+.toc-grupo summary::-webkit-details-marker {
+	display: none;
+}
+
+.toc-grupo summary::after {
+	content: "";
+	position: absolute;
+	top: 15px;
+	right: 8px;
+	width: 6px;
+	height: 6px;
+	border: solid var(--tinta-suave);
+	border-width: 0 1.5px 1.5px 0;
+	transform: rotate(45deg);
+}
+
+.toc-grupo[open] summary::after {
+	transform: rotate(225deg);
+}
+
+.toc-grupo summary:hover {
+	color: var(--acento);
+}
+
+.toc-grupo small {
+	display: block;
+	font-size: 0.8125rem;
+	font-weight: 400;
+	color: var(--tinta-suave);
+}
+
+.toc-capitulo {
+	color: var(--tinta-suave);
+}
+
+p.toc-capitulo:not(:has(a)) {
+	padding: 7px 8px;
+}
+
+nav.contents .toc-rejilla {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+	gap: 4px;
+	margin: 4px 0 8px;
+	padding: 0 8px;
+	list-style: none;
+}
+
+.toc-rejilla a {
+	display: grid;
+	place-items: center;
+	height: 36px;
+	border-radius: 4px;
+	background: var(--fondo);
+	box-shadow: inset 0 0 0 1px var(--linea);
+	font-variant-numeric: tabular-nums;
+}
+
+/* --- Portada --------------------------------------------------------------- */
+
+.portada {
+	margin-bottom: 4em;
+}
+
+.portada-resumen {
+	margin: 0 0 1.5em;
+	font-family: var(--sans);
+	font-size: 0.9375rem;
+	color: var(--tinta-suave);
+}
+
+.portada-busqueda {
+	width: 100%;
+	min-height: 52px;
+	padding: 8px 16px;
+	border: 1px solid var(--tinta-suave);
+	border-radius: 6px;
+	background: var(--fondo);
+	color: var(--tinta-suave);
+	font: 1rem var(--sans);
+	text-align: left;
+	cursor: text;
+}
+
+.portada-busqueda:hover {
+	border-color: var(--acento);
+}
+
+main .mapa-titulo {
+	margin: 1.8em 0 0.4em;
+	font-size: 1.4em;
+}
+
+.portada {
+	--nivel-0: var(--fondo);
+	--nivel-1: #dce8f4;
+	--nivel-2: #b3cde7;
+	--nivel-3: #7faad5;
+	--nivel-4: #34699f;
+	--nivel-5: #123a68;
+	--sobre-claro: #14233a;
+	--sobre-intenso: #ffffff;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+	.portada {
+		--nivel-1: #22303f;
+		--nivel-2: #2b4560;
+		--nivel-3: #37618c;
+		--nivel-4: #86b3e2;
+		--nivel-5: #d3e6fa;
+		--sobre-claro: #e8edf3;
+		--sobre-intenso: #10202f;
+	}
+}
+
+.nivel-0,
+.paso-0::before {
+	background: var(--nivel-0);
+	box-shadow: inset 0 0 0 1px var(--linea);
+}
+
+.nivel-1,
+.paso-1::before {
+	background: var(--nivel-1);
+}
+
+.nivel-2,
+.paso-2::before {
+	background: var(--nivel-2);
+}
+
+.nivel-3,
+.paso-3::before {
+	background: var(--nivel-3);
+}
+
+.nivel-4,
+.paso-4::before {
+	background: var(--nivel-4);
+}
+
+.nivel-5,
+.paso-5::before {
+	background: var(--nivel-5);
+}
+
+.mapa,
+.mapa-leyenda {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	font-family: var(--sans);
+}
+
+.mapa-leyenda {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px 16px;
+	font-size: 0.8125rem;
+	color: var(--tinta-suave);
+}
+
+.mapa-leyenda li {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+}
+
+.mapa-leyenda li::before {
+	content: "";
+	width: 16px;
+	height: 16px;
+	border-radius: 3px;
+}
+
+.mapa-seccion {
+	margin: 1.5em 0 0.5em;
+	font-family: var(--sans);
+	font-size: 0.875rem;
+	line-height: 1.4;
+}
+
+.mapa-seccion a {
+	color: var(--tinta);
+	text-decoration: none;
+}
+
+.mapa-seccion a:hover {
+	text-decoration: underline;
+}
+
+.mapa {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(44px, 1fr));
+	gap: 4px;
+}
+
+.mapa a {
+	display: grid;
+	place-items: center;
+	height: 44px;
+	border-radius: 4px;
+	color: var(--sobre-claro);
+	font-size: 0.875rem;
+	font-variant-numeric: tabular-nums;
+	text-decoration: none;
+}
+
+.mapa .nivel-0 {
+	color: var(--tinta);
+}
+
+.mapa :is(.nivel-4, .nivel-5) {
+	color: var(--sobre-intenso);
+}
+
+.mapa a:hover {
+	outline: 2px solid var(--tinta);
+	outline-offset: 1px;
+}
+
+/* --- Búsqueda -------------------------------------------------------------- */
+
+.banner-busqueda {
+	width: 44px;
+	height: 44px;
+	margin-left: 8px;
+	padding: 0;
+	border: 1px solid var(--linea);
+	border-radius: 6px;
+	background: var(--fondo-suave);
+	color: var(--tinta);
+	font: inherit;
+	font-size: 1.125rem;
+	line-height: 1;
+	cursor: pointer;
+}
+
+.banner-busqueda:hover {
+	border-color: var(--acento);
+}
+
+dialog.busqueda {
+	width: min(680px, calc(100vw - 32px));
+	max-height: min(720px, calc(100dvh - 96px));
+	margin: 72px auto auto;
+	padding: 0;
+	border: 1px solid var(--linea);
+	border-radius: 8px;
+	background: var(--fondo);
+	color: var(--tinta);
+	font-family: var(--sans);
+	font-size: 0.9375rem;
+	line-height: 1.5;
+}
+
+dialog.busqueda[open] {
+	display: flex;
+	flex-direction: column;
+}
+
+dialog.busqueda::backdrop {
+	background: rgb(10 14 20 / 0.5);
+}
+
+.busqueda form {
+	display: flex;
+	gap: 8px;
+	padding: 16px;
+}
+
+.busqueda input {
+	flex: 1;
+	min-width: 0;
+	height: 44px;
 	box-sizing: border-box;
+	padding: 0 12px;
+	border: 1px solid var(--tinta-suave);
+	border-radius: 6px;
+	background: var(--fondo);
+	color: inherit;
+	font: 1rem var(--sans);
 }
 
-/* Mobile responsive styles */
-@media (max-width: 768px) {
+.busqueda form button {
+	padding: 0 12px;
+	border: 0;
+	background: none;
+	color: var(--acento);
+	font: inherit;
+	cursor: pointer;
+}
+
+.busqueda .busqueda-estado {
+	margin: 0;
+	padding: 0 16px 12px;
+	font-size: 0.8125rem;
+	color: var(--tinta-suave);
+}
+
+.busqueda-estado:empty {
+	display: none;
+}
+
+.busqueda-resultados {
+	margin: 0;
+	padding: 0;
+	overflow-y: auto;
+	list-style: none;
+}
+
+.busqueda-resultados a {
+	display: block;
+	padding: 12px 16px;
+	border-top: 1px solid var(--linea);
+	color: inherit;
+	text-decoration: none;
+}
+
+.busqueda-resultados a:is(:hover, :focus-visible) {
+	background: var(--acento-suave);
+	outline-offset: -2px;
+}
+
+.busqueda-resultados strong {
+	display: block;
+	color: var(--acento);
+}
+
+.busqueda mark {
+	background: var(--marca);
+	color: inherit;
+}
+
+::highlight(busqueda) {
+	background-color: var(--marca);
+}
+
+/* --- Pantallas angostas ---------------------------------------------------- */
+
+@media (max-width: 56em) {
+	.with-toc main {
+		margin-left: 0;
+		padding: 28px 20px 48px;
+	}
+
+	.with-toc main > :is(section, .portada, h1) {
+		margin-inline: auto;
+	}
+
 	nav.contents {
 		display: none;
-		position: fixed;
-		left: 0;
-		top: 40px;
 		width: 100%;
-		height: calc(100vh - 40px);
-		max-height: calc(100vh - 40px);
-		margin-bottom: 0;
-		border-right: none;
-		border-bottom: 1px solid #ddd;
-		box-sizing: border-box;
-		z-index: 150;
-		overflow-y: auto;
-		padding: 12px 16px;
-		box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+		border-right: 0;
+	}
+
+	body.menu-open {
+		overflow: hidden;
 	}
 
 	body.menu-open nav.contents {
 		display: block;
 	}
 
-	main {
-		margin-left: 0;
-		padding: 24px 16px;
-		max-width: none;
+	nav.contents .toc-rejilla {
+		grid-template-columns: repeat(auto-fill, minmax(48px, 1fr));
 	}
 
-	footer {
+	.toc-rejilla a,
+	.toc-escala button {
+		height: 44px;
+	}
+
+	.banner-busqueda {
 		margin-left: 0;
-		padding: 16px;
 	}
 }
 
-/* Estado por defecto: todos los títulos visibles */
-main > section {
-	display: block;
-}
-
-/* Always show sections in the "Acerca de" page */
-main#acerca-de > section {
-	display: block;
-}
-
-/* Always show sections in the "Estadísticas" page */
-main#estadisticas > section {
-	display: block;
-}
-
-/* Show the targeted section */
-main > section:target,
-main > section:target ~ section:target {
-	display: block;
-}
-
-/* When the target is nested (capítulo, sección o articulo), also reveal
-   the <section> ancestor that groups it, or its content stays hidden below
-   `main > section { display: none }`. This keeps any título readable when
-   navigating straight to one of its inner entries. */
-main > section:has(:target) {
-	display: block;
-}
-
-/* When a título is targeted (or holds a nested target), hide the sibling
-   títulos so only the relevant block remains visible (isolates selección). */
-main:has(> section:target, > section:has(:target))
-	> section:not(:target):not(:has(:target)) {
-	display: none;
-}
-
-/* Ensure the table of contents section is always visible */
-#constitucion-politica-de-los-estados-unidos-mexicanos-que-reforma-la-de-5-de-febrero-de-1857 {
-	display: block;
-}
-
-/* When no specific article is targeted, show all articles */
-main:not(:has(section:is(.articulo, [id^="articulos-transitorios"]):target))
-	section:is(.articulo, [id^="articulos-transitorios"]) {
-	display: block;
-	padding-bottom: 1em;
-	margin-bottom: 1em;
-	border-bottom: thin solid;
-}
-
-/* Show all articles when none are targeted */
-section.articulo,
-section[id^="articulos-transitorios"] {
-	display: none;
-}
-
-/* When an article is targeted, show it and hide others */
-section:is(.articulo, [id^="articulos-transitorios"]):target {
-	display: block;
-}
-
-/* Print styles — compactar para ahorrar hojas */
-@media print {
-	/* Ocultar sidebar */
-	nav.contents {
+@media (max-width: 30em) {
+	/* Con el botón de búsqueda los enlaces ya no caben en el banner y pasan al
+	   menú. Sin JavaScript no hay botón ni menú, y se quedan donde estaban. */
+	#top-banner:has(.banner-busqueda) .banner-links {
 		display: none;
 	}
 
-	/* Mostrar todos los artículos */
-	main > section {
-		display: block;
+	.banner-busqueda {
+		margin-left: auto;
 	}
 
-	section.articulo,
-	section[id^="articulos-transitorios"] {
-		display: block;
-		padding-bottom: 0.25em;
-		margin-bottom: 0.25em;
-		border-bottom: none;
+	nav.contents .toc-sitio {
+		display: flex;
+		flex-wrap: wrap;
+		margin-bottom: 8px;
+		padding-bottom: 8px;
+		border-bottom: 1px solid var(--linea);
 	}
 
-	/* Compactar layout */
+	.toc-sitio a {
+		padding-block: 12px;
+	}
+
+	main p {
+		hyphens: auto;
+		hyphenate-limit-chars: 8 4 4;
+	}
+
+	main {
+		font-size: calc(1.0625rem * var(--escala));
+	}
+
+	.with-toc section ol {
+		padding-left: 2em;
+	}
+
+	.with-toc section ol ol {
+		padding-left: 1.4em;
+	}
+}
+
+@media (min-width: 56.01em) {
+	.with-toc footer {
+		margin-left: 304px;
+	}
+}
+
+/* --- Impresión: compacta, para ahorrar hojas ------------------------------- */
+
+/* Se imprime lo que está a la vista: toda la Constitución, o bien el título o
+   el artículo elegido. */
+@media print {
+	nav.contents,
+	.portada,
+	.articulo-meta,
+	section.articulo:target > :is(.articulo-nav, aside.git-history),
+	dialog.busqueda {
+		display: none;
+	}
+
 	body {
 		font-size: 8pt;
 		line-height: 1.35;
 		color: #000;
 		background: #fff;
-		display: block;
 	}
 
-	main {
-		margin-left: 0;
+	main,
+	.with-toc main {
+		max-width: none;
+		margin: 0;
 		padding: 0;
+		font-size: inherit;
+	}
+
+	.with-toc main > :is(section, h1) {
 		max-width: none;
 	}
 
-	footer {
-		margin-left: 0;
+	.with-toc footer {
+		margin: 0;
 		padding: 4pt 0;
 	}
 
-	/* Reducir espaciado vertical */
-	p {
-		margin: 0.15em 0;
+	section.articulo,
+	section.articulo:target {
+		margin: 0 0 0.6em;
 	}
 
-	h1,
-	h2,
-	h3,
-	h4 {
-		margin: 0.3em 0 0.1em;
-		page-break-after: avoid;
-	}
-
-	h1 {
-		font-size: 1.3em;
-	}
-	h2 {
-		font-size: 1.15em;
-	}
-	h3 {
-		font-size: 1.05em;
-	}
-	h4 {
-		font-size: 1em;
-	}
-
-	/* Evitar viudas y huérfanas */
 	p,
-	li,
-	blockquote,
-	pre {
+	.with-toc section ol,
+	.with-toc section ol > li,
+	.with-toc section ol > li > p {
+		margin: 0.15em 0;
 		orphans: 2;
 		widows: 2;
 	}
 
-	/* Evitar saltos de página dentro de artículos */
-	section.articulo,
-	section[id^="articulos-transitorios"] {
-		page-break-inside: avoid;
+	main :is(h1, h2, h3, h4, h5),
+	main .articulo-titulo,
+	section.articulo:target > .articulo-titulo {
+		margin: 0.3em 0 0.1em;
+		font-size: 1.1em;
+		break-after: avoid;
 	}
 
-	/* Mostrar URLs de enlaces */
-	a[href^="http"]:after {
+	main h1.title {
+		font-size: 1.4em;
+	}
+
+	.with-toc section ol > li::marker,
+	a {
+		color: inherit;
+	}
+
+	a[href^="http"]::after {
 		content: " (" attr(href) ")";
 		font-size: 0.7em;
 		font-weight: normal;
 	}
-
-	/* Ocultar elementos decorativos */
-	header,
-	.backrefs,
-	.header,
-	aside.sidebar {
-		display: none;
-	}
-
-	/* Footer compacto */
-	footer p {
-		font-size: 0.8em;
-		text-align: center;
-	}
-}
-
-aside.sidebar ul {
-	margin: 0;
-	padding: 0;
-	list-style: none;
-}
-
-aside.sidebar ul > li {
-	border-bottom: thin solid #e0e0e0;
-}
-
-aside.sidebar ul > li:last-child {
-	border-bottom: none;
 }
