@@ -23,6 +23,20 @@ historial de *commits* del repositorio por medio del script
 .. _scripts/generar_graficos.py:
    https://github.com/ceyusa/cpeum/blob/main/scripts/generar_graficos.py
 
+Extensión de la Constitución por presidencia
+--------------------------------------------
+
+La siguiente gráfica muestra cuántas palabras sumaban los artículos de
+la Constitución al término de cada presidencia, en orden cronológico y a
+partir del texto original de 1917. En la presidencia en curso se toma la
+reforma más reciente. Sólo aparecen las presidencias con reformas
+registradas. El conteo es aproximado y no incluye los artículos
+transitorios.
+
+.. imagen:: graficos/palabras_por_presidente.svg
+   :align: center
+   :alt: Número de palabras de la Constitución al término de cada presidencia
+
 Reformas por presidencia
 ------------------------
 
