@@ -17,8 +17,10 @@ import re
 import subprocess
 from datetime import date
 from functools import cache
+from html import escape
 from pathlib import Path
 
+import lectura
 from chevron import render
 from decreto_index import Indice, construir_indice, leer_decretos, numero_decreto
 from docutils import nodes
@@ -52,6 +54,9 @@ _BANNER_TEMPLATE = (_TEMPLATES_DIR / "banner.mustache").read_text(encoding="utf-
 _HEAD_META_TEMPLATE = (_TEMPLATES_DIR / "head_meta.mustache").read_text(
     encoding="utf-8"
 )
+
+# Comportamiento de la vista de lectura; se incrusta al final de cada página.
+_LECTOR_JS = (REPO_ROOT / "scripts" / "lector.js").read_text(encoding="utf-8")
 
 # Nombres de los meses en español, en minúsculas.
 MESES = (
@@ -93,10 +98,15 @@ def _commit_li(commit: dict[str, str], article: str | None, indice: Indice) -> s
             f'href="{GITHUB_URL}/commit/{commit["hash"]}"'
         )
     time_attr = f' datetime="{commit["iso"]}"' if commit["iso"] else ""
+    decreto = escape(commit["decreto"].strip())
+    materia = lectura.materia(commit["decreto"].strip())
+    # La materia identifica a la reforma mucho mejor que el título completo,
+    # casi idéntico entre decretos; éste queda a la mano como descripción.
+    resumen = escape(materia) if materia else decreto
     return (
         f'<li class="git-commit"><a {enlace}>'
         f"<time{time_attr}>{commit['pub_date']}</time></a>"
-        f'<p class="decreto">{commit["decreto"].strip()}</p></li>\n'
+        f'<p class="decreto" title="{decreto}">{resumen}</p></li>\n'
     )
 
 
@@ -321,15 +331,55 @@ def pub_date_to_iso(pub_date: str) -> str | None:
 class CustomHTMLTranslator(HTMLTranslator):
     """Custom HTML translator with git-history sidebar support."""
 
+    _contiguos: dict[str, str]
+
     def visit_section(self, node: nodes.section) -> None:
         """Render sections as HTML5 <section> tags."""
         self.section_level += 1
         self.body.append(self.starttag(node, "section"))
 
-    def depart_section(self, _: nodes.section) -> None:
+    def depart_section(self, node: nodes.section) -> None:
         """Close the <section> tag."""
+        if lectura.es_articulo(node):
+            self.body.append(self._contiguos[node["ids"][0]])
         self.section_level -= 1
         self.body.append("</section>\n")
+
+    def visit_topic(self, node: nodes.topic) -> None:
+        """Replace the generated table of contents with the reading index."""
+        if "contents" not in node["classes"]:
+            super().visit_topic(node)
+            return
+        self.body_prefix[0] = '</head>\n<body class="with-toc">\n'
+        self.body.append(lectura.indice(node.document))
+        raise nodes.SkipNode
+
+    def visit_paragraph(self, node: nodes.paragraph) -> None:
+        """Render the first paragraph of an article as its heading."""
+        if "articulo-titulo" not in node:
+            super().visit_paragraph(node)
+            return
+        article = node.parent["ids"][0]
+        # Las secciones de nivel n llevan un encabezado <h(n+1)>.
+        tag = f"h{min(self.section_level + 1, 6)}"
+        self.body.append(
+            f'<{tag} class="articulo-titulo"><a href="#{article}">'
+            f"{escape(node.astext())}</a></{tag}>\n"
+            f"{self._article_meta(article, lectura.historial(node.parent))}"
+        )
+        raise nodes.SkipNode
+
+    @staticmethod
+    def _article_meta(article: str, commits: list[dict[str, str]]) -> str:
+        """Summarize the reforms of an article below its heading."""
+        if not commits:
+            return '<p class="articulo-meta"><span>Sin reformas</span></p>\n'
+        total = lectura.contar(len(commits), "reforma", "reformas")
+        return (
+            f'<p class="articulo-meta"><a href="#{article}">{total}</a> '
+            f"<span>Última: {commits[0]['pub_date']}</span> "
+            f'<a href="blame/{article}.html">Trazabilidad por párrafo</a></p>\n'
+        )
 
     @staticmethod
     def _is_git_history(node: nodes.container) -> bool:
@@ -362,12 +412,6 @@ class CustomHTMLTranslator(HTMLTranslator):
             self.body.append("<ul>\n")
             self.body.extend(_commit_li(commit, article, indice) for commit in commits)
             self.body.append("</ul>\n")
-        if article:
-            self.body.append(
-                '<p class="blame-link">'
-                f'<a href="blame/{article}.html">'
-                "Trazabilidad por párrafo ↗</a></p>\n"
-            )
 
     def depart_container(self, node: nodes.container) -> None:
         """Close the git-history aside or delegate to parent."""
@@ -377,8 +421,17 @@ class CustomHTMLTranslator(HTMLTranslator):
             HTMLTranslator.depart_container(self, node)
 
     def visit_document(self, node) -> None:
-        """Add a fixed top banner right after <body>."""
+        """Prepare the reading view and add a fixed top banner after <body>."""
         super().visit_document(node)
+        articles = lectura.articulos_de(node)
+        self._contiguos = {
+            current.ident: lectura.navegacion(previous, following)
+            for previous, current, following in zip(
+                [None, *articles], articles, [*articles[1:], None], strict=False
+            )
+        }
+        if articles:
+            lectura.preparar(node)
         self.body_prefix.append(
             render(
                 _BANNER_TEMPLATE,
@@ -394,38 +447,18 @@ class CustomHTMLTranslator(HTMLTranslator):
 
     def depart_document(self, node) -> None:
         """Inject site header, metadata, and translate footer to Spanish."""
+        if self._contiguos:
+            try:
+                total = len(leer_decretos(_DECRETOS_JSON))
+            except (OSError, ValueError):
+                total = 0
+            self.body.insert(0, lectura.portada(node, total))
         super().depart_document(node)
         # Translate footer
         self.body_suffix = [
             line.replace("Generated on:", "Generado el") for line in self.body_suffix
         ]
-        # Add responsive hamburger menu script
-        script = (
-            "<script>\n"
-            "(function () {\n"
-            "  var toggle = document.getElementById('menu-toggle');\n"
-            "  var contents = document.querySelector('nav.contents');\n"
-            "  if (!toggle || !contents) { return; }\n"
-            "  function setOpen(open) {\n"
-            "    document.body.classList.toggle('menu-open', open);\n"
-            "    toggle.setAttribute('aria-expanded', open);\n"
-            "    toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');\n"
-            "  }\n"
-            "  toggle.addEventListener('click', function () {\n"
-            "    setOpen(!document.body.classList.contains('menu-open'));\n"
-            "  });\n"
-            "  contents.addEventListener('click', function (e) {\n"
-            "    if (e.target.closest('a')) { setOpen(false); }\n"
-            "  });\n"
-            "  document.addEventListener('keydown', function (e) {\n"
-            "    if (e.key === 'Escape') { setOpen(false); }\n"
-            "  });\n"
-            "  window.addEventListener('resize', function () {\n"
-            "    if (window.innerWidth > 768) { setOpen(false); }\n"
-            "  });\n"
-            "})();\n"
-            "</script>\n"
-        )
+        script = f"<script>\n{_LECTOR_JS}</script>\n"
         # Insert before the closing </body></html> tags so the script stays
         # inside the document body.
         for index, line in enumerate(self.body_suffix):

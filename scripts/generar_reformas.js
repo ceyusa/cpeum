@@ -441,6 +441,7 @@ function buildDiff(parentHash, commitHash, rstFile) {
 		drawFileList: false,
 		matching: "none",
 		outputFormat: "line",
+		colorScheme: "auto",
 		diffStyle: "word",
 		fileContentToggle: false,
 	});

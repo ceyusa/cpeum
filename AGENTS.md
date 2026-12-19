@@ -61,6 +61,16 @@ por párrafo de cada artículo y las gráficas estadísticas). El CI en
   uv run scripts/rst2html5.py CPEUM/estadisticas.rst html/estadisticas.html
   ```
 
+  La página principal se apoya en dos archivos más:
+
+  - `scripts/lectura.py`: genera la portada (con el mapa de reformas por
+    artículo), el índice lateral y la navegación entre artículos.
+  - `scripts/lector.js`: se ejecuta en el navegador, incrustado en la
+    página. Agrega la búsqueda, la copia de citas, el tamaño del texto y
+    los atajos (`/`, `←` y `→`). Sin JavaScript el sitio se puede leer
+    igual: el artículo elegido se aísla con `:target` en
+    `css/cpeum.css`.
+
 - `scripts/generar_reformas.js`: es un script en JavaScript que, usando
   el paquete [`diff2html`](https://www.npmjs.com/package/diff2html),
   genera una página HTML con el diff de cada reforma constitucional

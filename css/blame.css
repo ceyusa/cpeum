@@ -5,14 +5,14 @@
 body.blame {
 	max-width: 115ch;
 	margin: 0 auto;
-	padding: 40px 1.5em 1.5em;
+	padding: calc(var(--banner) + 24px) 1.5em 1.5em;
 	display: block;
 	min-height: auto;
 }
 
 h1 {
 	font-size: 1.35em;
-	border-bottom: 2px solid #333;
+	border-bottom: 2px solid var(--linea);
 	padding-bottom: 0.3em;
 	margin-bottom: 0.4em;
 }
@@ -23,7 +23,7 @@ h2 {
 }
 
 a {
-	color: #0066cc;
+	color: var(--acento);
 }
 
 .blame-nav {
@@ -44,7 +44,7 @@ a {
 }
 
 .blame-intro {
-	color: #444;
+	color: var(--tinta-suave);
 	font-size: 0.95em;
 	margin: 0.5em 0 1.5em;
 }
@@ -54,7 +54,7 @@ a {
 }
 
 .blame-tabla {
-	border: 1px solid #e1e5ea;
+	border: 1px solid var(--linea);
 	border-radius: 4px;
 	overflow: hidden;
 }
@@ -62,7 +62,7 @@ a {
 .blame-bloque {
 	display: grid;
 	grid-template-columns: 10.5em minmax(0, 1fr);
-	border-top: 1px solid #e8ebef;
+	border-top: 1px solid var(--linea);
 }
 
 .blame-bloque:first-child {
@@ -75,7 +75,7 @@ a {
 	align-items: flex-start;
 	gap: 0.15em;
 	padding: 0.3em 0.5em;
-	background: #f6f8fa;
+	background: var(--fondo-suave);
 	border-left: 4px solid var(--blame-color, #888);
 	font-size: 0.72em;
 	line-height: 1.35;
@@ -98,7 +98,7 @@ a {
 }
 
 .blame-fecha {
-	color: #666;
+	color: var(--tinta-suave);
 	font-size: 0.95em;
 }
 
@@ -115,13 +115,13 @@ a {
 }
 
 .blame-linea:hover {
-	background: #fffbe6;
+	background: var(--acento-suave);
 }
 
 .blame-num {
 	flex: 0 0 2.8em;
 	text-align: right;
-	color: #999;
+	color: var(--tinta-suave);
 	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 	font-size: 0.7em;
 	user-select: none;
@@ -165,16 +165,16 @@ a {
 }
 
 .blame-nota {
-	color: #555;
+	color: var(--tinta-suave);
 	font-size: 0.85em;
 	margin-top: 2em;
-	border-top: 1px solid #ddd;
+	border-top: 1px solid var(--linea);
 	padding-top: 0.75em;
 }
 
 @media (max-width: 600px) {
 	body.blame {
-		padding: 40px 0.75em 1.5em;
+		padding: calc(var(--banner) + 24px) 0.75em 1.5em;
 	}
 
 	/* En pantallas angostas la columna del decreto apila el texto en una

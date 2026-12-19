@@ -6,7 +6,7 @@
 
 h1 {
 	font-size: 1.3em;
-	border-bottom: 2px solid #333;
+	border-bottom: 2px solid var(--linea);
 	padding-bottom: 0.3em;
 }
 h2 {
@@ -19,7 +19,7 @@ h2 {
 body.decretos {
 	max-width: 100ch;
 	margin: 0 auto;
-	padding: 40px 1.5em 1.5em;
+	padding: calc(var(--banner) + 24px) 1.5em 1.5em;
 	line-height: 1.8;
 	font-size: 1.05em;
 	display: block;
@@ -34,14 +34,14 @@ body.decretos {
 	font-size: 0.9em;
 }
 .reforma-nav a {
-	color: #0066cc;
+	color: var(--acento);
 	text-decoration: none;
 }
 .reforma-nav a:hover {
 	text-decoration: underline;
 }
 .reforma-nav .nav-disabled {
-	color: #999;
+	color: var(--tinta-suave);
 }
 .reforma-nav .nav-prev {
 	max-width: 45%;
@@ -53,17 +53,17 @@ body.decretos {
 	text-align: right;
 }
 .commit-meta {
-	color: #666;
+	color: var(--tinta-suave);
 	font-size: 0.9em;
 	margin-bottom: 0.5em;
 }
 .reforma-numero {
-	color: #0066cc;
+	color: var(--acento);
 	font-size: 0.85em;
 	margin: 0.1em 0 0.5em;
 }
 .commit-meta a {
-	color: #0066cc;
+	color: var(--acento);
 	text-decoration: none;
 }
 .commit-meta a:hover {
@@ -71,17 +71,18 @@ body.decretos {
 }
 .commit-body {
 	white-space: pre-wrap;
+	overflow-wrap: anywhere;
 	font-size: 0.9em;
 	margin: 0.5em 0 1.5em 0;
 	padding: 0.75em 1em;
-	background: #f9f9f9;
-	border-left: 3px solid #ccc;
+	background: var(--fondo-suave);
+	border-left: 3px solid var(--linea);
 	line-height: 1.5;
 	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 .commit-body a,
 .reforma-resumen a {
-	color: #0066cc;
+	color: var(--acento);
 	text-decoration: none;
 }
 .commit-body a:hover,
@@ -96,7 +97,7 @@ body.decretos {
 	margin: 0.1em 0;
 }
 .reforma-titulo a {
-	color: #0066cc;
+	color: var(--acento);
 	text-decoration: none;
 }
 .reforma-titulo a:hover {
@@ -110,17 +111,17 @@ body.decretos {
 	white-space: nowrap;
 }
 .reforma-fecha {
-	color: #666;
+	color: var(--tinta-suave);
 	font-size: 0.9em;
 }
 .reforma-resumen {
 	font-size: 1em;
-	color: #555;
+	color: var(--tinta-suave);
 	margin: 0.2em 0 0 0;
 }
 .reforma-sep {
 	border: none;
-	border-top: 1px solid #d0d7de;
+	border-top: 1px solid var(--linea);
 	margin: 1.2em 0 0 0;
 }
 
@@ -128,15 +129,15 @@ body.decretos {
    sección es el ancla al que apuntan los enlaces desde index.html; el margen
    de scroll compensa el banner superior fijo. */
 .diff-articulo {
-	scroll-margin-top: 52px;
+	scroll-margin-top: calc(var(--banner) + 12px);
 }
 .diff-articulo > h2 {
 	font-size: 1em;
 	margin: 1.6em 0 0.4em;
 	padding-bottom: 0.2em;
-	border-bottom: 1px solid #c8c8c8;
+	border-bottom: 1px solid var(--linea);
 }
 .diff-articulo:target > h2 {
-	background: #fff3cd;
-	border-color: #b8a45a;
+	background: var(--marca);
+	border-color: var(--linea);
 }

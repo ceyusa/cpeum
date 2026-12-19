@@ -1,55 +1,103 @@
-/* CSS compartido del "chrome" del sitio: base tipográfica del cuerpo,
+/* CSS compartido del "chrome" del sitio: paleta, base tipográfica del cuerpo,
    banner superior fijo y botón hamburguesa. Estas reglas son idénticas en
-   todas las páginas del sitio (artículos de la CPEUM y páginas de decretos),
-   por lo que aquí viven una sola vez y las consumen tanto
-   scripts/rst2html5.py (vía CPEUM/docutils.conf) como
-   scripts/generar_reformas.js. */
+   todas las páginas del sitio (artículos de la CPEUM, decretos y
+   trazabilidad), por lo que aquí viven una sola vez y las consumen
+   scripts/rst2html5.py (vía docutils.conf), scripts/generar_reformas.js y
+   scripts/generar_blame.py. */
 
-/* Basic reset and layout */
-body {
-	margin: 0;
-	padding: 0;
-	padding-top: 40px;
-	display: flex;
-	flex-direction: column;
-	min-height: 100vh;
-	font-family: Georgia, "Noto Serif", "DejaVu Serif", serif;
-	line-height: 1.8;
-	font-size: 1.05em;
-	color: #1a1a1a;
-	background: #fafafa;
+:root {
+	color-scheme: light dark;
+	--fondo: #ffffff;
+	--fondo-suave: #f4f6f8;
+	--tinta: #1b1e24;
+	--tinta-suave: #59616d;
+	--linea: #dfe3e8;
+	--acento: #1d4e89;
+	--acento-suave: #e6eef7;
+	--marca: #ffe48a;
+	--banner: 56px;
+	--escala: 1;
+	--serif:
+		Charter, "Bitstream Charter", "Sitka Text", Cambria, "Noto Serif", Georgia,
+		"DejaVu Serif", serif;
+	--sans: system-ui, "Segoe UI", Roboto, "Noto Sans", "DejaVu Sans", sans-serif;
 }
 
-/* Fixed top banner */
+@media screen and (prefers-color-scheme: dark) {
+	:root {
+		--fondo: #15181d;
+		--fondo-suave: #1d2127;
+		--tinta: #e2e4e8;
+		--tinta-suave: #a0a8b3;
+		--linea: #313740;
+		--acento: #92bceb;
+		--acento-suave: #22344a;
+		--marca: #6b5610;
+	}
+}
+
+html {
+	scroll-padding-top: calc(var(--banner) + 16px);
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	padding: var(--banner) 0 0;
+	font-family: var(--serif);
+	font-size: 1.0625rem;
+	line-height: 1.65;
+	color: var(--tinta);
+	background: var(--fondo);
+}
+
+a {
+	color: var(--acento);
+	text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+	outline: 2px solid var(--acento);
+	outline-offset: 2px;
+}
+
+/* Banner superior fijo */
 #top-banner {
 	position: fixed;
-	top: 0;
-	left: 0;
-	width: 100%;
-	height: 40px;
-	background: #1a3a5c;
-	color: #ffffff;
+	inset: 0 0 auto;
+	height: var(--banner);
 	display: flex;
 	align-items: center;
-	padding: 0 20px;
+	gap: 12px;
+	padding: 0 24px;
 	box-sizing: border-box;
+	background: var(--fondo);
+	border-bottom: 1px solid var(--linea);
+	font-family: var(--sans);
+	font-size: 0.9375rem;
 	z-index: 200;
-	box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
 }
 
 #top-banner .banner-link {
-	color: #ffffff;
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	color: var(--tinta);
 	text-decoration: none;
-	font-size: 1.1em;
-	font-weight: bold;
-	letter-spacing: 0.05em;
+}
+
+#top-banner > .banner-link {
+	font-size: 1.125rem;
+	font-weight: 700;
+	color: var(--acento);
 }
 
 #top-banner .banner-links {
 	margin-left: auto;
 	display: flex;
 	align-items: center;
-	gap: 0.9em;
+	gap: 20px;
 }
 
 #top-banner .banner-icon {
@@ -58,34 +106,23 @@ body {
 }
 
 #top-banner .banner-link:hover {
+	color: var(--acento);
 	text-decoration: underline;
 }
 
-#top-banner .banner-link:hover .banner-icon {
-	opacity: 0.8;
-}
-
-/* Hamburguesa del banner (sólo móvil) */
+/* Hamburguesa del banner (sólo en pantallas angostas) */
 .menu-toggle {
 	display: none;
 	align-items: center;
 	justify-content: center;
+	width: 44px;
+	height: 44px;
+	margin-left: -10px;
+	padding: 0;
 	background: transparent;
 	border: none;
-	color: #ffffff;
+	color: inherit;
 	cursor: pointer;
-	padding: 4px;
-	margin-right: 8px;
-	line-height: 0;
-}
-
-.menu-toggle:hover {
-	opacity: 0.8;
-}
-
-.menu-toggle:focus-visible {
-	outline: 2px solid #ffffff;
-	outline-offset: 2px;
 }
 
 .menu-toggle svg {
@@ -93,30 +130,43 @@ body {
 	fill: currentColor;
 }
 
-/* Mobile responsive styles del chrome */
-@media (max-width: 768px) {
-	body {
-		display: block;
-		padding-top: 40px;
-		font-size: 1em;
-	}
-
+@media (max-width: 56em) {
 	#top-banner {
-		padding: 0 12px;
-		gap: 4px;
+		padding: 0 16px;
+		gap: 8px;
 	}
 
-	#top-banner .banner-link {
-		font-size: 1em;
+	#top-banner .banner-links {
+		gap: 14px;
 	}
 
-	/* Botón hamburguesa visible en móvil */
-	.menu-toggle {
+	/* Sólo tiene sentido si la página tiene tabla de contenidos */
+	body.with-toc .menu-toggle {
 		display: inline-flex;
 	}
+}
 
-	/* Ocultar hamburguesa si la página no tiene tabla de contenidos */
-	body:not(:has(nav.contents)) .menu-toggle {
+@media (max-width: 30em) {
+	#top-banner {
+		font-size: 0.875rem;
+	}
+
+	#top-banner .banner-links {
+		gap: 10px;
+	}
+
+	/* El código fuente también se enlaza desde "Acerca de" */
+	#top-banner .banner-link[rel~="external"] {
 		display: none;
+	}
+}
+
+@media print {
+	#top-banner {
+		display: none;
+	}
+
+	body {
+		padding: 0;
 	}
 }
