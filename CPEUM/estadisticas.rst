@@ -43,10 +43,9 @@ Artículos modificados por presidencia
 -------------------------------------
 
 Esta gráfica indica cuántos artículos de la Constitución fueron
-modificados durante cada presidencia. Un mismo artículo modificado en
-varias ocasiones (incluso dentro de la misma presidencia) se cuenta una
-sola vez por cada decreto. Los artículos transitorios no se incluyen en
-este conteo.
+modificados durante cada presidencia. Un mismo artículo modificado por
+varios decretos de la misma presidencia se cuenta una sola vez. Los
+artículos transitorios no se incluyen en este conteo.
 
 .. imagen:: graficos/articulos_por_presidente.svg
    :align: center
