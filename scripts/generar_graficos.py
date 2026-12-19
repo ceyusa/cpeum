@@ -42,7 +42,7 @@ ARTICLE_RE = re.compile(r"^CPEUM/(\d{3})\.rst$")
 ARTICLE_FILE_RE = re.compile(r"^CPEUM/(?:\d{3}|T\d{3})\.rst$")
 
 PRESIDENT_RE = re.compile(r"^President(a|e)\s+(.+)$")
-PRESIDENT_NAME_RE = re.compile(r"^[A-Z][A-Za-zÁÉÍÓÚÑáéíóúñü. º]*$")
+PRESIDENT_NAME_RE = re.compile(r"^[A-ZÁÉÍÓÚÑ][A-Za-zÁÉÍÓÚÑáéíóúñü. º]*$")
 
 # Colores para las barras (matiz por índice).
 COLORS = [
