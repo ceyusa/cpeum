@@ -37,7 +37,7 @@ jobs:
           sudo apt-get install -y aspell aspell-es shellcheck
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.0.1
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: "latest"
           enable-cache: true
@@ -95,7 +95,7 @@ jobs:
         run: sudo apt-get update && sudo apt-get install -y tidy libxml2-utils
 
       - name: Install uv
-        uses: astral-sh/setup-uv@v10.0.1
+        uses: astral-sh/setup-uv@v10.4.2
         with:
           version: "latest"
           enable-cache: true
