@@ -109,7 +109,7 @@ jobs:
 
       - name: Post in BlueSky
         if: steps.check_decree.outputs.document_changes == 'true'
-        uses: zentered/bluesky-post-action@5a91cc2ad10a304a4e96c16182dbe4918710bcf6 # v0.4.0
+        uses: zentered/bluesky-post-action@bd81a029b40a660ce368ad7c495b8247a17aaecd # v0.4.3
         with:
           post: ${{ steps.post.outputs.post }}
         env:
