@@ -2,30 +2,16 @@ name: CI
 on:
   push:
     branches: [main]
-    paths:
-      - 'CPEUM/**'
-      - 'cpeum-decretos/**'
-      - 'scripts/**'
-      - 'css/**'
-      - 'run.sh'
-      - '.github/workflows/main.yml'
-      - 'pyproject.toml'
-      - 'uv.lock'
-      - 'package.json'
-      - 'package-lock.json'
+    # Se listan exclusiones, y no inclusiones, para que ningún insumo del
+    # sitio (el submódulo, templates/, html/, docutils.conf…) quede fuera.
+    paths-ignore: &ignorar
+      - '**.md'
+      - '.dir-locals.el'
+      - '.editorconfig'
+      - '.github/workflows/bluesky.yaml'
   pull_request:
     branches: [main]
-    paths:
-      - 'CPEUM/**'
-      - 'cpeum-decretos/**'
-      - 'scripts/**'
-      - 'css/**'
-      - 'run.sh'
-      - '.github/workflows/main.yml'
-      - 'pyproject.toml'
-      - 'uv.lock'
-      - 'package.json'
-      - 'package-lock.json'
+    paths-ignore: *ignorar
   workflow_dispatch:
 
 jobs:
