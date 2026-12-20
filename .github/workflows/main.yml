@@ -141,9 +141,14 @@ jobs:
         run: xmllint --noout html/sitemap.xml
 
       - name: Upload build artifact
-        uses: actions/upload-pages-artifact@v5
+        uses: actions/upload-artifact@v7
         with:
+          name: sitio
           path: html
+          # html/.well-known/ (security.txt) es un directorio oculto.
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 7
 
   deploy:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
@@ -155,7 +160,7 @@ jobs:
       - name: Download build artifact
         uses: actions/download-artifact@v8
         with:
-          name: github-pages
+          name: sitio
           path: html
 
       - name: Deploy to GitHub Pages
@@ -174,7 +179,7 @@ jobs:
       - name: Download build artifact
         uses: actions/download-artifact@v8
         with:
-          name: github-pages
+          name: sitio
           path: html
 
       - name: Install SSH key
@@ -182,12 +187,6 @@ jobs:
         with:
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           known_hosts: ${{ secrets.SSH_KNOWN_HOSTS }}
-
-      - name: Extract artifact
-        run: |
-          cd html
-          tar xf artifact.tar
-          rm -f artifact.tar
 
       - name: Deploy via rsync over SSH
         run: |
