@@ -5,6 +5,9 @@ on:
     types: [closed]
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   bluesky:
 
@@ -24,9 +27,10 @@ jobs:
 
       - name: Check submodule was updated in the merged PR
         id: check
-        run: |
+        env:
           # Commit de `main` antes del merge (base del PR).
-          BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
           if [ -z "${BASE_SHA:-}" ]; then
             BASE_SHA="HEAD^1"
           fi
@@ -48,8 +52,9 @@ jobs:
       - name: Check for a new decree commit
         id: check_decree
         if: steps.check.outputs.submodule_updated == 'true'
+        env:
+          NEW_SUB: ${{ steps.check.outputs.new_sub }}
         run: |
-          NEW_SUB="${{ steps.check.outputs.new_sub }}"
           SUBJECT=$(git -C cpeum-decretos show -s --format=%s "$NEW_SUB")
 
           if echo "$SUBJECT" | grep -qi -e "artículo" -e "fe"; then
@@ -62,42 +67,49 @@ jobs:
       - name: Extract decree description
         if: steps.check_decree.outputs.document_changes == 'true'
         id: desc
+        env:
+          NEW_SUB: ${{ steps.check_decree.outputs.commit_hash }}
         run: |
-          NEW_SUB="${{ steps.check_decree.outputs.commit_hash }}"
           DESC=$(git -C cpeum-decretos show -s --format=%B "$NEW_SUB" | awk -v RS='' 'NR == 2' | sed ':a;N;$!ba;s/\n/ /g')
           echo "raw_desc=$DESC" >> "$GITHUB_OUTPUT"
 
       - name: Compute decree URL
         if: steps.check_decree.outputs.document_changes == 'true'
         id: decree_url
+        env:
+          COMMIT: ${{ steps.check_decree.outputs.commit_hash }}
         run: |
           # La página del decreto se genera con scripts/generar_reformas.js.
           npm ci
-          DECREE_URL=$(node scripts/generar_reformas.js --url "${{ steps.check_decree.outputs.commit_hash }}")
+          DECREE_URL=$(node scripts/generar_reformas.js --url "$COMMIT")
           echo "url=$DECREE_URL" >> "$GITHUB_OUTPUT"
 
       - name: Build Bluesky post
         if: steps.check_decree.outputs.document_changes == 'true'
         id: post
+        env:
+          LC_ALL: C.UTF-8
+          URL: ${{ steps.decree_url.outputs.url }}
+          RAW_DESC: ${{ steps.desc.outputs.raw_desc }}
         run: |
-          URL="${{ steps.decree_url.outputs.url }}"
-          RAW_DESC='${{ steps.desc.outputs.raw_desc }}'
           MAX=270
-          URL_LEN=$(printf '%s' "$URL" | wc -m)
           GAP=2
-          DESC_BUDGET=$((MAX - URL_LEN - GAP))
+          DESC_BUDGET=$((MAX - ${#URL} - GAP))
           if [ "$DESC_BUDGET" -lt 1 ]; then
             DESC_BUDGET=0
           fi
-          TRUNCATED_DESC=$(printf '%s' "$RAW_DESC" | head -c "$DESC_BUDGET")
-          printf -v POST '%s\n\n%s\n\#cpeum \#méxico \#constitución' "$TRUNCATED_DESC" "$URL"
-          echo "post<<EOF" >> "$GITHUB_OUTPUT"
-          echo "$POST" >> "$GITHUB_OUTPUT"
-          echo "EOF" >> "$GITHUB_OUTPUT"
+          # Corta por caracteres, no por bytes, para no partir acentos.
+          TRUNCATED_DESC="${RAW_DESC:0:DESC_BUDGET}"
+          printf -v POST '%s\n\n%s\n#cpeum #méxico #constitución' "$TRUNCATED_DESC" "$URL"
+          {
+            echo "post<<EOF"
+            echo "$POST"
+            echo "EOF"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Post in BlueSky
         if: steps.check_decree.outputs.document_changes == 'true'
-        uses: zentered/bluesky-post-action@v0.4.0
+        uses: zentered/bluesky-post-action@5a91cc2ad10a304a4e96c16182dbe4918710bcf6 # v0.4.0
         with:
           post: ${{ steps.post.outputs.post }}
         env:
