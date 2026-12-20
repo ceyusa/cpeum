@@ -1,0 +1,1793 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPEUM — Índice de Decretos</title>
+    <meta name="description" content="Constitución Política de los Estados Unidos Mexicanos — texto reconstruido a partir de decretos constitucionales desde 1917" />
+    <meta property="og:title" content="CPEUM — Índice de Decretos" />
+    <meta property="og:description" content="Índice de las decretos constitucionales de la CPEUM desde 1917" />
+    <meta property="og:image" content="https://cpeum.mx/img/cpeum.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://cpeum.mx/decretos/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CPEUM — Índice de Decretos" />
+    <meta name="keywords" content="constitución, méxico, cpeum, derechos humanos, legislación, historia constitucional" />
+    <meta name="author" content="Víctor Jáquez" />
+    <link rel="canonical" href="https://cpeum.mx/decretos/" />
+    <link rel="author" href="../humans.txt" />
+    <link rel="icon" href="../img/cpeum.ico" sizes="48x48" />
+    <link rel="icon" href="../img/cpeum-32x32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="../img/cpeum-16x16.png" sizes="16x16" type="image/png" />
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png" type="image/png" />
+<style>
+/* CSS compartido del "chrome" del sitio: paleta, base tipográfica del cuerpo,
+   banner superior fijo y botón hamburguesa. Estas reglas son idénticas en
+   todas las páginas del sitio (artículos de la CPEUM, decretos y
+   trazabilidad), por lo que aquí viven una sola vez y las consumen
+   scripts/rst2html5.py (vía docutils.conf), scripts/generar_reformas.js y
+   scripts/generar_blame.py. */
+
+:root {
+	color-scheme: light dark;
+	--fondo: #ffffff;
+	--fondo-suave: #f4f6f8;
+	--tinta: #1b1e24;
+	--tinta-suave: #59616d;
+	--linea: #dfe3e8;
+	--acento: #1d4e89;
+	--acento-suave: #e6eef7;
+	--marca: #ffe48a;
+	--banner: 56px;
+	--escala: 1;
+	--serif:
+		Charter, "Bitstream Charter", "Sitka Text", Cambria, "Noto Serif", Georgia,
+		"DejaVu Serif", serif;
+	--sans: system-ui, "Segoe UI", Roboto, "Noto Sans", "DejaVu Sans", sans-serif;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+	:root {
+		--fondo: #15181d;
+		--fondo-suave: #1d2127;
+		--tinta: #e2e4e8;
+		--tinta-suave: #a0a8b3;
+		--linea: #313740;
+		--acento: #92bceb;
+		--acento-suave: #22344a;
+		--marca: #6b5610;
+	}
+}
+
+html {
+	scroll-padding-top: calc(var(--banner) + 16px);
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	padding: var(--banner) 0 0;
+	font-family: var(--serif);
+	font-size: 1.0625rem;
+	line-height: 1.65;
+	color: var(--tinta);
+	background: var(--fondo);
+}
+
+a {
+	color: var(--acento);
+	text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+	outline: 2px solid var(--acento);
+	outline-offset: 2px;
+}
+
+/* Banner superior fijo */
+#top-banner {
+	position: fixed;
+	inset: 0 0 auto;
+	height: var(--banner);
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 0 24px;
+	box-sizing: border-box;
+	background: var(--fondo);
+	border-bottom: 1px solid var(--linea);
+	font-family: var(--sans);
+	font-size: 0.9375rem;
+	z-index: 200;
+}
+
+#top-banner .banner-link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	color: var(--tinta);
+	text-decoration: none;
+}
+
+#top-banner > .banner-link {
+	font-size: 1.125rem;
+	font-weight: 700;
+	color: var(--acento);
+}
+
+#top-banner .banner-links {
+	margin-left: auto;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+#top-banner .banner-icon {
+	display: block;
+	fill: currentColor;
+}
+
+#top-banner .banner-link:hover {
+	color: var(--acento);
+	text-decoration: underline;
+}
+
+/* Hamburguesa del banner (sólo en pantallas angostas) */
+.menu-toggle {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	margin-left: -10px;
+	padding: 0;
+	background: transparent;
+	border: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+.menu-toggle svg {
+	display: block;
+	fill: currentColor;
+}
+
+@media (max-width: 56em) {
+	#top-banner {
+		padding: 0 16px;
+		gap: 8px;
+	}
+
+	#top-banner .banner-links {
+		gap: 14px;
+	}
+
+	/* Sólo tiene sentido si la página tiene tabla de contenidos */
+	body.with-toc .menu-toggle {
+		display: inline-flex;
+	}
+}
+
+@media (max-width: 30em) {
+	#top-banner {
+		font-size: 0.875rem;
+	}
+
+	#top-banner .banner-links {
+		gap: 10px;
+	}
+
+	/* El código fuente también se enlaza desde "Acerca de" */
+	#top-banner .banner-link[rel~="external"] {
+		display: none;
+	}
+}
+
+@media print {
+	#top-banner {
+		display: none;
+	}
+
+	body {
+		padding: 0;
+	}
+}
+
+/* CSS específico de las páginas de decretos generadas por
+   scripts/generar_reformas.js. Este fichero se agrega a css/sitio.css (que
+   aporta el chrome: body, banner y hamburguesa) y al CSS de diff2html. El
+   cuerpo se marca con la clase "decretos" para recuperar la columna de
+   lectura centrada que necesitan estas páginas. */
+
+h1 {
+	font-size: 1.3em;
+	border-bottom: 2px solid var(--linea);
+	padding-bottom: 0.3em;
+}
+h2 {
+	font-size: 1.1em;
+	margin-top: 1.5em;
+}
+
+/* Columna de lectura centrada para estas páginas (el chrome de sitio.css
+   deja el body a ancho completo). */
+body.decretos {
+	max-width: 100ch;
+	margin: 0 auto;
+	padding: calc(var(--banner) + 24px) 1.5em 1.5em;
+	line-height: 1.8;
+	font-size: 1.05em;
+	display: block;
+	min-height: auto;
+}
+
+.reforma-nav {
+	display: flex;
+	justify-content: space-between;
+	gap: 1em;
+	margin: 0.5em 0 1em;
+	font-size: 0.9em;
+}
+.reforma-nav a {
+	color: var(--acento);
+	text-decoration: none;
+}
+.reforma-nav a:hover {
+	text-decoration: underline;
+}
+.reforma-nav .nav-disabled {
+	color: var(--tinta-suave);
+}
+.reforma-nav .nav-prev {
+	max-width: 45%;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.reforma-nav .nav-next {
+	text-align: right;
+}
+.commit-meta {
+	color: var(--tinta-suave);
+	font-size: 0.9em;
+	margin-bottom: 0.5em;
+}
+.reforma-numero {
+	color: var(--acento);
+	font-size: 0.85em;
+	margin: 0.1em 0 0.5em;
+}
+.commit-meta a {
+	color: var(--acento);
+	text-decoration: none;
+}
+.commit-meta a:hover {
+	text-decoration: underline;
+}
+.commit-body {
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	font-size: 0.9em;
+	margin: 0.5em 0 1.5em 0;
+	padding: 0.75em 1em;
+	background: var(--fondo-suave);
+	border-left: 3px solid var(--linea);
+	line-height: 1.5;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+.commit-body a,
+.reforma-resumen a {
+	color: var(--acento);
+	text-decoration: none;
+}
+.commit-body a:hover,
+.reforma-resumen a:hover {
+	text-decoration: underline;
+}
+.reforma {
+	margin-bottom: 1.2em;
+}
+.reforma-titulo {
+	font-size: 1em;
+	margin: 0.1em 0;
+}
+.reforma-titulo a {
+	color: var(--acento);
+	text-decoration: none;
+}
+.reforma-titulo a:hover {
+	text-decoration: underline;
+}
+.reforma-nav .nav-next a {
+	display: inline-block;
+	max-width: 45vw;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+.reforma-fecha {
+	color: var(--tinta-suave);
+	font-size: 0.9em;
+}
+.reforma-resumen {
+	font-size: 1em;
+	color: var(--tinta-suave);
+	margin: 0.2em 0 0 0;
+}
+.reforma-sep {
+	border: none;
+	border-top: 1px solid var(--linea);
+	margin: 1.2em 0 0 0;
+}
+
+/* Cada diff de un artículo dentro de la página de un decreto. El id de la
+   sección es el ancla al que apuntan los enlaces desde index.html; el margen
+   de scroll compensa el banner superior fijo. */
+.diff-articulo {
+	scroll-margin-top: calc(var(--banner) + 12px);
+}
+.diff-articulo > h2 {
+	font-size: 1em;
+	margin: 1.6em 0 0.4em;
+	padding-bottom: 0.2em;
+	border-bottom: 1px solid var(--linea);
+}
+.diff-articulo:target > h2 {
+	background: var(--marca);
+	border-color: var(--linea);
+}
+</style>
+</head>
+<body class="decretos">
+    <div id="top-banner">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="contenido">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+    <path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/>
+    </svg>
+    </button>
+    <a class="banner-link" rel="bookmark" href="../index.html">CPEUM</a>
+    <div class="banner-links">
+    <a class="banner-link" rel="bookmark" href="index.html">Decretos</a>
+    <a class="banner-link" rel="bookmark" href="../estadisticas.html" title="Estadísticas de los decretos">Estadísticas</a>
+    <a class="banner-link" rel="bookmark" href="../acercade.html" title="Acerca del sitio">&#x1F6C8;</a>
+    <a class="banner-link" rel="external noreferrer" target="_blank" href="https://github.com/ceyusa/cpeum-decretos" title="Código fuente en GitHub">
+    <svg class="banner-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+    </svg>
+    </a>
+    </div>
+    </div>
+<h1>Índice de Decretos</h1>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="285.html">285 🔗.</a> Artículos 82, 116 y 122 📅 <time datetime="2026-10-07" class="reforma-fecha">2026-10-07</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 82, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, en materia de nacionalidad única para el ejercicio de la titularidad de los Poderes Ejecutivos Federal y Locales.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="284.html">284 🔗.</a> Artículo 41 📅 <time datetime="2026-06-02" class="reforma-fecha">2026-06-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un inciso a la base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos, para introducir una nueva causal de nulidad de elecciones por intervención extranjera.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="283.html">283 🔗.</a> Artículos 35, 94, 96, 98, 100, 116, 122, Transitorio 258 📅 <time datetime="2026-06-02" class="reforma-fecha">2026-06-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de reforma al Poder Judicial.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="282.html">282 🔗.</a> Artículo 73 📅 <time datetime="2026-05-06" class="reforma-fecha">2026-05-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 73, fracción XXI, inciso a) de la Constitución Política de los Estados Unidos Mexicanos, en materia de feminicidio.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="281.html">281 🔗.</a> Artículos 115, 116 y 134 📅 <time datetime="2026-04-23" class="reforma-fecha">2026-04-23</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 115, fracción I, párrafo primero, y 116, fracción II, párrafo segundo, y se adiciona al artículo 134, un párrafo cuarto, recorriéndose los subsecuentes en su orden, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="280.html">280 🔗.</a> Artículo 127 📅 <time datetime="2026-04-10" class="reforma-fecha">2026-04-10</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma y adiciona el artículo 127 de la Constitución Política de los Estados Unidos Mexicanos, en materia de límite a las jubilaciones y pensiones de las Entidades Públicas.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="279.html">279 🔗.</a> Artículo 123 📅 <time datetime="2026-03-03" class="reforma-fecha">2026-03-03</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman las fracciones IV y XI del Apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de reducción de la jornada laboral.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="278.html">278 🔗.</a> Artículos 76 y 78 📅 <time datetime="2025-10-15" class="reforma-fecha">2025-10-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 76 y 78 de la Constitución Política de los Estados Unidos Mexicanos, en materia de ratificación de grados superiores de la Guardia Nacional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="277.html">277 🔗.</a> Artículo 73 📅 <time datetime="2025-10-09" class="reforma-fecha">2025-10-09</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el inciso a) de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, en materia de extorsión.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="276.html">276 🔗.</a> Artículos 25 y 73 📅 <time datetime="2025-04-15" class="reforma-fecha">2025-04-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman el párrafo décimo del artículo 25 y la fracción XXIX-Y del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación administrativa y digitalización.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="275.html">275 🔗.</a> Artículo 123 📅 <time datetime="2025-04-01" class="reforma-fecha">2025-04-01</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un segundo párrafo al artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de apoyo a jóvenes.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="274.html">274 🔗.</a> Artículos 55, 59, 82, 115, 116 y 122 📅 <time datetime="2025-04-01" class="reforma-fecha">2025-04-01</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 55, 59, 82, 115, 116 y 122 de la Constitución Política de los Estados Unidos Mexicanos, en materia de no reelección y nepotismo electoral.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="273.html">273 🔗.</a> Artículos 19 y 40 📅 <time datetime="2025-04-01" class="reforma-fecha">2025-04-01</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el segundo párrafo del artículo 19 y se adicionan los párrafos segundo y tercero al artículo 40 de la Constitución Política de los Estados Unidos Mexicanos, en materia de fortalecimiento de la soberanía nacional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="272.html">272 🔗.</a> Artículos 4o. y 27 📅 <time datetime="2025-03-17" class="reforma-fecha">2025-03-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan diversas disposiciones de los artículos 4o. y 27 de la Constitución Política de los Estados Unidos Mexicanos, en materia de conservación y protección de los maíces nativos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="271.html">271 🔗.</a> Artículos 4o. y 5o. 📅 <time datetime="2025-01-17" class="reforma-fecha">2025-01-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se adicionan un párrafo quinto al artículo 4o. y un párrafo segundo al artículo 5o., de la Constitución Política de los Estados Unidos Mexicanos, en materia de protección a la salud.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="270.html">270 🔗.</a> Artículo 21 📅 <time datetime="2024-12-31" class="reforma-fecha">2024-12-31</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma y adiciona el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos, en materia de seguridad pública.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="269.html">269 🔗.</a> Artículo 19 📅 <time datetime="2024-12-31" class="reforma-fecha">2024-12-31</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo segundo del artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, en materia de prisión preventiva oficiosa.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="268.html">268 🔗.</a> Artículos 3o., 6o., 26, 27, 28, 41, 76, 78, 89, 105, 113, 116, 123 y 134 📅 <time datetime="2024-12-20" class="reforma-fecha">2024-12-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="267.html">267 🔗.</a> Artículos 3o., 4o. y 73 📅 <time datetime="2024-12-02" class="reforma-fecha">2024-12-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 3o., 4o. y 73 de la Constitución Política de los Estados Unidos Mexicanos, en materia de protección y cuidado animal.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="266.html">266 🔗.</a> Artículo 123 📅 <time datetime="2024-12-02" class="reforma-fecha">2024-12-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma y adiciona la fracción XII del Apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de vivienda para las personas trabajadoras.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="265.html">265 🔗.</a> Artículos 4o y 27 📅 <time datetime="2024-12-02" class="reforma-fecha">2024-12-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 4o. y 27 de la Constitución Política de los Estados Unidos Mexicanos, en materia de bienestar.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="264.html">264 🔗.</a> Artículos 4o, 21, 41, 73, 116, 122 y 123 📅 <time datetime="2024-11-15" class="reforma-fecha">2024-11-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 4o., 21, 41, 73, 116, 122 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de igualdad sustantiva, perspectiva de género, derecho de las mujeres a una vida libre de violencia y erradicación de la brecha salarial por razones de género.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="263.html">263 🔗.</a> Artículo 105 y 107 📅 <time datetime="2024-10-31" class="reforma-fecha">2024-10-31</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el primer párrafo de la fracción II del artículo 107, y se adiciona un quinto párrafo al artículo 105, de la Constitución Política de los Estados Unidos Mexicanos, en materia de inimpugnabilidad de las adiciones o reformas a la Constitución Federal.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="262.html">262 🔗.</a> Artículo 25, 27 y 28 📅 <time datetime="2024-10-31" class="reforma-fecha">2024-10-31</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman el párrafo quinto del artículo 25, los párrafos sexto y séptimo del artículo 27 y el párrafo cuarto del artículo 28 de la Constitución Política de los Estados Unidos Mexicanos, en materia de áreas y empresas estratégicas.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="261.html">261 🔗.</a> Artículo 28 📅 <time datetime="2024-10-30" class="reforma-fecha">2024-10-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo cuarto y se adiciona un párrafo quinto al artículo 28 de la Constitución Política de los Estados Unidos Mexicanos, en materia de vías y transporte ferroviario.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="260.html">260 🔗.</a> Artículo 2 📅 <time datetime="2024-09-30" class="reforma-fecha">2024-09-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos, en materia de Pueblos y Comunidades Indígenas y Afromexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="259.html">259 🔗.</a> Artículos 13, 16, 21, 32, 55, 73, 76, 78, 82, 89, 123 y 129 📅 <time datetime="2024-09-30" class="reforma-fecha">2024-09-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 13, 16, 21, 32, 55, 73, 76, 78, 82, 89, 123 y 129 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="258.html">258 🔗.</a> Artículos 17, 20, 76, 89, 94, 95, 96, 97, 98, 99, 100, 101, 105, 107, 110, 111, 113, 116, 122 y 123 📅 <time datetime="2024-09-15" class="reforma-fecha">2024-09-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de reforma del Poder Judicial.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="257.html">257 🔗.</a> Artículo Tercero Transitorio 📅 <time datetime="2024-03-22" class="reforma-fecha">2024-03-22</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara aprobada la interpretación al alcance del Artículo Tercero Transitorio del &quot;Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional&quot;, publicado en el Diario Oficial de la Federación el 26 de marzo del año 2019 .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="256.html">256 🔗.</a> Artículo 65 📅 <time datetime="2024-01-24" class="reforma-fecha">2024-01-24</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el primer párrafo del artículo 65 de la Constitución Política de los Estados Unidos Mexicanos, en materia de periodos de sesiones ordinarias del Congreso de la Unión .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="255.html">255 🔗.</a> Artículos 55 y 91 📅 <time datetime="2023-06-06" class="reforma-fecha">2023-06-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 55 y 91 de la Constitución Política de los Estados Unidos Mexicanos, en materia de edad mínima para ocupar un cargo público .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="254.html">254 🔗.</a> Artículos 38 y 102 📅 <time datetime="2023-05-29" class="reforma-fecha">2023-05-29</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 38 y 102 de la Constitución Política de los Estados Unidos Mexicanos, en materia de suspensión de derechos para ocupar cargo, empleo o comisión del servicio público .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="253.html">253 🔗.</a> Artículo 116 📅 <time datetime="2023-05-08" class="reforma-fecha">2023-05-08</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara adicionada una fracción X al artículo 116 de la Constitución Política de los Estados Unidos Mexicanos , en materia de símbolos de las entidades federativas .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="252.html">252 🔗.</a> Artículo Quinto Transitorio 📅 <time datetime="2022-11-18" class="reforma-fecha">2022-11-18</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el Artículo Quinto Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional, publicado en el Diario Oficial de la Federación el 26 de marzo de 2019.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="251.html">251 🔗.</a> Artículo 73 📅 <time datetime="2021-05-28" class="reforma-fecha">2021-05-28</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona una fracción XXIII Bis al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Seguridad Privada .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="250.html">250 🔗.</a> Artículo 74 📅 <time datetime="2021-05-17" class="reforma-fecha">2021-05-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 74 de la Constitución Política de los Estados Unidos Mexicanos, en materia de partidas secretas .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="249.html">249 🔗.</a> Artículo 43 📅 <time datetime="2021-05-17" class="reforma-fecha">2021-05-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 43 de la Constitución Política de los Estados Unidos Mexicanos (Veracruz de Ignacio de la Llave) .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="248.html">248 🔗.</a> Artículo 43 📅 <time datetime="2021-05-17" class="reforma-fecha">2021-05-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 43 de la Constitución Política de los Estados Unidos Mexicanos (Michoacán de Ocampo) .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="247.html">247 🔗.</a> Artículo 30 📅 <time datetime="2021-05-17" class="reforma-fecha">2021-05-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 30 de la Constitución Política de los Estados Unidos Mexicanos, en materia de nacionalidad .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="246.html">246 🔗.</a> Artículos 94, 97, 99, 100, 105 y 107 📅 <time datetime="2021-03-11" class="reforma-fecha">2021-03-11</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, relativos al Poder Judicial de la Federación .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="245.html">245 🔗.</a> Artículos 108 y 111 📅 <time datetime="2021-02-19" class="reforma-fecha">2021-02-19</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformados los artículos 108 y 111 de la Constitución Política de los Estados Unidos Mexicanos, en materia de fuero .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="244.html">244 🔗.</a> Artículos 4 y 73 📅 <time datetime="2020-12-24" class="reforma-fecha">2020-12-24</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformados los artículos 4o. y 73 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Juventud .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="243.html">243 🔗.</a> Artículos 4, 73, 115 y 122 📅 <time datetime="2020-12-18" class="reforma-fecha">2020-12-18</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Movilidad y Seguridad Vial .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="242.html">242 🔗.</a> Artículo 4 📅 <time datetime="2020-05-08" class="reforma-fecha">2020-05-08</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma y adiciona el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="241.html">241 🔗.</a> Artículo 28 📅 <time datetime="2020-03-06" class="reforma-fecha">2020-03-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el primer párrafo del artículo 28 de la Constitución Política de los Estados Unidos Mexicanos, en materia de condonación de impuestos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="240.html">240 🔗.</a> Artículos 35, 36, 41, 81, 84, 99, 116 y 122 📅 <time datetime="2019-12-20" class="reforma-fecha">2019-12-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Consulta Popular y Revocación de Mandato .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="239.html">239 🔗.</a> Artículo 2 📅 <time datetime="2019-08-09" class="reforma-fecha">2019-08-09</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un apartado C al artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="238.html">238 🔗.</a> Artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115 📅 <time datetime="2019-06-06" class="reforma-fecha">2019-06-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 2, 4, 35, 41, 52, 53, 56, 94 y 115; de la Constitución Política de los Estados Unidos Mexicanos, en materia de Paridad entre Géneros .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="237.html">237 🔗.</a> Artículos 3, 31 y 73 📅 <time datetime="2019-05-15" class="reforma-fecha">2019-05-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de los artículos 3o., 31 y 73 de la Constitución Política de los Estados Unidos Mexicanos, en materia educativa .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="236.html">236 🔗.</a> Artículo 19 📅 <time datetime="2019-04-12" class="reforma-fecha">2019-04-12</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el Artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, en materia de prisión preventiva oficiosa .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="235.html">235 🔗.</a> Artículo 10, 16, 21, 31, 35, 36, 73, 76, 78 y 89 📅 <time datetime="2019-03-26" class="reforma-fecha">2019-03-26</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="234.html">234 🔗.</a> Artículos 22 y 73 📅 <time datetime="2019-03-14" class="reforma-fecha">2019-03-14</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman el artículo 22 y la fracción XXX del artículo 73, de la Constitución Política de los Estados Unidos Mexicanos, en materia de Extinción de Dominio .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="233.html">233 🔗.</a> Artículos transitorios del decreto de 10/02/2014 📅 <time datetime="2018-08-27" class="reforma-fecha">2018-08-27</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo Décimo Sexto Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia política/electoral, publicado en el Diario Oficial de la Federación el 10 de febrero de 2014 .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="232.html">232 🔗.</a> Artículos 16, 17 y 73 📅 <time datetime="2017-09-15" class="reforma-fecha">2017-09-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 16, 17 y 73 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Justicia Cotidiana (Solución de Fondo del Conflicto y Competencia Legislativa sobre Procedimientos Civiles y Familiares) .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="231.html">231 🔗.</a> Artículos 107 y 123 📅 <time datetime="2017-02-24" class="reforma-fecha">2017-02-24</time></p>
+<p class="reforma-resumen">DECRETO por el que se declaran reformadas y adicionadas diversas disposiciones de los artículos 107 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Justicia Laboral .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="230.html">230 🔗.</a> Artículos 25 y 73 📅 <time datetime="2017-02-05" class="reforma-fecha">2017-02-05</time></p>
+<p class="reforma-resumen">DECRETO por el que se declaran reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Mecanismos Alternativos de Solución de Controversias, Mejora Regulatoria, Justicia Cívica e Itinerante y Registros Civiles .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="229.html">229 🔗.</a> Artículo 11 📅 <time datetime="2016-08-15" class="reforma-fecha">2016-08-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo segundo del artículo 11 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="228.html">228 🔗.</a> Artículo 73 📅 <time datetime="2016-07-25" class="reforma-fecha">2016-07-25</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona la fracción XXIX-X al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="227.html">227 🔗.</a> Artículos 2, 3, 5, 6, 17, 18, 21, 26, 27, 28, 31, 36, 40, 41, 43, 44, 53, 55, 56, 62, 71, 73, 76, 79, 82, 89, 95, 101, 102, 103, 104, 105, 106, 107, 108, 110, 111, 115, 117, 119, 120, 121, 122, 123, 124, 125, 127, 130, 131, 133, 134 y 135. 📅 <time datetime="2016-01-29" class="reforma-fecha">2016-01-29</time></p>
+<p class="reforma-resumen">DECRETO por el que se declaran reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la reforma política de la Ciudad de México .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="226.html">226 🔗.</a> Artículos 26, 41 y 123 📅 <time datetime="2016-01-27" class="reforma-fecha">2016-01-27</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="225.html">225 🔗.</a> Artículo 73 📅 <time datetime="2015-07-10" class="reforma-fecha">2015-07-10</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 73, fracción XXI, inciso a), de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="224.html">224 🔗.</a> Artículo 18 y 73 📅 <time datetime="2015-07-02" class="reforma-fecha">2015-07-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los párrafos cuarto y sexto del artículo 18 y el inciso c) de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="223.html">223 🔗.</a> Artículos 22, 28, 41, 73, 74, 76, 79, 104, 108, 109, 113, 114, 116 y 122 📅 <time datetime="2015-05-27" class="reforma-fecha">2015-05-27</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de combate a la corrupción .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="222.html">222 🔗.</a> Artículos 25, 73, 79, 108, 116 y 117 📅 <time datetime="2015-05-26" class="reforma-fecha">2015-05-26</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de disciplina financiera de las entidades federativas y los municipios .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="221.html">221 🔗.</a> Artículo 2 📅 <time datetime="2015-05-22" class="reforma-fecha">2015-05-22</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción III, del Apartado A, del artículo 2o. de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="220.html">220 🔗.</a> Artículo 41 📅 <time datetime="2014-07-07" class="reforma-fecha">2014-07-07</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el inciso b) del tercer párrafo de la Base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="219.html">219 🔗.</a> Artículo 123 📅 <time datetime="2014-06-17" class="reforma-fecha">2014-06-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción III del apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="218.html">218 🔗.</a> Artículo 108 📅 <time datetime="2014-06-17" class="reforma-fecha">2014-06-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el tercer párrafo del artículo 108 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="217.html">217 🔗.</a> Artículo 4o. 📅 <time datetime="2014-06-17" class="reforma-fecha">2014-06-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="216.html">216 🔗.</a> Artículos 26, 28, 29, 35, 41, 54, 55, 59, 65, 69, 73, 74, 76, 78, 82, 83, 84, 89, 90, 93, 95, 99, 102, 105, 107, 110, 111, 115, 116, 119 y 122 📅 <time datetime="2014-02-10" class="reforma-fecha">2014-02-10</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia política-electoral .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="215.html">215 🔗.</a> Artículos 6o., 73, 76, 89, 105, 108, 110, 111, 116 y 122 📅 <time datetime="2014-02-07" class="reforma-fecha">2014-02-07</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de transparencia.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="214.html">214 🔗.</a> Artículos 116 y 122 📅 <time datetime="2013-12-27" class="reforma-fecha">2013-12-27</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el inciso e) y se adiciona un inciso o) de la fracción IV del artículo 116; y se reforma el artículo 122, Apartado C, Base Primera, fracción V, inciso f) de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="213.html">213 🔗.</a> Artículo 73 📅 <time datetime="2013-12-27" class="reforma-fecha">2013-12-27</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona una fracción XXIX-R al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="212.html">212 🔗.</a> Artículos 25, 27 y 28 📅 <time datetime="2013-12-20" class="reforma-fecha">2013-12-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en Materia de Energía.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="211.html">211 🔗.</a> Artículo 73 📅 <time datetime="2013-10-08" class="reforma-fecha">2013-10-08</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="210.html">210 🔗.</a> Artículo 37 📅 <time datetime="2013-09-30" class="reforma-fecha">2013-09-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 37 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="209.html">209 🔗.</a> Artículo 24 📅 <time datetime="2013-07-19" class="reforma-fecha">2013-07-19</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 24 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="208.html">208 🔗.</a> Artículo 6o., 7o., 27, 28, 73, 78, 94 y 105 📅 <time datetime="2013-06-11" class="reforma-fecha">2013-06-11</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan diversas disposiciones de los artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos, en materia de telecomunicaciones .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="207.html">207 🔗.</a> Artículo 25 y 26 📅 <time datetime="2013-06-05" class="reforma-fecha">2013-06-05</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los párrafos primero y último del artículo 25, así como el párrafo primero y tercero del apartado A del artículo 26 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="206.html">206 🔗.</a> Artículos 3 y 73 📅 <time datetime="2013-02-26" class="reforma-fecha">2013-02-26</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 3o. en sus fracciones III, VII y VIII; y 73, fracción XXV, y se adiciona un párrafo tercero, un inciso d) al párrafo segundo de la fracción II y una fracción IX al artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="205.html">205 🔗.</a> Artículo 40 📅 <time datetime="2012-11-30" class="reforma-fecha">2012-11-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el Artículo 40 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="204.html">204 🔗.</a> Artículos 46, 76 y 105 📅 <time datetime="2012-10-15" class="reforma-fecha">2012-10-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 46, 76 y 105 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="203.html">203 🔗.</a> Artículos 35, 36, 71, 73, 74, 76, 78, 83, 84, 85, 87, 89, 116 y 122 📅 <time datetime="2012-08-09" class="reforma-fecha">2012-08-09</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia política.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="202.html">202 🔗.</a> Artículo 73 📅 <time datetime="2012-06-25" class="reforma-fecha">2012-06-25</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona el párrafo segundo de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="201.html">201 🔗.</a> Artículos 3 y 31 📅 <time datetime="2012-02-09" class="reforma-fecha">2012-02-09</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el párrafo primero; el inciso c) de la fracción II y la fracción V del artículo 3o., y la fracción I del artículo 31 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="200.html">200 🔗.</a> Artículo 4 📅 <time datetime="2012-02-08" class="reforma-fecha">2012-02-08</time></p>
+<p class="reforma-resumen">DECRETO por el que se Declara reformado el párrafo quinto y se adiciona un párrafo sexto recorriéndose en su orden los subsecuentes, al artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="199.html">199 🔗.</a> Artículos 4 y 27 📅 <time datetime="2011-10-13" class="reforma-fecha">2011-10-13</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un párrafo tercero al artículo 4o. recorriéndose en el orden los subsecuentes y un segundo párrafo a la fracción XX del artículo 27 ambos de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="198.html">198 🔗.</a> Artículos 4 y 73 📅 <time datetime="2011-10-12" class="reforma-fecha">2011-10-12</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los párrafos sexto y séptimo del artículo 4o. y se adiciona la fracción XXIX-P al artículo 73, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="197.html">197 🔗.</a> Artículos 4 y 73 📅 <time datetime="2011-10-12" class="reforma-fecha">2011-10-12</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un párrafo décimo al artículo 4o. y se reforma la fracción XXIX-J del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="196.html">196 🔗.</a> Artículos 71, 72 y 78 📅 <time datetime="2011-08-17" class="reforma-fecha">2011-08-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 71, 72 y 78 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="195.html">195 🔗.</a> Artículos 19, 20 y 73 📅 <time datetime="2011-07-14" class="reforma-fecha">2011-07-14</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 19, 20 y 73 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="194.html">194 🔗.</a> Artículos 1, 3, 11, 15, 18, 29, 33, 89, 97, 102 y 105 📅 <time datetime="2011-06-10" class="reforma-fecha">2011-06-10</time></p>
+<p class="reforma-resumen">DECRETO por el que se modifica la denominación del Capítulo I del Título Primero y reforma diversos artículos de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="193.html">193 🔗.</a> Artículos 94, 103, 104 y 107 📅 <time datetime="2011-06-06" class="reforma-fecha">2011-06-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de los artículos 94, 103, 104 y 107 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="192.html">192 🔗.</a> Artículo 43 📅 <time datetime="2011-04-13" class="reforma-fecha">2011-04-13</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 43 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="191.html">191 🔗.</a> Artículo 17 📅 <time datetime="2010-07-29" class="reforma-fecha">2010-07-29</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un párrafo tercero y se recorre el orden de los párrafos subsecuentes del artículo 17 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="190.html">190 🔗.</a> Artículo 122 📅 <time datetime="2010-04-27" class="reforma-fecha">2010-04-27</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción II, de la Base Cuarta del Apartado C del artículo 122 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="189.html">189 🔗.</a> Artículos 75, 115, 116, 122, 123 y 127 📅 <time datetime="2009-08-24" class="reforma-fecha">2009-08-24</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 75, 115, 116, 122, 123 y 127 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="188.html">188 🔗.</a> Artículos segundo y tercero transitorio del decreto del 12 de diciembre de 2005 📅 <time datetime="2009-08-14" class="reforma-fecha">2009-08-14</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un segundo párrafo al artículo segundo transitorio y un artículo tercero transitorio al decreto por el que se declaran reformado el párrafo cuarto y adicionados los párrafos quinto y sexto, y se recorre el orden de los últimos dos párrafos del artículo 18 de la Constitución Política de los Estados Unidos Mexicanos, publicado el 12 de diciembre de 2005.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="187.html">187 🔗.</a> Artículo 16 📅 <time datetime="2009-06-01" class="reforma-fecha">2009-06-01</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un segundo párrafo, recorriéndose los subsecuentes en su orden, al artículo 16 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="186.html">186 🔗.</a> Artículo 73 📅 <time datetime="2009-05-04" class="reforma-fecha">2009-05-04</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo primero de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="185.html">185 🔗.</a> Artículo 73 📅 <time datetime="2009-04-30" class="reforma-fecha">2009-04-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona la fracción XXIX-O al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="184.html">184 🔗.</a> Artículos 4 y 73 📅 <time datetime="2009-04-30" class="reforma-fecha">2009-04-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un párrafo noveno al artículo 4o.; se reforma la fracción XXV y se adiciona una fracción XXIX-Ñ al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="183.html">183 🔗.</a> Artículo 116 📅 <time datetime="2008-09-26" class="reforma-fecha">2008-09-26</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo quinto de la fracción I del artículo 116 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="182.html">182 🔗.</a> Artículo 88 📅 <time datetime="2008-08-29" class="reforma-fecha">2008-08-29</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 88 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="181.html">181 🔗.</a> Artículo 69 y 93 📅 <time datetime="2008-08-15" class="reforma-fecha">2008-08-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 69 y 93 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="180.html">180 🔗.</a> Artículos 16, 17, 18, 19, 20, 21, 22, 73, 115 y 123 📅 <time datetime="2008-06-18" class="reforma-fecha">2008-06-18</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="179.html">179 🔗.</a> Artículo 73, 74, 79, 116, 122 y 134 📅 <time datetime="2008-05-07" class="reforma-fecha">2008-05-07</time></p>
+<p class="reforma-resumen">DECRETO que reforma, adiciona y deroga diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="178.html">178 🔗.</a> Artículos 6, 41, 85, 97, 99, 108, 116, 122 y 134 📅 <time datetime="2007-11-13" class="reforma-fecha">2007-11-13</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 6o., 41, 85, 99, 108, 116 y 122; adiciona el artículo 134 y deroga un párrafo al artículo 97 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="177.html">177 🔗.</a> Artículo 99 📅 <time datetime="2007-09-27" class="reforma-fecha">2007-09-27</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción IV del artículo 99, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="176.html">176 🔗.</a> Artículo 73 📅 <time datetime="2007-08-15" class="reforma-fecha">2007-08-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona una fracción XXIX-N al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="175.html">175 🔗.</a> Artículos 29, 73, 90, 92, 93, 95, 110 y 111 📅 <time datetime="2007-08-02" class="reforma-fecha">2007-08-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 29, 73, 90, 92, 93, 95, 110 y 111 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="174.html">174 🔗.</a> Artículo 6 📅 <time datetime="2007-07-20" class="reforma-fecha">2007-07-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un segundo párrafo con siete fracciones al Artículo 6o. de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="173.html">173 🔗.</a> Artículo 73 📅 <time datetime="2007-07-20" class="reforma-fecha">2007-07-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción X del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="172.html">172 🔗.</a> Artículo 55 📅 <time datetime="2007-06-19" class="reforma-fecha">2007-06-19</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción V del artículo 55 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="171.html">171 🔗.</a> Artículo 82 📅 <time datetime="2007-06-19" class="reforma-fecha">2007-06-19</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción VI, del artículo 82 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="170.html">170 🔗.</a> Artículos 76 y 89 📅 <time datetime="2007-02-12" class="reforma-fecha">2007-02-12</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 76 fracción I, y el artículo 89 fracción X, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="169.html">169 🔗.</a> Artículo 1o 📅 <time datetime="2006-12-04" class="reforma-fecha">2006-12-04</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el Artículo 1o., Párrafo Tercero de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="168.html">168 🔗.</a> Artículo 73 📅 <time datetime="2006-12-04" class="reforma-fecha">2006-12-04</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 73, fracción XXIX-H de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="167.html">167 🔗.</a> Artículo 105 📅 <time datetime="2006-09-14" class="reforma-fecha">2006-09-14</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona el inciso g) a la fracción II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="166.html">166 🔗.</a> Artículos 26 y 73 📅 <time datetime="2006-04-07" class="reforma-fecha">2006-04-07</time></p>
+<p class="reforma-resumen">DECRETO por el que se declaran reformados los artículos 26 y 73 fracción XXIX-D de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="165.html">165 🔗.</a> Artículo 18 📅 <time datetime="2005-12-12" class="reforma-fecha">2005-12-12</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el párrafo cuarto y adicionados los párrafos quinto y sexto, y se recorre en su orden los últimos dos párrafos del Artículo 18 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="164.html">164 🔗.</a> Artículos 14 y 22 📅 <time datetime="2005-12-09" class="reforma-fecha">2005-12-09</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformados los artículos 14, segundo párrafo y 22 primer párrafo, y derogado el cuarto párrafo del artículo 22 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="163.html">163 🔗.</a> Artículos 46, 73, 76 y 105 📅 <time datetime="2005-12-08" class="reforma-fecha">2005-12-08</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el único párrafo y se adicionan un segundo y tercer párrafos al artículo 46; se deroga la fracción IV del artículo 73; se adicionan las fracciones X y XI, pasando la actual fracción X a ser fracción XII del artículo 76, y se reforma la fracción I del artículo 105, todos de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="162.html">162 🔗.</a> Artículo 73 📅 <time datetime="2005-11-28" class="reforma-fecha">2005-11-28</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara adicionado un párrafo tercero a la fracción XXI, del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="161.html">161 🔗.</a> Artículo 21 📅 <time datetime="2005-06-20" class="reforma-fecha">2005-06-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona el artículo 21 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="160.html">160 🔗.</a> Artículo 73 📅 <time datetime="2004-09-27" class="reforma-fecha">2004-09-27</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el diverso que adiciona una fracción XXIX-L al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="159.html">159 🔗.</a> Artículo 65 📅 <time datetime="2004-08-02" class="reforma-fecha">2004-08-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el Decreto que reforma el primer párrafo del artículo 65 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="158.html">158 🔗.</a> Artículo 74 📅 <time datetime="2004-07-30" class="reforma-fecha">2004-07-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el diverso mediante el cual se reforma la fracción IV del artículo 74 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="157.html">157 🔗.</a> Artículo 2do transitorio a los artículos 30, 32 y 37 📅 <time datetime="2004-07-22" class="reforma-fecha">2004-07-22</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el diverso que reforma el artículo segundo transitorio a los artículos 30, 32 y 37 de la Constitución Política de los Estados Unidos Mexicanos, publicado el veinte de marzo de 1997.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="156.html">156 🔗.</a> Artículo 73 y 89 📅 <time datetime="2004-04-05" class="reforma-fecha">2004-04-05</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona la fracción XXIX-M al artículo 73 y se reforma la fracción VI del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="155.html">155 🔗.</a> Artículos 63 y 77 📅 <time datetime="2003-10-29" class="reforma-fecha">2003-10-29</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el diverso que reforma el párrafo primero del artículo 63 y la fracción IV del artículo 77 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="154.html">154 🔗.</a> Artículo 73 📅 <time datetime="2003-09-29" class="reforma-fecha">2003-09-29</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el diverso por el que se adiciona una fracción XXIX - K al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="153.html">153 🔗.</a> Artículo 3 y 31 📅 <time datetime="2002-11-12" class="reforma-fecha">2002-11-12</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el diverso por el que se adiciona el artículo 3o., en su párrafo primero, fracciones III, V y VI, y el artículo 31 en su fracción I, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="152.html">152 🔗.</a> Artículo 113 📅 <time datetime="2002-06-14" class="reforma-fecha">2002-06-14</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el diverso por el que se modifica la denominación del Título Cuarto y se adiciona un segundo párrafo al artículo 113 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="151.html">151 🔗.</a> Artículos 1o, 2o, 4o, 18 y 115 📅 <time datetime="2001-08-14" class="reforma-fecha">2001-08-14</time></p>
+<p class="reforma-resumen">DECRETO por el que se aprueba el diverso por el que se adicionan un segundo y tercer párrafos al artículo 1o., se reforma el artículo 2o., se deroga el párrafo primero del artículo 4o.; y se adicionan un sexto párrafo al artículo 18, y un último párrafo a la fracción tercera del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="150.html">150 🔗.</a> Artículo 73 📅 <time datetime="2000-09-21" class="reforma-fecha">2000-09-21</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformada la fracción XXV del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="149.html">149 🔗.</a> Artículo 20 📅 <time datetime="2000-09-21" class="reforma-fecha">2000-09-21</time></p>
+<p class="reforma-resumen">DECRETO por el que se declaran reformadas, adicionadas y derogadas diversas disposiciones del artículo 20 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="148.html">148 🔗.</a> Artículo 4 📅 <time datetime="2000-04-07" class="reforma-fecha">2000-04-07</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado y adicionado el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="147.html">147 🔗.</a> Artículo 115 📅 <time datetime="1999-12-23" class="reforma-fecha">1999-12-23</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado y adicionado el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="146.html">146 🔗.</a> Artículo 102 apartado B 📅 <time datetime="1999-09-13" class="reforma-fecha">1999-09-13</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma y adiciona el artículo 102 apartado B de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="145.html">145 🔗.</a> Artículos 73, 74, 78 y 79 📅 <time datetime="1999-07-30" class="reforma-fecha">1999-07-30</time></p>
+<p class="reforma-resumen">DECRETO por el que se declaran reformados los artículos 73, 74, 78 y 79 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="144.html">144 🔗.</a> Artículo 58 📅 <time datetime="1999-07-29" class="reforma-fecha">1999-07-29</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el artículo 58 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="143.html">143 🔗.</a> Artículo 73 📅 <time datetime="1999-06-28" class="reforma-fecha">1999-06-28</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara la adición de una fracción XXIX - J al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="142.html">142 🔗.</a> Artículo 73 📅 <time datetime="1999-06-28" class="reforma-fecha">1999-06-28</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformada la fracción XXIX - H y se adiciona una fracción XXIX - I al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="141.html">141 🔗.</a> Artículos 4 y 25 📅 <time datetime="1999-06-28" class="reforma-fecha">1999-06-28</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara la adición de un párrafo quinto al artículo 4o. Constitucional y se reforma el párrafo primero del artículo 25 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="140.html">140 🔗.</a> Artículos 94, 97, 100 y 107 📅 <time datetime="1999-06-11" class="reforma-fecha">1999-06-11</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 94, 97, 100 y 107 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="139.html">139 🔗.</a> Artículos 16, 19, 22 y 123 📅 <time datetime="1999-03-08" class="reforma-fecha">1999-03-08</time></p>
+<p class="reforma-resumen">DECRETO por el que se declaran reformados los artículos 16, 19, 22 y 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="138.html">138 🔗.</a> Artículo 3o. transitorio del decreto previo 📅 <time datetime="1999-02-26" class="reforma-fecha">1999-02-26</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el artículo 3o. transitorio, del Decreto por el que se reformaron los artículos 30, 32 y 37 de la Constitución Política de los Estados Unidos Mexicanos, publicado el 20 de marzo de 1997.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="137.html">137 🔗.</a> Artículos 30, 32 y 37 📅 <time datetime="1997-03-20" class="reforma-fecha">1997-03-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se declaran reformados los artículos 30, 32 y 37 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="136.html">136 🔗.</a> Artículos 35, 36, 41, 54, 56, 60, 73, 74, 94, 98, 99, 101, 105, 108, 110, 111, 116 y 122 📅 <time datetime="1996-08-22" class="reforma-fecha">1996-08-22</time></p>
+<p class="reforma-resumen">DECRETO mediante el cual se declaran reformados diversos artículos de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="135.html">135 🔗.</a> Artículos 16, 20, 21, 22 y 73 📅 <time datetime="1996-07-03" class="reforma-fecha">1996-07-03</time></p>
+<p class="reforma-resumen">DECRETO mediante el cual se declaran reformados los artículos 16, 20 fracción I y penúltimo párrafo, 21, 22 y 73 fracción XXI de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="134.html">134 🔗.</a> Artículo 28 📅 <time datetime="1995-03-02" class="reforma-fecha">1995-03-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se declara reformado el cuarto párrafo del artículo 28 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="133.html">133 🔗.</a> Artículos 21, 55, 73, 76, 79, 89, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 110, 111, 116, 122 y 123 📅 <time datetime="1994-12-31" class="reforma-fecha">1994-12-31</time></p>
+<p class="reforma-resumen">DECRETO mediante el cual se declaran reformados los artículos 21, 55, 73, 76, 79, 89, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 110, 111, 116, 122 y 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="132.html">132 🔗.</a> Artículo 82 📅 <time datetime="1994-07-01" class="reforma-fecha">1994-07-01</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción I del Artículo 82 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="131.html">131 🔗.</a> Artículo 41 📅 <time datetime="1994-04-19" class="reforma-fecha">1994-04-19</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los párrafos octavo, noveno, decimoséptimo y decimoctavo del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="130.html">130 🔗.</a> Artículos 31, 44, 73, 74, 76, 79, 89, 104, 105, 107, 119, 122 📅 <time datetime="1993-10-25" class="reforma-fecha">1993-10-25</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 31, 44, 73, 74, 79, 89, 104, 105, 107, 122, así como la denominación del título quinto, adición de una fracción IX al artículo 76 y un primer párrafo al 119 y se deroga la fracción XVII del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="129.html">129 🔗.</a> Artículos 16, 19, 20, 107 y 119 📅 <time datetime="1993-09-03" class="reforma-fecha">1993-09-03</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 16, 19, 20 y 119 y se deroga la fracción XVIII del artículo 107 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="128.html">128 🔗.</a> Artículos 41, 54, 56, 60, 63, 74 y 100 📅 <time datetime="1993-09-03" class="reforma-fecha">1993-09-03</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 41, 54, 56, 60, 63, 74 y 100 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="127.html">127 🔗.</a> Artículos 65 y 66 📅 <time datetime="1993-09-03" class="reforma-fecha">1993-09-03</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 65 y 66 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="126.html">126 🔗.</a> Artículos 28, 73 y 123 📅 <time datetime="1993-08-20" class="reforma-fecha">1993-08-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 28, 73 y 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="125.html">125 🔗.</a> Artículo 82 📅 <time datetime="1993-08-20" class="reforma-fecha">1993-08-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona la fracción III del artículo 82 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="124.html">124 🔗.</a> Artículos 3o. y 31 fracción I 📅 <time datetime="1993-03-05" class="reforma-fecha">1993-03-05</time></p>
+<p class="reforma-resumen">DECRETO que declara reformados los artículos 3o. y 31 fracción I, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="123.html">123 🔗.</a> Artículo 102 📅 <time datetime="1992-01-28" class="reforma-fecha">1992-01-28</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el Artículo 102 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="122.html">122 🔗.</a> Artículo 4 📅 <time datetime="1992-01-28" class="reforma-fecha">1992-01-28</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el Artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="121.html">121 🔗.</a> Artículos 3, 5, 24, 27 y 130 📅 <time datetime="1992-01-28" class="reforma-fecha">1992-01-28</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 3o., 5o., 24, 27, 130 y se adiciona el Artículo Decimoséptimo Transitorio de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="120.html">120 🔗.</a> Artículo 27 📅 <time datetime="1992-01-06" class="reforma-fecha">1992-01-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 27 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="119.html">119 🔗.</a> Artículos 28 y 123 📅 <time datetime="1990-06-27" class="reforma-fecha">1990-06-27</time></p>
+<p class="reforma-resumen">DECRETO que deroga el párrafo quinto del Artículo 28, modifica y adiciona el inciso a) de la fracción XXXI del apartado A del Artículo 123 y reforma la fracción XIII bis del apartado B del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="118.html">118 🔗.</a> Artículos 5, 35, 36, 41, 54, 60, 73 y transitorios 17, 18 y 19 📅 <time datetime="1990-04-06" class="reforma-fecha">1990-04-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman y adicionan los artículos 5, 35 fracción III, 36 fracción I, 41, 54, 60 y 73 fracción VI, base 3a. y se derogan los artículos transitorios 17, 18 y 19, todos de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="117.html">117 🔗.</a> Artículo 89 📅 <time datetime="1988-05-11" class="reforma-fecha">1988-05-11</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la Fracción X del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="116.html">116 🔗.</a> Artículos 27 y 73 📅 <time datetime="1987-08-10" class="reforma-fecha">1987-08-10</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo tercero del artículo 27; y se adiciona una fracción XXIX-G al artículo 73 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="115.html">115 🔗.</a> Artículo 78 📅 <time datetime="1987-08-10" class="reforma-fecha">1987-08-10</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 78; y se adiciona el artículo Décimo Noveno Transitorio a la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="114.html">114 🔗.</a> Artículos 73, 74, 79, 89, 110, 111 y 127 📅 <time datetime="1987-08-10" class="reforma-fecha">1987-08-10</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los artículos 73 fracción VI, 79 fracción V, 89 fracciones II y XVII, 110 primer párrafo, 111 primer párrafo y 127; y se deroga la fracción VI del artículo 74 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="113.html">113 🔗.</a> Artículos 73, 94, 97, 101, 104 y 107 📅 <time datetime="1987-08-10" class="reforma-fecha">1987-08-10</time></p>
+<p class="reforma-resumen">DECRETO por el que ese adicionan la fracción XXIX-H al artículo 73, la fracción I-B al artículo 104 y un párrafo final a la fracción V del artículo 107; se reforma el artículo 94, los párrafos primero y segundo del artículo 97, el artículo 101, el inciso a) de la fracción III, el primer párrafo y el inciso b) de la fracción V y las fracciones VI, VIII y XI del artículo 107; y se derogan los párrafos segundo, tercero y cuarto de la fracción I del artículo 104 y el segundo párrafo de la fracción IX del artículo 107 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="112.html">112 🔗.</a> Artículo 74 📅 <time datetime="1987-03-17" class="reforma-fecha">1987-03-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo sexto de la fracción IV del Artículo 74 de la Constitución General de la República, para quedar en los términos que se indican.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="111.html">111 🔗.</a> Artículo 17, 46, 115 y 116 📅 <time datetime="1987-03-17" class="reforma-fecha">1987-03-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los Artículo 17, 46, 115, y 116 de la Constitución Política de los Estados Unidos Mexicanos, para quedar en los términos que se indican.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="110.html">110 🔗.</a> Artículo 123 📅 <time datetime="1986-12-23" class="reforma-fecha">1986-12-23</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción VI del inciso A) del Artículo 123 de la Constitución General de la República, para quedar como se indica.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="109.html">109 🔗.</a> Artículos 52, 53, 54, 56, 60, 77 y Décimo Octavo Transitorio 📅 <time datetime="1986-12-15" class="reforma-fecha">1986-12-15</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los Artículos 52; 53, Segundo Párrafo; 54, Primer Párrafo y Fracciones II, III y IV; 56; 60; 77, Fracción IV y Décimo Octavo Transitorio de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="108.html">108 🔗.</a> Artículos 106 y 107 📅 <time datetime="1986-04-07" class="reforma-fecha">1986-04-07</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los Artículos 106 y 107, Fracción II de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="107.html">107 🔗.</a> Artículos 65, 66 y 69 📅 <time datetime="1986-04-07" class="reforma-fecha">1986-04-07</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los Artículos 65, 66 y 69 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="106.html">106 🔗.</a> Artículo 79 📅 <time datetime="1985-02-08" class="reforma-fecha">1985-02-08</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona el Artículo 79 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="105.html">105 🔗.</a> Artículo 20 📅 <time datetime="1985-01-14" class="reforma-fecha">1985-01-14</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción I del Artículo 20 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="104.html">104 🔗.</a> Artículo 4o. 📅 <time datetime="1983-02-07" class="reforma-fecha">1983-02-07</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="103.html">103 🔗.</a> Artículo 115 📅 <time datetime="1983-02-03" class="reforma-fecha">1983-02-03</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma y adiciona el artículo 115 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="102.html">102 🔗.</a> Artículos 16, 25, 26, 27, 28 y 73 📅 <time datetime="1983-02-03" class="reforma-fecha">1983-02-03</time></p>
+<p class="reforma-resumen">DECRETO que reforma y adiciona los artículos 16, 25, 26, 27, fracciones XIX y XX; 28, 73, fracciones XXIX-D; XXIX-E; y XXIX-F de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="101.html">101 🔗.</a> Artículo 21 📅 <time datetime="1983-02-03" class="reforma-fecha">1983-02-03</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el Artículo 21 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="100.html">100 🔗.</a> Artículo 4 📅 <time datetime="1983-02-03" class="reforma-fecha">1983-02-03</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona con un párrafo penúltimo el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="99.html">99 🔗.</a> Artículos 22, 73, 74, 76, 89, 94, 97, 108, 109, 110, 111, 112, 113, 114, 127 y 134 📅 <time datetime="1982-12-28" class="reforma-fecha">1982-12-28</time></p>
+<p class="reforma-resumen">DECRETO de reformas y adiciones al Título Cuarto que comprende los artículos del 108 al 114; así como los artículos 22, 73 fracción VI base 4a., 74 fracción V, 76 fracción VII, 94, 97, 127 y 134 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="98.html">98 🔗.</a> Artículo 74 📅 <time datetime="1982-11-17" class="reforma-fecha">1982-11-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo segundo de la fracción IV del artículo 74 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="97.html">97 🔗.</a> Artículo 28 📅 <time datetime="1982-11-17" class="reforma-fecha">1982-11-17</time></p>
+<p class="reforma-resumen">DECRETO que modifica el artículo 73 en sus fracciones X y XVIII, y adiciona los artículos 28 y 123, apartado B, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="96.html">96 🔗.</a> Artículo 60 📅 <time datetime="1981-04-22" class="reforma-fecha">1981-04-22</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el Primer Párrafo del Artículo 60 de la Constitución Política de los Estado Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="95.html">95 🔗.</a> Artículo 117 📅 <time datetime="1981-04-21" class="reforma-fecha">1981-04-21</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la Fracción VIII del Artículo 117 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="94.html">94 🔗.</a> Artículos 29, 90 y 92 📅 <time datetime="1981-04-21" class="reforma-fecha">1981-04-21</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman los Artículos 29, 90 y 92 de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="93.html">93 🔗.</a> Artículo 78 📅 <time datetime="1980-12-29" class="reforma-fecha">1980-12-29</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el Artículo 78 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="92.html">92 🔗.</a> Artículo 3 📅 <time datetime="1980-06-09" class="reforma-fecha">1980-06-09</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona con una fracción VIII el artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos y cambia el número de la última fracción del mismo artículo.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="91.html">91 🔗.</a> Artículo 4 📅 <time datetime="1980-03-18" class="reforma-fecha">1980-03-18</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un tercer párrafo al Artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="90.html">90 🔗.</a> Artículo 107 📅 <time datetime="1979-08-06" class="reforma-fecha">1979-08-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se modifican las fracciones V y VI del artículo 107 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="89.html">89 🔗.</a> Artículo 123 📅 <time datetime="1978-12-19" class="reforma-fecha">1978-12-19</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un párrafo inicial al Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="88.html">88 🔗.</a> Artículo 123 📅 <time datetime="1978-01-09" class="reforma-fecha">1978-01-09</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma a la fracción XXXI, del Apartado &quot;A&quot; del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="87.html">87 🔗.</a> Artículo 123 📅 <time datetime="1978-01-09" class="reforma-fecha">1978-01-09</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona la fracción XII y se reforma la fracción XIII, ambas del Apartado &quot;A&quot;, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="86.html">86 🔗.</a> Artículos 6, 41, 51, 52, 53, 54, 55, 60, 61, 65, 70, 73, 74, 76, 93, 97 y 115 📅 <time datetime="1977-12-06" class="reforma-fecha">1977-12-06</time></p>
+<p class="reforma-resumen">DECRETO que reforma y adiciona los artículos 6o., 41, 51, 52, 53, 54, 55, 60, 61, 65, 70, 73, 74, 76, 93, 97 y 115 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="85.html">85 🔗.</a> Artículo 18 📅 <time datetime="1977-02-04" class="reforma-fecha">1977-02-04</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona un quinto párrafo al Artículo 18 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="84.html">84 🔗.</a> Artículos 27, 73 y 115 📅 <time datetime="1976-02-06" class="reforma-fecha">1976-02-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el párrafo tercero del artículo 27; se adicionan el artículo 73 con la fracción XXIX-C y el artículo 115 con las fracciones IV y V, de la Constitución Política de los Estados Unidos Mexicanos .</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="83.html">83 🔗.</a> Artículo 27 📅 <time datetime="1976-02-06" class="reforma-fecha">1976-02-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona el artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, para establecer una zona económica exclusiva situada fuera del mar territorial.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="82.html">82 🔗.</a> Artículo 107 📅 <time datetime="1975-02-17" class="reforma-fecha">1975-02-17</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma la fracción XIV del Artículo 107 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="81.html">81 🔗.</a> Artículo 123 📅 <time datetime="1975-02-06" class="reforma-fecha">1975-02-06</time></p>
+<p class="reforma-resumen">DECLARATORIA por la que se adiciona la fracción XXXI del Artículo 123, Apartado A, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="80.html">80 🔗.</a> Artículos 27 y 73 📅 <time datetime="1975-02-06" class="reforma-fecha">1975-02-06</time></p>
+<p class="reforma-resumen">DECLARATORIA por la que se adiciona el párrafo sexto y un séptimo párrafo al artículo 27 y se adiciona la fracción X del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="79.html">79 🔗.</a> Artículos 4, 5, 30 y 123 📅 <time datetime="1974-12-31" class="reforma-fecha">1974-12-31</time></p>
+<p class="reforma-resumen">DECRETO que Reforma y Adiciona los Artículos 4o., 5o., 30 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en relación con la Igualdad Jurídica de la Mujer.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="78.html">78 🔗.</a> Artículos 27, 43, 45, 52, 55, 73, 74, 76, 79, 82, 89, 104, 107, 111, 123 y 131 📅 <time datetime="1974-10-08" class="reforma-fecha">1974-10-08</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforman el Artículo 43 y demás relativos de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="77.html">77 🔗.</a> Artículo 107 📅 <time datetime="1974-03-20" class="reforma-fecha">1974-03-20</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona el Artículo 107 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="76.html">76 🔗.</a> Artículo 93 📅 <time datetime="1974-01-31" class="reforma-fecha">1974-01-31</time></p>
+<p class="reforma-resumen">DECRETO que reforma y adiciona el Artículo 93 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="75.html">75 🔗.</a> Artículo 123 📅 <time datetime="1972-11-10" class="reforma-fecha">1972-11-10</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el inciso f) de la fracción XI y se adiciona con el párrafo segundo la fracción XIII, del Apartado B) del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="74.html">74 🔗.</a> Artículo 123 📅 <time datetime="1972-02-14" class="reforma-fecha">1972-02-14</time></p>
+<p class="reforma-resumen">REFORMA a la fracción XII del Apartado A del Artículo 123 Constitución Política de los Estados Unidos Mexicanos, que la Comisión Permanente del H. Congreso de la Unión declara que ha sido aprobada.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="73.html">73 🔗.</a> Artículos 52, 54, 55 y 58 📅 <time datetime="1972-02-14" class="reforma-fecha">1972-02-14</time></p>
+<p class="reforma-resumen">REFORMAS y Adiciones a los artículos 52, 54 fracciones I, II y III; 55, fracción II; y 58 de la Constitución Política de los Estados Unidos Mexicanos, que la Comisión Permanente del H. Congreso de la Unión declara que han sido aprobadas.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="72.html">72 🔗.</a> Artículo 10 📅 <time datetime="1971-10-22" class="reforma-fecha">1971-10-22</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 10 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="71.html">71 🔗.</a> Artículo 73 📅 <time datetime="1971-07-06" class="reforma-fecha">1971-07-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona la base 4a. de la fracción XVI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="70.html">70 🔗.</a> Artículos 74 y 79 📅 <time datetime="1971-07-06" class="reforma-fecha">1971-07-06</time></p>
+<p class="reforma-resumen">DECRETO por el que se reforma el artículo 74 y se adiciona el 79 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="69.html">69 🔗.</a> Artículo 30 📅 <time datetime="1969-12-26" class="reforma-fecha">1969-12-26</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción II del inciso A) del artículo 30 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="68.html">68 🔗.</a> Artículo 34 📅 <time datetime="1969-12-22" class="reforma-fecha">1969-12-22</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 34 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="67.html">67 🔗.</a> Artículos 94, 98, 100, 102, 104, 105 y 107 📅 <time datetime="1967-10-25" class="reforma-fecha">1967-10-25</time></p>
+<p class="reforma-resumen">DECRETO que reforma y adiciona los artículos 94, 98, 100, 102, 104 fracción I, 105 y 107 fracción II párrafo final, III, IV, V, VI, VIII, XIII y XVI, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="66.html">66 🔗.</a> Artículo 73 📅 <time datetime="1967-10-24" class="reforma-fecha">1967-10-24</time></p>
+<p class="reforma-resumen">DECRETO que declara adicionado el Artículo 73 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="65.html">65 🔗.</a> Artículos 79, 88, 89 y 135 📅 <time datetime="1966-10-21" class="reforma-fecha">1966-10-21</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 79, 88, 89 y 135 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="64.html">64 🔗.</a> Artículos 73, 89 y 117 📅 <time datetime="1966-10-21" class="reforma-fecha">1966-10-21</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 73, 89 y 117 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="63.html">63 🔗.</a> Artículo 73 📅 <time datetime="1966-01-13" class="reforma-fecha">1966-01-13</time></p>
+<p class="reforma-resumen">DECRETO que declara adicionada la fracción XXV del artículo 73 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="62.html">62 🔗.</a> Artículo 18 📅 <time datetime="1965-02-23" class="reforma-fecha">1965-02-23</time></p>
+<p class="reforma-resumen">DECRETO que reforma y adiciona el artículo 18 Constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="61.html">61 🔗.</a> Artículos 54 y 63 📅 <time datetime="1963-06-22" class="reforma-fecha">1963-06-22</time></p>
+<p class="reforma-resumen">DECRETO de Reformas y Adiciones a los artículos 54 y 63 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="60.html">60 🔗.</a> Artículo 123 📅 <time datetime="1962-11-21" class="reforma-fecha">1962-11-21</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="59.html">59 🔗.</a> Artículo 107 📅 <time datetime="1962-11-02" class="reforma-fecha">1962-11-02</time></p>
+<p class="reforma-resumen">DECRETO por el que se adiciona con un párrafo final la fracción II del artículo 107 de la Constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="58.html">58 🔗.</a> Artículo 123 📅 <time datetime="1961-11-27" class="reforma-fecha">1961-11-27</time></p>
+<p class="reforma-resumen">DECRETO que reforma el párrafo segundo de la fracción IV del inciso B del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="57.html">57 🔗.</a> Artículo 27 📅 <time datetime="1960-12-29" class="reforma-fecha">1960-12-29</time></p>
+<p class="reforma-resumen">DECRETO que declara adicionado el párrafo sexto del Artículo 27 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="56.html">56 🔗.</a> Artículo 52 📅 <time datetime="1960-12-20" class="reforma-fecha">1960-12-20</time></p>
+<p class="reforma-resumen">DECRETO que reforma reforma el artículo 52 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="55.html">55 🔗.</a> Artículo 123 📅 <time datetime="1960-12-05" class="reforma-fecha">1960-12-05</time></p>
+<p class="reforma-resumen">DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="54.html">54 🔗.</a> Artículos 27, 42 y 48 📅 <time datetime="1960-01-20" class="reforma-fecha">1960-01-20</time></p>
+<p class="reforma-resumen">DECRETO que reforma los párrafos cuarto, quinto, sexto y séptimo fracción I del artículo 27 y los artículos 42 y 48 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="53.html">53 🔗.</a> Artículos 34 y 115 📅 <time datetime="1953-10-17" class="reforma-fecha">1953-10-17</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 34 y 115 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="52.html">52 🔗.</a> Artículos 43 y 45 📅 <time datetime="1952-01-16" class="reforma-fecha">1952-01-16</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 43 y 45 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="51.html">51 🔗.</a> Artículo 52 📅 <time datetime="1951-06-11" class="reforma-fecha">1951-06-11</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 52 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="50.html">50 🔗.</a> Artículos 49 y 131 📅 <time datetime="1951-03-28" class="reforma-fecha">1951-03-28</time></p>
+<p class="reforma-resumen">DECRETO que adiciona el artículo 131 y reforma el artículo 49 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="49.html">49 🔗.</a> Artículos 73, 94, 97, 98 y 107 📅 <time datetime="1951-02-19" class="reforma-fecha">1951-02-19</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 73, fracción VI, base cuarta, párrafo último; 94, 97, párrafo primero, 98 y 107 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="48.html">48 🔗.</a> Artículo 73 📅 <time datetime="1949-02-10" class="reforma-fecha">1949-02-10</time></p>
+<p class="reforma-resumen">DECRETO que adiciona la fracción XXIX del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="47.html">47 🔗.</a> Artículo 27 📅 <time datetime="1948-12-02" class="reforma-fecha">1948-12-02</time></p>
+<p class="reforma-resumen">DECRETO que declara adicionada la fracción I del artículo 27 de la Constitución de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="46.html">46 🔗.</a> Artículo 20 📅 <time datetime="1948-12-02" class="reforma-fecha">1948-12-02</time></p>
+<p class="reforma-resumen">DECRETO que declara reformada y adicionada la fracción I del artículo 20 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="45.html">45 🔗.</a> Artículo 73 📅 <time datetime="1947-12-29" class="reforma-fecha">1947-12-29</time></p>
+<p class="reforma-resumen">DECRETO que adiciona la fracción X del artículo 73 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="44.html">44 🔗.</a> Artículo 115 📅 <time datetime="1947-02-12" class="reforma-fecha">1947-02-12</time></p>
+<p class="reforma-resumen">DECRETO que adiciona el párrafo primero de la fracción primera del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="43.html">43 🔗.</a> Artículo 27 📅 <time datetime="1947-02-12" class="reforma-fecha">1947-02-12</time></p>
+<p class="reforma-resumen">DECRETO que reforma las fracciones X, XIV y XV del artículo 27 de la CONSTITUCIÓN Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="42.html">42 🔗.</a> Artículos 73 y 117 📅 <time datetime="1946-12-30" class="reforma-fecha">1946-12-30</time></p>
+<p class="reforma-resumen">DECRETO por el cual se reforma la fracción VIII del artículo 73 y adiciona la fracción VIII del artículo 117 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="41.html">41 🔗.</a> Artículo 3 📅 <time datetime="1946-12-30" class="reforma-fecha">1946-12-30</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 3º de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="40.html">40 🔗.</a> Artículo 104 📅 <time datetime="1946-12-30" class="reforma-fecha">1946-12-30</time></p>
+<p class="reforma-resumen">DECRETO que se reforma la fracción I del artículo 104 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="39.html">39 🔗.</a> Artículo 27 📅 <time datetime="1945-04-21" class="reforma-fecha">1945-04-21</time></p>
+<p class="reforma-resumen">DECRETO que reforma el párrafo V del artículo 27 Constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="38.html">38 🔗.</a> Artículos 73, 94 y 111 📅 <time datetime="1944-09-21" class="reforma-fecha">1944-09-21</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 73, fracción VI, base 4 a ; 94 y 111 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="37.html">37 🔗.</a> Artículos 32, 73, 76 y 89 📅 <time datetime="1944-02-10" class="reforma-fecha">1944-02-10</time></p>
+<p class="reforma-resumen">DECRETO que modifica los artículos 32, 73, fracción XVI; 76, fracción II, y 89, fracciones IV, V y VI, de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="36.html">36 🔗.</a> Artículos 82 y 115 📅 <time datetime="1943-01-08" class="reforma-fecha">1943-01-08</time></p>
+<p class="reforma-resumen">DECRETO que reforma las fracciones V y VI del artículo 82 y el párrafo tercero de la fracción III del 115 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="35.html">35 🔗.</a> Artículo 52 📅 <time datetime="1942-12-30" class="reforma-fecha">1942-12-30</time></p>
+<p class="reforma-resumen">DECRETO por el cual se reforma el artículo 52 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="34.html">34 🔗.</a> Artículos 73 y 123 📅 <time datetime="1942-11-18" class="reforma-fecha">1942-11-18</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 73, en su fracción X, y adiciona el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="33.html">33 🔗.</a> Artículo 5 📅 <time datetime="1942-11-17" class="reforma-fecha">1942-11-17</time></p>
+<p class="reforma-resumen">DECRETO que reforma el segundo párrafo del artículo 5 o constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="32.html">32 🔗.</a> Artículos 73 y 117 📅 <time datetime="1942-10-24" class="reforma-fecha">1942-10-24</time></p>
+<p class="reforma-resumen">DECRETO que modifica los artículos 73 y 117 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="31.html">31 🔗.</a> Artículo 73 📅 <time datetime="1940-12-14" class="reforma-fecha">1940-12-14</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción VI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="30.html">30 🔗.</a> Artículo 73 📅 <time datetime="1940-12-14" class="reforma-fecha">1940-12-14</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción X del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="29.html">29 🔗.</a> Artículo 27 📅 <time datetime="1940-11-09" class="reforma-fecha">1940-11-09</time></p>
+<p class="reforma-resumen">DECRETO que adiciona el párrafo sexto del artículo 27 constitucional.- (Petróleo).</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="28.html">28 🔗.</a> Artículos 97 y 102 📅 <time datetime="1940-09-11" class="reforma-fecha">1940-09-11</time></p>
+<p class="reforma-resumen">DECRETO que reforma los párrafos IV del artículo 97 y I del artículo 102 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="27.html">27 🔗.</a> Artículo 123 📅 <time datetime="1938-12-31" class="reforma-fecha">1938-12-31</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción XVIII del artículo 123 Constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="26.html">26 🔗.</a> Artículo 49 📅 <time datetime="1938-08-12" class="reforma-fecha">1938-08-12</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 49 constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="25.html">25 🔗.</a> Artículo 27 📅 <time datetime="1937-12-06" class="reforma-fecha">1937-12-06</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción VII del artículo 27 constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="24.html">24 🔗.</a> Artículo 73 📅 <time datetime="1935-01-18" class="reforma-fecha">1935-01-18</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción X del artículo 73 constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="23.html">23 🔗.</a> Artículos 43 y 45 📅 <time datetime="1935-01-16" class="reforma-fecha">1935-01-16</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 43 y 45 constitucionales.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="22.html">22 🔗.</a> Artículo 32 📅 <time datetime="1934-12-15" class="reforma-fecha">1934-12-15</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 32 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="21.html">21 🔗.</a> Artículos 73, 94 y 95 📅 <time datetime="1934-12-15" class="reforma-fecha">1934-12-15</time></p>
+<p class="reforma-resumen">DECRETO que reforma el último párrafo de la base 4ª de la fracción VI del artículo 73, el artículo 94 y las fracciones II y III del 95 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="20.html">20 🔗.</a> Artículos 3 y 73 📅 <time datetime="1934-12-13" class="reforma-fecha">1934-12-13</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 3º y la fracción XXV del 73 constitucionales.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="19.html">19 🔗.</a> Artículo 45 📅 <time datetime="1934-03-22" class="reforma-fecha">1934-03-22</time></p>
+<p class="reforma-resumen">DECRETO que adiciona el artículo 45 constitucional.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="18.html">18 🔗.</a> Artículo 104 📅 <time datetime="1934-01-18" class="reforma-fecha">1934-01-18</time></p>
+<p class="reforma-resumen">DECRETO por lo cual se reforma la fracción I del artículo 104 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="17.html">17 🔗.</a> Artículo 73 📅 <time datetime="1934-01-18" class="reforma-fecha">1934-01-18</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción X del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos. (Facultades del Congreso).</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="16.html">16 🔗.</a> Artículos 30, 37, 73 y 133 📅 <time datetime="1934-01-18" class="reforma-fecha">1934-01-18</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 30, 37, 73, fracción XVI y 133 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="15.html">15 🔗.</a> Artículo 42 📅 <time datetime="1934-01-18" class="reforma-fecha">1934-01-18</time></p>
+<p class="reforma-resumen">DECRETO que reforma los artículos 42 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="14.html">14 🔗.</a> Artículo 27 📅 <time datetime="1934-01-10" class="reforma-fecha">1934-01-10</time></p>
+<p class="reforma-resumen">DECRETO que reforma el artículo 27 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="13.html">13 🔗.</a> Artículo 123 📅 <time datetime="1933-11-04" class="reforma-fecha">1933-11-04</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción IX del artículo 123 Constitucional. (Salario mínimo).</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="12.html">12 🔗.</a> Artículos 51, 55, 56, 58, 59, 73, 79, 83, 84, 85 y 115 📅 <time datetime="1933-04-29" class="reforma-fecha">1933-04-29</time></p>
+<p class="reforma-resumen">DECRETO que reforma varios artículos de la Constitución General de la República (Elección de Poderes Federales).</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="11.html">11 🔗.</a> Artículo 73 📅 <time datetime="1933-04-27" class="reforma-fecha">1933-04-27</time></p>
+<p class="reforma-resumen">DECRETO que reforma la fracción X del artículo 73 de la Constitución General de la República, facultando al Congreso para expedir las leyes del trabajo reglamentarias del artículo 123 de la propia Constitución.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="10.html">10 🔗.</a> Artículos 43 y 45 📅 <time datetime="1931-12-19" class="reforma-fecha">1931-12-19</time></p>
+<p class="reforma-resumen">DECRETO que modifica los artículos 43 y 45 de la Constitución General de la República, suprimiendo el Territorio de Quintana Roo.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo">9.</p>
+<p class="reforma-resumen">DECRETO por el cual se modifican los artículos 43 y 45 de la Constitución Política de los Estados Unidos Mexicanos.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="8.html">8 🔗.</a> Artículos 73 y 123 📅 <time datetime="1929-09-06" class="reforma-fecha">1929-09-06</time></p>
+<p class="reforma-resumen">LEY por la cual se reforman los artículos 73 y 123 de la Constitución General de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="7.html">7 🔗.</a> Artículo 73 📅 <time datetime="1928-08-20" class="reforma-fecha">1928-08-20</time></p>
+<p class="reforma-resumen">LEY que reforma las bases 1a., 2a. y 3a. de la fracción VI del artículo 73 de la Constitución Federal.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="6.html">6 🔗.</a> Artículos 52 y 115 📅 <time datetime="1928-08-20" class="reforma-fecha">1928-08-20</time></p>
+<p class="reforma-resumen">LEY que reforma el artículo 52 y el párrafo cuarto de la fracción III del art. 115 de la Constitución Federal.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="5.html">5 🔗.</a> Artículos 73, 74, 76, 79, 89, 94, 96, 97, 98, 99, 100 y 111 📅 <time datetime="1928-08-20" class="reforma-fecha">1928-08-20</time></p>
+<p class="reforma-resumen">LEY que reforma los artículo 73, 74, 76, 79, 89, 94, 96, 97, 98, 99, 100, y 111 de la Constitución Política de la República.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="4.html">4 🔗.</a> Artículo 83 📅 <time datetime="1928-01-24" class="reforma-fecha">1928-01-24</time></p>
+<p class="reforma-resumen">DECRETO por el cual se reforma el artículo 83 de la Constitución General.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="3.html">3 🔗.</a> Artículos 82 y 83 📅 <time datetime="1927-01-22" class="reforma-fecha">1927-01-22</time></p>
+<p class="reforma-resumen">DECRETO por el cual se reforman los artículos 82 y 83 de la Constitución Federal.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="2.html">2 🔗.</a> Artículos 67, 69, 72, 79, 84 y 89 📅 <time datetime="1923-11-24" class="reforma-fecha">1923-11-24</time></p>
+<p class="reforma-resumen">DECRETO reformando varios artículos de la Constitución Política de la República, en lo relativo a sesiones ordinarias y extraordinarias del H. Congreso de la Unión.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo"><a rel="bookmark" href="1.html">1 🔗.</a> Artículos 73 y transitorio 14 📅 <time datetime="1921-07-08" class="reforma-fecha">1921-07-08</time></p>
+<p class="reforma-resumen">DECRETO reformando el artículo 14 transitorio y la fracción XXVII del artículo 73 de la Constitución, relativo a planteles de Instrucción Pública.</p>
+<hr class="reforma-sep">
+</div>
+<div class="reforma">
+<p class="reforma-titulo">0.</p>
+<p class="reforma-resumen">CONSTITUCIÓN Política de los Estados Unidos Mexicanos, que reforma la de 5 de febrero de 1857.</p>
+<hr class="reforma-sep">
+</div>
+</body>
+</html>

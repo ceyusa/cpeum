@@ -1,0 +1,1550 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPEUM — Artículo 123 — trazabilidad</title>
+    <meta name="description" content="Constitución Política de los Estados Unidos Mexicanos — texto reconstruido a partir de decretos constitucionales desde 1917" />
+    <meta property="og:title" content="CPEUM — Artículo 123 — trazabilidad" />
+    <meta property="og:description" content="Constitución Política de los Estados Unidos Mexicanos — texto reconstruido a partir de decretos constitucionales desde 1917" />
+    <meta property="og:image" content="https://cpeum.mx/img/cpeum.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://cpeum.mx/blame/123.html" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CPEUM — Artículo 123 — trazabilidad" />
+    <meta name="keywords" content="constitución, méxico, cpeum, derechos humanos, legislación, historia constitucional" />
+    <meta name="author" content="Víctor Jáquez" />
+    <link rel="canonical" href="https://cpeum.mx/blame/123.html" />
+    <link rel="author" href="../humans.txt" />
+    <link rel="icon" href="../img/cpeum.ico" sizes="48x48" />
+    <link rel="icon" href="../img/cpeum-32x32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="../img/cpeum-16x16.png" sizes="16x16" type="image/png" />
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png" type="image/png" />
+<style>
+/* CSS compartido del "chrome" del sitio: paleta, base tipográfica del cuerpo,
+   banner superior fijo y botón hamburguesa. Estas reglas son idénticas en
+   todas las páginas del sitio (artículos de la CPEUM, decretos y
+   trazabilidad), por lo que aquí viven una sola vez y las consumen
+   scripts/rst2html5.py (vía docutils.conf), scripts/generar_reformas.js y
+   scripts/generar_blame.py. */
+
+:root {
+	color-scheme: light dark;
+	--fondo: #ffffff;
+	--fondo-suave: #f4f6f8;
+	--tinta: #1b1e24;
+	--tinta-suave: #59616d;
+	--linea: #dfe3e8;
+	--acento: #1d4e89;
+	--acento-suave: #e6eef7;
+	--marca: #ffe48a;
+	--banner: 56px;
+	--escala: 1;
+	--serif:
+		Charter, "Bitstream Charter", "Sitka Text", Cambria, "Noto Serif", Georgia,
+		"DejaVu Serif", serif;
+	--sans: system-ui, "Segoe UI", Roboto, "Noto Sans", "DejaVu Sans", sans-serif;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+	:root {
+		--fondo: #15181d;
+		--fondo-suave: #1d2127;
+		--tinta: #e2e4e8;
+		--tinta-suave: #a0a8b3;
+		--linea: #313740;
+		--acento: #92bceb;
+		--acento-suave: #22344a;
+		--marca: #6b5610;
+	}
+}
+
+html {
+	scroll-padding-top: calc(var(--banner) + 16px);
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	padding: var(--banner) 0 0;
+	font-family: var(--serif);
+	font-size: 1.0625rem;
+	line-height: 1.65;
+	color: var(--tinta);
+	background: var(--fondo);
+}
+
+a {
+	color: var(--acento);
+	text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+	outline: 2px solid var(--acento);
+	outline-offset: 2px;
+}
+
+/* Banner superior fijo */
+#top-banner {
+	position: fixed;
+	inset: 0 0 auto;
+	height: var(--banner);
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 0 24px;
+	box-sizing: border-box;
+	background: var(--fondo);
+	border-bottom: 1px solid var(--linea);
+	font-family: var(--sans);
+	font-size: 0.9375rem;
+	z-index: 200;
+}
+
+#top-banner .banner-link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	color: var(--tinta);
+	text-decoration: none;
+}
+
+#top-banner > .banner-link {
+	font-size: 1.125rem;
+	font-weight: 700;
+	color: var(--acento);
+}
+
+#top-banner .banner-links {
+	margin-left: auto;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+#top-banner .banner-icon {
+	display: block;
+	fill: currentColor;
+}
+
+#top-banner .banner-link:hover {
+	color: var(--acento);
+	text-decoration: underline;
+}
+
+/* Hamburguesa del banner (sólo en pantallas angostas) */
+.menu-toggle {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	margin-left: -10px;
+	padding: 0;
+	background: transparent;
+	border: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+.menu-toggle svg {
+	display: block;
+	fill: currentColor;
+}
+
+@media (max-width: 56em) {
+	#top-banner {
+		padding: 0 16px;
+		gap: 8px;
+	}
+
+	#top-banner .banner-links {
+		gap: 14px;
+	}
+
+	/* Sólo tiene sentido si la página tiene tabla de contenidos */
+	body.with-toc .menu-toggle {
+		display: inline-flex;
+	}
+}
+
+@media (max-width: 30em) {
+	#top-banner {
+		font-size: 0.875rem;
+	}
+
+	#top-banner .banner-links {
+		gap: 10px;
+	}
+
+	/* El código fuente también se enlaza desde "Acerca de" */
+	#top-banner .banner-link[rel~="external"] {
+		display: none;
+	}
+}
+
+@media print {
+	#top-banner {
+		display: none;
+	}
+
+	body {
+		padding: 0;
+	}
+}
+
+/* CSS específico de las páginas de trazabilidad (git blame) por artículo,
+   generadas por scripts/generar_blame.py. Se agrega a css/sitio.css, que
+   aporta el chrome del sitio (banner y botón hamburguesa). */
+
+body.blame {
+	max-width: 115ch;
+	margin: 0 auto;
+	padding: calc(var(--banner) + 24px) 1.5em 1.5em;
+	display: block;
+	min-height: auto;
+}
+
+h1 {
+	font-size: 1.35em;
+	border-bottom: 2px solid var(--linea);
+	padding-bottom: 0.3em;
+	margin-bottom: 0.4em;
+}
+
+h2 {
+	font-size: 1.1em;
+	margin-top: 1.8em;
+}
+
+a {
+	color: var(--acento);
+}
+
+.blame-nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 1em;
+	font-size: 0.9em;
+	margin-bottom: 1em;
+}
+
+.blame-nav a {
+	text-decoration: none;
+}
+
+.blame-nav a:hover {
+	text-decoration: underline;
+}
+
+.blame-intro {
+	color: var(--tinta-suave);
+	font-size: 0.95em;
+	margin: 0.5em 0 1.5em;
+}
+
+.blame-intro code {
+	font-size: 0.95em;
+}
+
+.blame-tabla {
+	border: 1px solid var(--linea);
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.blame-bloque {
+	display: grid;
+	grid-template-columns: 10.5em minmax(0, 1fr);
+	border-top: 1px solid var(--linea);
+}
+
+.blame-bloque:first-child {
+	border-top: 0;
+}
+
+.blame-fuente {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.15em;
+	padding: 0.3em 0.5em;
+	background: var(--fondo-suave);
+	border-left: 4px solid var(--blame-color, #888);
+	font-size: 0.72em;
+	line-height: 1.35;
+	overflow: hidden;
+}
+
+.blame-insignia {
+	background: var(--blame-color, #666);
+	color: #fff;
+	padding: 0.05em 0.4em;
+	border-radius: 3px;
+	font-weight: 600;
+	text-decoration: none;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+}
+
+.blame-insignia:hover {
+	text-decoration: underline;
+}
+
+.blame-fecha {
+	color: var(--tinta-suave);
+	font-size: 0.95em;
+}
+
+.blame-codigo {
+	padding: 0.2em 0;
+	min-width: 0;
+}
+
+.blame-linea {
+	display: flex;
+	gap: 0.6em;
+	padding: 0 0.6em;
+	line-height: 1.55;
+}
+
+.blame-linea:hover {
+	background: var(--acento-suave);
+}
+
+.blame-num {
+	flex: 0 0 2.8em;
+	text-align: right;
+	color: var(--tinta-suave);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.7em;
+	user-select: none;
+}
+
+.blame-texto {
+	flex: 1;
+	min-width: 0;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.85em;
+}
+
+.blame-vacia .blame-texto {
+	min-height: 1.55em;
+}
+
+.blame-indice {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(20ch, 1fr));
+	gap: 0.25em 1em;
+	list-style: none;
+	padding: 0;
+	margin: 0.5em 0 1.5em;
+}
+
+.blame-indice li {
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.blame-indice a {
+	text-decoration: none;
+}
+
+.blame-indice a:hover {
+	text-decoration: underline;
+}
+
+.blame-nota {
+	color: var(--tinta-suave);
+	font-size: 0.85em;
+	margin-top: 2em;
+	border-top: 1px solid var(--linea);
+	padding-top: 0.75em;
+}
+
+@media (max-width: 600px) {
+	body.blame {
+		padding: calc(var(--banner) + 24px) 0.75em 1.5em;
+	}
+
+	/* En pantallas angostas la columna del decreto apila el texto en una
+	   franja ilegible: la fuente pasa a encabezar el bloque y el texto
+	   ocupa todo el ancho. */
+	.blame-bloque {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.blame-fuente {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.5em;
+		padding: 0.35em 0.6em;
+		font-size: 0.72em;
+		border-left: none;
+		border-bottom: 3px solid var(--blame-color, #888);
+	}
+
+	.blame-num {
+		display: none;
+	}
+
+	.blame-indice li {
+		white-space: normal;
+	}
+}
+</style>
+</head>
+<body class="blame">
+    <div id="top-banner">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="contenido">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+    <path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/>
+    </svg>
+    </button>
+    <a class="banner-link" rel="bookmark" href="../index.html">CPEUM</a>
+    <div class="banner-links">
+    <a class="banner-link" rel="bookmark" href="../decretos/index.html">Decretos</a>
+    <a class="banner-link" rel="bookmark" href="../estadisticas.html" title="Estadísticas de los decretos">Estadísticas</a>
+    <a class="banner-link" rel="bookmark" href="../acercade.html" title="Acerca del sitio">&#x1F6C8;</a>
+    <a class="banner-link" rel="external noreferrer" target="_blank" href="https://github.com/ceyusa/cpeum-decretos" title="Código fuente en GitHub">
+    <svg class="banner-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+    </svg>
+    </a>
+    </div>
+    </div>
+
+<nav class="blame-nav">
+<a href="index.html">← Índice de trazabilidad</a>
+<a href="../index.html#123">Texto vigente ↗</a>
+</nav>
+<h1>Artículo 123</h1>
+<p class="blame-intro">675 líneas en 100 bloques; 24 decretos y 25 fuentes. El decreto que modificó por última vez cada bloque se muestra junto a su texto (git blame a nivel de párrafo, insensible al reflujo de líneas). <a href="../decretos/index.html">Índice de decretos ↗</a></p>
+<div class="blame-tabla">
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="Constitución Política de los Estados Unidos Mexicanos (texto original de 1917) · 5 de febrero de 1917">
+<a class="blame-insignia" href="https://github.com/ceyusa/cpeum-decretos/commit/6e024d67f974481907acf21845c8ac03489f5d09" rel="external noreferrer" target="_blank">Texto original</a>
+<time class="blame-fecha" datetime="1917-02-05">5 feb 1917</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">1</span><span class="blame-texto"><strong>Artículo 123</strong></span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">2</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f5f8b">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos. · 18 de junio de 2008 · Felipe de Jesús Calderón Hinojosa">
+<a class="blame-insignia" href="../decretos/180.html#123">Decreto 180</a>
+<time class="blame-fecha" datetime="2008-06-18">18 jun 2008</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">3</span><span class="blame-texto">Toda persona tiene derecho al trabajo digno y socialmente útil; al</span></div>
+<div class="blame-linea"><span class="blame-num">4</span><span class="blame-texto">efecto, se promoverán la creación de empleos y la organización social de</span></div>
+<div class="blame-linea"><span class="blame-num">5</span><span class="blame-texto">trabajo, conforme a la ley.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">6</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO por el que se adiciona un segundo párrafo al artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de apoyo a jóvenes. · 1 de abril de 2025 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/275.html#123">Decreto 275</a>
+<time class="blame-fecha" datetime="2025-04-01">1 abr 2025</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">7</span><span class="blame-texto">El Estado otorgará un apoyo económico mensual equivalente al menos a un</span></div>
+<div class="blame-linea"><span class="blame-num">8</span><span class="blame-texto">salario mínimo general vigente, a jóvenes entre dieciocho y veintinueve</span></div>
+<div class="blame-linea"><span class="blame-num">9</span><span class="blame-texto">años que se encuentren en desocupación laboral y no estén cursando algún</span></div>
+<div class="blame-linea"><span class="blame-num">10</span><span class="blame-texto">nivel de educación formal, a fin de que se capaciten para el trabajo por</span></div>
+<div class="blame-linea"><span class="blame-num">11</span><span class="blame-texto">un periodo de hasta doce meses en negocios, empresas, talleres, tiendas</span></div>
+<div class="blame-linea"><span class="blame-num">12</span><span class="blame-texto">y demás unidades económicas, en los términos que fije la ley.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">13</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f6b6b">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">14</span><span class="blame-texto">El Congreso de la Unión, sin contravenir a las bases siguientes deberá</span></div>
+<div class="blame-linea"><span class="blame-num">15</span><span class="blame-texto">expedir leyes sobre el trabajo, las cuales regirán:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">16</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">17</span><span class="blame-texto">A. Entre los obreros, jornaleros, empleados domésticos, artesanos y de</span></div>
+<div class="blame-linea"><span class="blame-num">18</span><span class="blame-texto">   una manera general, todo contrato de trabajo.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">19</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">20</span><span class="blame-texto">   I. La duración de la jornada máxima será de ocho horas.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">21</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO que Reforma y Adiciona los Artículos 4o., 5o., 30 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en relación con la Igualdad Jurídica de la Mujer. · 31 de diciembre de 1974 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/79.html#123">Decreto 79</a>
+<time class="blame-fecha" datetime="1974-12-31">31 dic 1974</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">22</span><span class="blame-texto">   II. La jornada máxima de trabajo nocturno será de 7 horas. Quedan</span></div>
+<div class="blame-linea"><span class="blame-num">23</span><span class="blame-texto">       prohibidas las labores insalubres o peligrosas; el trabajo</span></div>
+<div class="blame-linea"><span class="blame-num">24</span><span class="blame-texto">       nocturno industrial y todo otro trabajo después de las diez de la</span></div>
+<div class="blame-linea"><span class="blame-num">25</span><span class="blame-texto">       noche, de los menores de dieciséis años;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">26</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f5f8b">
+<div class="blame-fuente" title="DECRETO por el que se reforma la fracción III del apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos. · 17 de junio de 2014 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/219.html#123">Decreto 219</a>
+<time class="blame-fecha" datetime="2014-06-17">17 jun 2014</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">27</span><span class="blame-texto">   III. Queda prohibida la utilización del trabajo de los menores de</span></div>
+<div class="blame-linea"><span class="blame-num">28</span><span class="blame-texto">        quince años. Los mayores de esta edad y menores de dieciséis</span></div>
+<div class="blame-linea"><span class="blame-num">29</span><span class="blame-texto">        tendrán como jornada máxima la de seis horas.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">30</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman las fracciones IV y XI del Apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de reducción de la jornada laboral. · 3 de marzo de 2026 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/279.html#123">Decreto 279</a>
+<time class="blame-fecha" datetime="2026-03-03">3 mar 2026</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">31</span><span class="blame-texto">   IV. La jornada laboral será de cuarenta horas semanales en los</span></div>
+<div class="blame-linea"><span class="blame-num">32</span><span class="blame-texto">       términos que establezca la Ley.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">33</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">34</span><span class="blame-texto">       Por cada seis días de trabajo las personas trabajadoras deberán</span></div>
+<div class="blame-linea"><span class="blame-num">35</span><span class="blame-texto">       disfrutar por lo menos de un día de descanso con goce de salario</span></div>
+<div class="blame-linea"><span class="blame-num">36</span><span class="blame-texto">       íntegro.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">37</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f5f8b">
+<div class="blame-fuente" title="DECRETO que Reforma y Adiciona los Artículos 4o., 5o., 30 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en relación con la Igualdad Jurídica de la Mujer. · 31 de diciembre de 1974 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/79.html#123">Decreto 79</a>
+<time class="blame-fecha" datetime="1974-12-31">31 dic 1974</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">38</span><span class="blame-texto">   V. Las mujeres durante el embarazo no realizarán trabajos que exijan</span></div>
+<div class="blame-linea"><span class="blame-num">39</span><span class="blame-texto">      un esfuerzo considerable y signifiquen un peligro para su salud en</span></div>
+<div class="blame-linea"><span class="blame-num">40</span><span class="blame-texto">      relación con la gestación; gozarán forzosamente de un descanso de</span></div>
+<div class="blame-linea"><span class="blame-num">41</span><span class="blame-texto">      seis semanas anteriores a la fecha fijada aproximadamente para el</span></div>
+<div class="blame-linea"><span class="blame-num">42</span><span class="blame-texto">      parto y seis semanas posteriores al mismo, debiendo percibir su</span></div>
+<div class="blame-linea"><span class="blame-num">43</span><span class="blame-texto">      salario íntegro y conservar su empleo y los derechos que hubieren</span></div>
+<div class="blame-linea"><span class="blame-num">44</span><span class="blame-texto">      adquirido por la relación de trabajo. En el periodo de lactancia</span></div>
+<div class="blame-linea"><span class="blame-num">45</span><span class="blame-texto">      tendrán dos descansos extraordinarios por día, de media hora cada</span></div>
+<div class="blame-linea"><span class="blame-num">46</span><span class="blame-texto">      uno para alimentar a sus hijos;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">47</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f6b6b">
+<div class="blame-fuente" title="DECRETO por el que se declara reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo. · 27 de enero de 2016 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/226.html#123">Decreto 226</a>
+<time class="blame-fecha" datetime="2016-01-27">27 ene 2016</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">48</span><span class="blame-texto">   VI. Los salarios mínimos que deberán disfrutar los trabajadores serán</span></div>
+<div class="blame-linea"><span class="blame-num">49</span><span class="blame-texto">       generales o profesionales. Los primeros regirán en las áreas</span></div>
+<div class="blame-linea"><span class="blame-num">50</span><span class="blame-texto">       geográficas que se determinen; los segundos se aplicarán en ramas</span></div>
+<div class="blame-linea"><span class="blame-num">51</span><span class="blame-texto">       determinadas de la actividad económica o en profesiones, oficios</span></div>
+<div class="blame-linea"><span class="blame-num">52</span><span class="blame-texto">       o trabajos especiales. El salario mínimo no podrá ser utilizado</span></div>
+<div class="blame-linea"><span class="blame-num">53</span><span class="blame-texto">       como índice, unidad, base, medida o referencia para fines ajenos</span></div>
+<div class="blame-linea"><span class="blame-num">54</span><span class="blame-texto">       a su naturaleza.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">55</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f5f8b">
+<div class="blame-fuente" title="DECRETO por el que se reforma la fracción VI del inciso A) del Artículo 123 de la Constitución General de la República, para quedar como se indica. · 23 de diciembre de 1986 · Miguel de la Madrid Hurtado">
+<a class="blame-insignia" href="../decretos/110.html#123">Decreto 110</a>
+<time class="blame-fecha" datetime="1986-12-23">23 dic 1986</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">56</span><span class="blame-texto">       Los salarios mínimos generales deberán ser suficientes para</span></div>
+<div class="blame-linea"><span class="blame-num">57</span><span class="blame-texto">       satisfacer las necesidades normales de un jefe de familia, en el</span></div>
+<div class="blame-linea"><span class="blame-num">58</span><span class="blame-texto">       orden material, social y cultural, y para proveer a la educación</span></div>
+<div class="blame-linea"><span class="blame-num">59</span><span class="blame-texto">       obligatoria de los hijos. Los salarios mínimos profesionales se</span></div>
+<div class="blame-linea"><span class="blame-num">60</span><span class="blame-texto">       fijarán considerando, además, las condiciones de las distintas</span></div>
+<div class="blame-linea"><span class="blame-num">61</span><span class="blame-texto">       actividades económicas.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">62</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">63</span><span class="blame-texto">       Los salarios mínimos se fijarán por una comisión nacional</span></div>
+<div class="blame-linea"><span class="blame-num">64</span><span class="blame-texto">       integrada por representantes de los trabajadores, de los patrones</span></div>
+<div class="blame-linea"><span class="blame-num">65</span><span class="blame-texto">       y del gobierno, la que podrá auxiliarse de las comisiones</span></div>
+<div class="blame-linea"><span class="blame-num">66</span><span class="blame-texto">       especiales de carácter consultivo que considere indispensables</span></div>
+<div class="blame-linea"><span class="blame-num">67</span><span class="blame-texto">       para el mejor desempeño de sus funciones.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">68</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#4a4a8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan los artículos 4o., 21, 41, 73, 116, 122 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de igualdad sustantiva, perspectiva de género, derecho de las mujeres a una vida libre de violencia y erradicación de la brecha salarial por razones de género. · 15 de noviembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/264.html#123">Decreto 264</a>
+<time class="blame-fecha" datetime="2024-11-15">15 nov 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">69</span><span class="blame-texto">   VII. A trabajo igual corresponderá salario igual, sin tener en cuenta</span></div>
+<div class="blame-linea"><span class="blame-num">70</span><span class="blame-texto">        sexo, género ni nacionalidad. Las leyes establecerán los</span></div>
+<div class="blame-linea"><span class="blame-num">71</span><span class="blame-texto">        mecanismos tendientes a reducir y erradicar la brecha salarial</span></div>
+<div class="blame-linea"><span class="blame-num">72</span><span class="blame-texto">        de género.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">73</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">74</span><span class="blame-texto">   VIII. El salario mínimo quedará exceptuado de embargo, compensación o</span></div>
+<div class="blame-linea"><span class="blame-num">75</span><span class="blame-texto">         descuento.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">76</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f5f8b">
+<div class="blame-fuente" title="DECRETO que reforma el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos. · 21 de noviembre de 1962 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/60.html#123">Decreto 60</a>
+<time class="blame-fecha" datetime="1962-11-21">21 nov 1962</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">77</span><span class="blame-texto">   IX. Los trabajadores tendrán derecho a una participación en las</span></div>
+<div class="blame-linea"><span class="blame-num">78</span><span class="blame-texto">       utilidades de las empresas, regulada de conformidad con las</span></div>
+<div class="blame-linea"><span class="blame-num">79</span><span class="blame-texto">       siguientes normas:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">80</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">81</span><span class="blame-texto">       a. Una Comisión Nacional, integrada con representantes de los</span></div>
+<div class="blame-linea"><span class="blame-num">82</span><span class="blame-texto">          trabajadores, de los patronos y del Gobierno, fijará el</span></div>
+<div class="blame-linea"><span class="blame-num">83</span><span class="blame-texto">          porcentaje de utilidades que deberá repartirse entre los</span></div>
+<div class="blame-linea"><span class="blame-num">84</span><span class="blame-texto">          trabajadores;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">85</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">86</span><span class="blame-texto">       b. La Comisión Nacional practicará las investigaciones y</span></div>
+<div class="blame-linea"><span class="blame-num">87</span><span class="blame-texto">          realizará los estudios necesarios y apropiados para conocer</span></div>
+<div class="blame-linea"><span class="blame-num">88</span><span class="blame-texto">          las condiciones generales de la economía nacional. Tomará</span></div>
+<div class="blame-linea"><span class="blame-num">89</span><span class="blame-texto">          asimismo en consideración la necesidad de fomentar el</span></div>
+<div class="blame-linea"><span class="blame-num">90</span><span class="blame-texto">          desarrollo industrial del País, el interés razonable que debe</span></div>
+<div class="blame-linea"><span class="blame-num">91</span><span class="blame-texto">          percibir el capital y la necesaria reinversión de capitales;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">92</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">93</span><span class="blame-texto">       c. La misma Comisión podrá revisar el porcentaje fijado cuando</span></div>
+<div class="blame-linea"><span class="blame-num">94</span><span class="blame-texto">          existan nuevos estudios e investigaciones que los justifiquen.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">95</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">96</span><span class="blame-texto">       d. La Ley podrá exceptuar de la obligación de repartir utilidades</span></div>
+<div class="blame-linea"><span class="blame-num">97</span><span class="blame-texto">          a las empresas de nueva creación durante un número determinado</span></div>
+<div class="blame-linea"><span class="blame-num">98</span><span class="blame-texto">          y limitado de años, a los trabajos de exploración y a otras</span></div>
+<div class="blame-linea"><span class="blame-num">99</span><span class="blame-texto">          actividades cuando lo justifique su naturaleza y condiciones</span></div>
+<div class="blame-linea"><span class="blame-num">100</span><span class="blame-texto">          particulares;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">101</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">102</span><span class="blame-texto">       e. Para determinar el monto de las utilidades de cada empresa se</span></div>
+<div class="blame-linea"><span class="blame-num">103</span><span class="blame-texto">          tomará como base la renta gravable de conformidad con las</span></div>
+<div class="blame-linea"><span class="blame-num">104</span><span class="blame-texto">          disposiciones de la Ley del Impuesto sobre la Renta. Los</span></div>
+<div class="blame-linea"><span class="blame-num">105</span><span class="blame-texto">          trabajadores podrán formular ante la Oficina correspondiente</span></div>
+<div class="blame-linea"><span class="blame-num">106</span><span class="blame-texto">          de la Secretaría de Hacienda y Crédito Público las objeciones</span></div>
+<div class="blame-linea"><span class="blame-num">107</span><span class="blame-texto">          que juzguen convenientes, ajustándose al procedimiento que</span></div>
+<div class="blame-linea"><span class="blame-num">108</span><span class="blame-texto">          determine la ley;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">109</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">110</span><span class="blame-texto">       f. El derecho de los trabajadores a participar en las utilidades</span></div>
+<div class="blame-linea"><span class="blame-num">111</span><span class="blame-texto">          no implica la facultad de intervenir en la dirección o</span></div>
+<div class="blame-linea"><span class="blame-num">112</span><span class="blame-texto">          administración de las empresas.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">113</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">114</span><span class="blame-texto">   X. El salario deberá pagarse precisamente en moneda de curso legal,</span></div>
+<div class="blame-linea"><span class="blame-num">115</span><span class="blame-texto">      no siendo permitido hacerlo efectivo con mercancías, ni con vales,</span></div>
+<div class="blame-linea"><span class="blame-num">116</span><span class="blame-texto">      fichas o cualquier otro representativo con que se pretenda</span></div>
+<div class="blame-linea"><span class="blame-num">117</span><span class="blame-texto">      substituir la moneda.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">118</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman las fracciones IV y XI del Apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de reducción de la jornada laboral. · 3 de marzo de 2026 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/279.html#123">Decreto 279</a>
+<time class="blame-fecha" datetime="2026-03-03">3 mar 2026</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">119</span><span class="blame-texto">   XI. Cuando por circunstancias extraordinarias deban aumentarse las</span></div>
+<div class="blame-linea"><span class="blame-num">120</span><span class="blame-texto">       horas de la jornada, se abonará como salario por este tiempo un</span></div>
+<div class="blame-linea"><span class="blame-num">121</span><span class="blame-texto">       cien por ciento más de lo fijado para las horas ordinarias. El</span></div>
+<div class="blame-linea"><span class="blame-num">122</span><span class="blame-texto">       trabajo extraordinario no excederá de doce horas en una semana,</span></div>
+<div class="blame-linea"><span class="blame-num">123</span><span class="blame-texto">       las cuales podrán distribuirse en hasta cuatro horas diarias, en</span></div>
+<div class="blame-linea"><span class="blame-num">124</span><span class="blame-texto">       un máximo de cuatro días en ese periodo.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">125</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">126</span><span class="blame-texto">       La prolongación del tiempo extraordinario que supere lo</span></div>
+<div class="blame-linea"><span class="blame-num">127</span><span class="blame-texto">       establecido en el párrafo que antecede, obliga a la persona</span></div>
+<div class="blame-linea"><span class="blame-num">128</span><span class="blame-texto">       empleadora a pagar doscientos por ciento más del salario que</span></div>
+<div class="blame-linea"><span class="blame-num">129</span><span class="blame-texto">       corresponda a las horas de la jornada ordinaria conforme a lo</span></div>
+<div class="blame-linea"><span class="blame-num">130</span><span class="blame-texto">       establecido en la Ley de la materia.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">131</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">132</span><span class="blame-texto">       Las personas menores de dieciocho años no podrán laborar tiempo</span></div>
+<div class="blame-linea"><span class="blame-num">133</span><span class="blame-texto">       extraordinario.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">134</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f6b6b">
+<div class="blame-fuente" title="DECRETO por el que se reforma y adiciona la fracción XII del Apartado A del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de vivienda para las personas trabajadoras. · 2 de diciembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/266.html#123">Decreto 266</a>
+<time class="blame-fecha" datetime="2024-12-02">2 dic 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">135</span><span class="blame-texto">   XII. Toda empresa agrícola, industrial, minera o de cualquier otra</span></div>
+<div class="blame-linea"><span class="blame-num">136</span><span class="blame-texto">        clase de trabajo, estará obligada, según lo determinen las leyes</span></div>
+<div class="blame-linea"><span class="blame-num">137</span><span class="blame-texto">        reglamentarias a proporcionar a sus personas trabajadoras</span></div>
+<div class="blame-linea"><span class="blame-num">138</span><span class="blame-texto">        viviendas adecuadas. Esta obligación se cumplirá mediante las</span></div>
+<div class="blame-linea"><span class="blame-num">139</span><span class="blame-texto">        aportaciones que las empresas hagan a un fondo nacional de la</span></div>
+<div class="blame-linea"><span class="blame-num">140</span><span class="blame-texto">        vivienda a fin de constituir depósitos en favor de sus personas</span></div>
+<div class="blame-linea"><span class="blame-num">141</span><span class="blame-texto">        trabajadoras.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">142</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">143</span><span class="blame-texto">        El fondo establecerá un sistema de vivienda con orientación</span></div>
+<div class="blame-linea"><span class="blame-num">144</span><span class="blame-texto">        social para las personas trabajadoras derechohabientes que</span></div>
+<div class="blame-linea"><span class="blame-num">145</span><span class="blame-texto">        permita obtener crédito barato y suficiente para su adquisición</span></div>
+<div class="blame-linea"><span class="blame-num">146</span><span class="blame-texto">        o mejora; también podrá adquirir suelo y construir vivienda, en</span></div>
+<div class="blame-linea"><span class="blame-num">147</span><span class="blame-texto">        los términos que fije la ley.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">148</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">149</span><span class="blame-texto">        Se considera de utilidad social la expedición de una ley para la</span></div>
+<div class="blame-linea"><span class="blame-num">150</span><span class="blame-texto">        creación de un organismo integrado por representantes del</span></div>
+<div class="blame-linea"><span class="blame-num">151</span><span class="blame-texto">        Gobierno Federal, de las personas trabajadoras y empleadoras,</span></div>
+<div class="blame-linea"><span class="blame-num">152</span><span class="blame-texto">        que administre los recursos del fondo nacional de la vivienda.</span></div>
+<div class="blame-linea"><span class="blame-num">153</span><span class="blame-texto">        Dicha ley regulará las formas y procedimientos conforme a los</span></div>
+<div class="blame-linea"><span class="blame-num">154</span><span class="blame-texto">        cuales las personas trabajadoras podrán acceder a los créditos y</span></div>
+<div class="blame-linea"><span class="blame-num">155</span><span class="blame-texto">        viviendas en arrendamiento social, antes mencionadas.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">156</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">157</span><span class="blame-texto">        La ley establecerá los términos y condiciones para que las</span></div>
+<div class="blame-linea"><span class="blame-num">158</span><span class="blame-texto">        personas trabajadoras puedan acceder a las viviendas en</span></div>
+<div class="blame-linea"><span class="blame-num">159</span><span class="blame-texto">        arrendamiento social, así como al derecho de adquirirlas en</span></div>
+<div class="blame-linea"><span class="blame-num">160</span><span class="blame-texto">        propiedad. La mensualidad del arrendamiento social no podrá</span></div>
+<div class="blame-linea"><span class="blame-num">161</span><span class="blame-texto">        exceder del treinta por ciento del salario de las personas</span></div>
+<div class="blame-linea"><span class="blame-num">162</span><span class="blame-texto">        trabajadoras.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">163</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">164</span><span class="blame-texto">        En cualquier caso, se dará preferencia de acceso a la vivienda</span></div>
+<div class="blame-linea"><span class="blame-num">165</span><span class="blame-texto">        en arrendamiento social a las personas trabajadoras que hayan</span></div>
+<div class="blame-linea"><span class="blame-num">166</span><span class="blame-texto">        aportado continuamente al fondo y no cuenten con vivienda</span></div>
+<div class="blame-linea"><span class="blame-num">167</span><span class="blame-texto">        propia. La ley preverá mecanismos para evitar discrecionalidad o</span></div>
+<div class="blame-linea"><span class="blame-num">168</span><span class="blame-texto">        injerencias arbitrarias que limiten el acceso a este derecho.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">169</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#4a4a8a">
+<div class="blame-fuente" title="REFORMA a la fracción XII del Apartado A del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, que la Comisión Permanente del H. Congreso de la Unión declara que ha sido aprobada. · 14 de febrero de 1972 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/74.html#123">Decreto 74</a>
+<time class="blame-fecha" datetime="1972-02-14">14 feb 1972</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">170</span><span class="blame-texto">        Las negociaciones a que se refiere el párrafo primero de esta</span></div>
+<div class="blame-linea"><span class="blame-num">171</span><span class="blame-texto">        fracción, situadas fuera de las poblaciones, están obligadas a</span></div>
+<div class="blame-linea"><span class="blame-num">172</span><span class="blame-texto">        establecer escuelas, enfermerías y demás servicios necesarios a</span></div>
+<div class="blame-linea"><span class="blame-num">173</span><span class="blame-texto">        la comunidad.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">174</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#7a3e65">
+<div class="blame-fuente" title="DECRETO por el que se adiciona la fracción XII y se reforma la fracción XIII, ambas del Apartado &quot;A&quot;, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos. · 9 de enero de 1978 · José López Portillo">
+<a class="blame-insignia" href="../decretos/87.html#123">Decreto 87</a>
+<time class="blame-fecha" datetime="1978-01-09">9 ene 1978</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">175</span><span class="blame-texto">        Además, en esos mismos centros de trabajo, cuando su población</span></div>
+<div class="blame-linea"><span class="blame-num">176</span><span class="blame-texto">        exceda de doscientos habitantes, deberá reservarse un espacio de</span></div>
+<div class="blame-linea"><span class="blame-num">177</span><span class="blame-texto">        terreno, que no será menor de cinco mil metros cuadrados, para</span></div>
+<div class="blame-linea"><span class="blame-num">178</span><span class="blame-texto">        el establecimiento de mercados públicos, instalación de</span></div>
+<div class="blame-linea"><span class="blame-num">179</span><span class="blame-texto">        edificios destinados a los servicios municipales y centros</span></div>
+<div class="blame-linea"><span class="blame-num">180</span><span class="blame-texto">        recreativos.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">181</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">182</span><span class="blame-texto">        Queda prohibido en todo centro de trabajo, el establecimiento de</span></div>
+<div class="blame-linea"><span class="blame-num">183</span><span class="blame-texto">        expendios de bebidas embriagantes y de casas de juego de azar.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">184</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">185</span><span class="blame-texto">   XIII. Las empresas, cualquiera que sea su actividad, estarán</span></div>
+<div class="blame-linea"><span class="blame-num">186</span><span class="blame-texto">         obligadas a proporcionar a sus trabajadores, capacitación o</span></div>
+<div class="blame-linea"><span class="blame-num">187</span><span class="blame-texto">         adiestramiento para el trabajo. La ley reglamentaria</span></div>
+<div class="blame-linea"><span class="blame-num">188</span><span class="blame-texto">         determinará los sistemas, métodos y procedimientos conforme a</span></div>
+<div class="blame-linea"><span class="blame-num">189</span><span class="blame-texto">         los cuales los patrones deberán cumplir con dicha obligación.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">190</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">191</span><span class="blame-texto">   XIV. Los empresarios serán responsables de los accidentes del trabajo</span></div>
+<div class="blame-linea"><span class="blame-num">192</span><span class="blame-texto">        y de las enfermedades profesionales de los trabajadores,</span></div>
+<div class="blame-linea"><span class="blame-num">193</span><span class="blame-texto">        sufridas con motivo o en ejercicio de la profesión o trabajo que</span></div>
+<div class="blame-linea"><span class="blame-num">194</span><span class="blame-texto">        ejecuten; por lo tanto, los patrones deberán pagar la</span></div>
+<div class="blame-linea"><span class="blame-num">195</span><span class="blame-texto">        indemnización correspondiente, según que haya traído como</span></div>
+<div class="blame-linea"><span class="blame-num">196</span><span class="blame-texto">        consecuencia la muerte o simplemente incapacidad temporal o</span></div>
+<div class="blame-linea"><span class="blame-num">197</span><span class="blame-texto">        permanente para trabajar, de acuerdo con lo que las leyes</span></div>
+<div class="blame-linea"><span class="blame-num">198</span><span class="blame-texto">        determinen. Esta responsabilidad subsistirá aún en el caso de</span></div>
+<div class="blame-linea"><span class="blame-num">199</span><span class="blame-texto">        que el patrono contrate el trabajo por un intermediario.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">200</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO que Reforma y Adiciona los Artículos 4o., 5o., 30 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en relación con la Igualdad Jurídica de la Mujer. · 31 de diciembre de 1974 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/79.html#123">Decreto 79</a>
+<time class="blame-fecha" datetime="1974-12-31">31 dic 1974</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">201</span><span class="blame-texto">   XV. El patrón estará obligado a observar, de acuerdo con la</span></div>
+<div class="blame-linea"><span class="blame-num">202</span><span class="blame-texto">       naturaleza de su negocio, los preceptos legales sobre higiene y</span></div>
+<div class="blame-linea"><span class="blame-num">203</span><span class="blame-texto">       seguridad en las instalaciones de su establecimiento, y a adoptar</span></div>
+<div class="blame-linea"><span class="blame-num">204</span><span class="blame-texto">       las medidas adecuadas para prevenir accidentes en el uso de las</span></div>
+<div class="blame-linea"><span class="blame-num">205</span><span class="blame-texto">       máquinas, instrumentos y materiales de trabajo, así como a</span></div>
+<div class="blame-linea"><span class="blame-num">206</span><span class="blame-texto">       organizar de tal manera éste, que resulte la mayor garantía para</span></div>
+<div class="blame-linea"><span class="blame-num">207</span><span class="blame-texto">       la salud y la vida de los trabajadores, y del producto de la</span></div>
+<div class="blame-linea"><span class="blame-num">208</span><span class="blame-texto">       concepción, cuando se trate de mujeres embarazadas. Las leyes</span></div>
+<div class="blame-linea"><span class="blame-num">209</span><span class="blame-texto">       contendrán, al efecto, las sanciones procedentes en cada caso;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">210</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">211</span><span class="blame-texto">   XVI. Tanto los obreros como los empresarios tendrán derecho para</span></div>
+<div class="blame-linea"><span class="blame-num">212</span><span class="blame-texto">        coaligarse en defensa de sus respectivos intereses, formando</span></div>
+<div class="blame-linea"><span class="blame-num">213</span><span class="blame-texto">        sindicatos, asociaciones profesionales, etc.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">214</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">215</span><span class="blame-texto">   XVII. Las leyes reconocerán como un derecho de los obreros y los</span></div>
+<div class="blame-linea"><span class="blame-num">216</span><span class="blame-texto">         patronos, las huelgas y los paros.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">217</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#8a4b12">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y adicionadas diversas disposiciones de los artículos 107 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Justicia Laboral. · 24 de febrero de 2017 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/231.html#123">Decreto 231</a>
+<time class="blame-fecha" datetime="2017-02-24">24 feb 2017</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">218</span><span class="blame-texto">   XVIII. Las huelgas serán lícitas cuando tengan por objeto conseguir</span></div>
+<div class="blame-linea"><span class="blame-num">219</span><span class="blame-texto">          el equilibrio entre los diversos factores de la producción,</span></div>
+<div class="blame-linea"><span class="blame-num">220</span><span class="blame-texto">          armonizando los derechos del trabajo con los del capital. En</span></div>
+<div class="blame-linea"><span class="blame-num">221</span><span class="blame-texto">          los servicios públicos será obligatorio para los trabajadores</span></div>
+<div class="blame-linea"><span class="blame-num">222</span><span class="blame-texto">          dar aviso, con diez días de anticipación, a los tribunales</span></div>
+<div class="blame-linea"><span class="blame-num">223</span><span class="blame-texto">          laborales, de la fecha señalada para la suspensión del</span></div>
+<div class="blame-linea"><span class="blame-num">224</span><span class="blame-texto">          trabajo. Las huelgas serán consideradas como ilícitas</span></div>
+<div class="blame-linea"><span class="blame-num">225</span><span class="blame-texto">          únicamente cuando la mayoría de los huelguistas ejerciera</span></div>
+<div class="blame-linea"><span class="blame-num">226</span><span class="blame-texto">          actos violentos contra las personas o las propiedades, o en</span></div>
+<div class="blame-linea"><span class="blame-num">227</span><span class="blame-texto">          caso de guerra, cuando aquéllos pertenezcan a los</span></div>
+<div class="blame-linea"><span class="blame-num">228</span><span class="blame-texto">          establecimientos y servicios que dependan del Gobierno.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">229</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">230</span><span class="blame-texto">          Cuando se trate de obtener la celebración de un contrato</span></div>
+<div class="blame-linea"><span class="blame-num">231</span><span class="blame-texto">          colectivo de trabajo se deberá acreditar que se cuenta con la</span></div>
+<div class="blame-linea"><span class="blame-num">232</span><span class="blame-texto">          representación de los trabajadores.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">233</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">234</span><span class="blame-texto">   XIX. Los paros serán lícitos únicamente cuando el exceso de</span></div>
+<div class="blame-linea"><span class="blame-num">235</span><span class="blame-texto">        producción haga necesario suspender el trabajo para mantener los</span></div>
+<div class="blame-linea"><span class="blame-num">236</span><span class="blame-texto">        precios en un limite costeable, previa aprobación de los</span></div>
+<div class="blame-linea"><span class="blame-num">237</span><span class="blame-texto">        tribunales laborales.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">238</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">239</span><span class="blame-texto">   XX. La resolución de las diferencias o los conflictos entre</span></div>
+<div class="blame-linea"><span class="blame-num">240</span><span class="blame-texto">       trabajadores y patrones estará a cargo de los tribunales</span></div>
+<div class="blame-linea"><span class="blame-num">241</span><span class="blame-texto">       laborales del Poder Judicial de la Federación o de las entidades</span></div>
+<div class="blame-linea"><span class="blame-num">242</span><span class="blame-texto">       federativas, cuyos integrantes serán designados atendiendo a lo</span></div>
+<div class="blame-linea"><span class="blame-num">243</span><span class="blame-texto">       dispuesto en los artículos 94, 97, 116 fracción III, y 122</span></div>
+<div class="blame-linea"><span class="blame-num">244</span><span class="blame-texto">       Apartado A, fracción IV de esta Constitución, según corresponda,</span></div>
+<div class="blame-linea"><span class="blame-num">245</span><span class="blame-texto">       y deberán contar con capacidad y experiencia en materia laboral.</span></div>
+<div class="blame-linea"><span class="blame-num">246</span><span class="blame-texto">       Sus sentencias y resoluciones deberán observar los principios de</span></div>
+<div class="blame-linea"><span class="blame-num">247</span><span class="blame-texto">       legalidad, imparcialidad, transparencia, autonomía e</span></div>
+<div class="blame-linea"><span class="blame-num">248</span><span class="blame-texto">       independencia.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">249</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">250</span><span class="blame-texto">       Antes de acudir a los tribunales laborales, los trabajadores y</span></div>
+<div class="blame-linea"><span class="blame-num">251</span><span class="blame-texto">       patrones deberán asistir a la instancia conciliatoria</span></div>
+<div class="blame-linea"><span class="blame-num">252</span><span class="blame-texto">       correspondiente. En el orden local, la función conciliatoria</span></div>
+<div class="blame-linea"><span class="blame-num">253</span><span class="blame-texto">       estará a cargo de los Centros de Conciliación, especializados e</span></div>
+<div class="blame-linea"><span class="blame-num">254</span><span class="blame-texto">       imparciales que se instituyan en las entidades federativas.</span></div>
+<div class="blame-linea"><span class="blame-num">255</span><span class="blame-texto">       Dichos centros tendrán personalidad jurídica y patrimonio</span></div>
+<div class="blame-linea"><span class="blame-num">256</span><span class="blame-texto">       propios. Contarán con plena autonomía técnica, operativa,</span></div>
+<div class="blame-linea"><span class="blame-num">257</span><span class="blame-texto">       presupuestaria, de decisión y de gestión. Se regirán por los</span></div>
+<div class="blame-linea"><span class="blame-num">258</span><span class="blame-texto">       principios de certeza, independencia, legalidad, imparcialidad,</span></div>
+<div class="blame-linea"><span class="blame-num">259</span><span class="blame-texto">       confiabilidad, eficacia, objetividad, profesionalismo,</span></div>
+<div class="blame-linea"><span class="blame-num">260</span><span class="blame-texto">       transparencia y publicidad. Su integración y funcionamiento se</span></div>
+<div class="blame-linea"><span class="blame-num">261</span><span class="blame-texto">       determinará en las leyes locales.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">262</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">263</span><span class="blame-texto">       La ley determinará el procedimiento que se deberá observar en la</span></div>
+<div class="blame-linea"><span class="blame-num">264</span><span class="blame-texto">       instancia conciliatoria. En todo caso, la etapa de conciliación</span></div>
+<div class="blame-linea"><span class="blame-num">265</span><span class="blame-texto">       consistirá en una sola audiencia obligatoria, con fecha y hora</span></div>
+<div class="blame-linea"><span class="blame-num">266</span><span class="blame-texto">       debidamente fijadas de manera expedita. Las subsecuentes</span></div>
+<div class="blame-linea"><span class="blame-num">267</span><span class="blame-texto">       audiencias de conciliación sólo se realizarán con el acuerdo de</span></div>
+<div class="blame-linea"><span class="blame-num">268</span><span class="blame-texto">       las partes en conflicto. La ley establecerá las reglas para que</span></div>
+<div class="blame-linea"><span class="blame-num">269</span><span class="blame-texto">       los convenios laborales adquieran condición de cosa juzgada, así</span></div>
+<div class="blame-linea"><span class="blame-num">270</span><span class="blame-texto">       como para su ejecución.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">271</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">272</span><span class="blame-texto">       En el orden federal, la función conciliatoria estará a cargo de</span></div>
+<div class="blame-linea"><span class="blame-num">273</span><span class="blame-texto">       un organismo descentralizado. Al organismo descentralizado le</span></div>
+<div class="blame-linea"><span class="blame-num">274</span><span class="blame-texto">       corresponderá además, el registro de todos los contratos</span></div>
+<div class="blame-linea"><span class="blame-num">275</span><span class="blame-texto">       colectivos de trabajo y las organizaciones sindicales, así como</span></div>
+<div class="blame-linea"><span class="blame-num">276</span><span class="blame-texto">       todos los procesos administrativos relacionados.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">277</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica. · 20 de diciembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/268.html#123">Decreto 268</a>
+<time class="blame-fecha" datetime="2024-12-20">20 dic 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">278</span><span class="blame-texto">       El organismo descentralizado federal también tendrá competencia</span></div>
+<div class="blame-linea"><span class="blame-num">279</span><span class="blame-texto">       para conocer de los asuntos relacionados con el acceso a la</span></div>
+<div class="blame-linea"><span class="blame-num">280</span><span class="blame-texto">       información pública de los sindicatos y conocerá de los recursos</span></div>
+<div class="blame-linea"><span class="blame-num">281</span><span class="blame-texto">       de revisión que interpongan los particulares respecto de las</span></div>
+<div class="blame-linea"><span class="blame-num">282</span><span class="blame-texto">       resoluciones de los mismos.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">283</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#8a4b12">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y adicionadas diversas disposiciones de los artículos 107 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Justicia Laboral. · 24 de febrero de 2017 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/231.html#123">Decreto 231</a>
+<time class="blame-fecha" datetime="2017-02-24">24 feb 2017</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">284</span><span class="blame-texto">       El organismo descentralizado a que se refiere el párrafo anterior</span></div>
+<div class="blame-linea"><span class="blame-num">285</span><span class="blame-texto">       contará con personalidad jurídica y patrimonio propios, plena</span></div>
+<div class="blame-linea"><span class="blame-num">286</span><span class="blame-texto">       autonomía técnica, operativa, presupuestaria, de decisión y de</span></div>
+<div class="blame-linea"><span class="blame-num">287</span><span class="blame-texto">       gestión. Se regirá por los principios de certeza, independencia,</span></div>
+<div class="blame-linea"><span class="blame-num">288</span><span class="blame-texto">       legalidad, imparcialidad, confiabilidad, eficacia, objetividad,</span></div>
+<div class="blame-linea"><span class="blame-num">289</span><span class="blame-texto">       profesionalismo, transparencia y publicidad. Su integración y</span></div>
+<div class="blame-linea"><span class="blame-num">290</span><span class="blame-texto">       funcionamiento se determinará en la ley de la materia.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">291</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">292</span><span class="blame-texto">       Para la designación del titular del organismo descentralizado a</span></div>
+<div class="blame-linea"><span class="blame-num">293</span><span class="blame-texto">       que se refiere el párrafo anterior, el Ejecutivo Federal someterá</span></div>
+<div class="blame-linea"><span class="blame-num">294</span><span class="blame-texto">       una terna a consideración de la Cámara de Senadores, la cual</span></div>
+<div class="blame-linea"><span class="blame-num">295</span><span class="blame-texto">       previa comparecencia de las personas propuestas, realizará la</span></div>
+<div class="blame-linea"><span class="blame-num">296</span><span class="blame-texto">       designación correspondiente. La designación se hará por el voto</span></div>
+<div class="blame-linea"><span class="blame-num">297</span><span class="blame-texto">       de las dos terceras partes de los integrantes de la Cámara de</span></div>
+<div class="blame-linea"><span class="blame-num">298</span><span class="blame-texto">       Senadores presentes, dentro del improrrogable plazo de treinta</span></div>
+<div class="blame-linea"><span class="blame-num">299</span><span class="blame-texto">       días. Si la Cámara de Senadores no resolviere dentro de dicho</span></div>
+<div class="blame-linea"><span class="blame-num">300</span><span class="blame-texto">       plazo, ocupará el cargo aquél que, dentro de dicha terna, designe</span></div>
+<div class="blame-linea"><span class="blame-num">301</span><span class="blame-texto">       el Ejecutivo Federal.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">302</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">303</span><span class="blame-texto">       En caso de que la Cámara de Senadores rechace la totalidad de la</span></div>
+<div class="blame-linea"><span class="blame-num">304</span><span class="blame-texto">       terna propuesta, el Ejecutivo Federal someterá una nueva, en los</span></div>
+<div class="blame-linea"><span class="blame-num">305</span><span class="blame-texto">       términos del párrafo anterior. Si esta segunda terna fuere</span></div>
+<div class="blame-linea"><span class="blame-num">306</span><span class="blame-texto">       rechazada, ocupará el cargo la persona que dentro de dicha terna</span></div>
+<div class="blame-linea"><span class="blame-num">307</span><span class="blame-texto">       designe el Ejecutivo Federal.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">308</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">309</span><span class="blame-texto">       El nombramiento deberá recaer en una persona que tenga capacidad</span></div>
+<div class="blame-linea"><span class="blame-num">310</span><span class="blame-texto">       y experiencia en las materias de la competencia del organismo</span></div>
+<div class="blame-linea"><span class="blame-num">311</span><span class="blame-texto">       descentralizado; que no haya ocupado un cargo en algún partido</span></div>
+<div class="blame-linea"><span class="blame-num">312</span><span class="blame-texto">       político, ni haya sido candidato a ocupar un cargo público de</span></div>
+<div class="blame-linea"><span class="blame-num">313</span><span class="blame-texto">       elección popular en los tres años anteriores a la designación; y</span></div>
+<div class="blame-linea"><span class="blame-num">314</span><span class="blame-texto">       que goce de buena reputación y no haya sido condenado por delito</span></div>
+<div class="blame-linea"><span class="blame-num">315</span><span class="blame-texto">       doloso. Asimismo, deberá cumplir los requisitos que establezca la</span></div>
+<div class="blame-linea"><span class="blame-num">316</span><span class="blame-texto">       ley. Desempeñará su encargo por períodos de seis años y podrá ser</span></div>
+<div class="blame-linea"><span class="blame-num">317</span><span class="blame-texto">       reelecto por una sola ocasión. En caso de falta absoluta, el</span></div>
+<div class="blame-linea"><span class="blame-num">318</span><span class="blame-texto">       sustituto será nombrado para concluir el periodo respectivo. Sólo</span></div>
+<div class="blame-linea"><span class="blame-num">319</span><span class="blame-texto">       podrá ser removido por causa grave en los términos del Título IV</span></div>
+<div class="blame-linea"><span class="blame-num">320</span><span class="blame-texto">       de esta Constitución y no podrá tener ningún otro empleo, cargo o</span></div>
+<div class="blame-linea"><span class="blame-num">321</span><span class="blame-texto">       comisión, con excepción de aquéllos en que actúen en</span></div>
+<div class="blame-linea"><span class="blame-num">322</span><span class="blame-texto">       representación del organismo y de los no remunerados en</span></div>
+<div class="blame-linea"><span class="blame-num">323</span><span class="blame-texto">       actividades docentes, científicas, culturales o de beneficencia.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">324</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">325</span><span class="blame-texto">   XXI. Si el patrono se negare a someter sus diferencias al arbitraje o</span></div>
+<div class="blame-linea"><span class="blame-num">326</span><span class="blame-texto">        a cumplir con la resolución, se dará por terminado el contrato</span></div>
+<div class="blame-linea"><span class="blame-num">327</span><span class="blame-texto">        de trabajo y quedará obligado a indemnizar al obrero con el</span></div>
+<div class="blame-linea"><span class="blame-num">328</span><span class="blame-texto">        importe de tres meses de salario, además de la responsabilidad</span></div>
+<div class="blame-linea"><span class="blame-num">329</span><span class="blame-texto">        que le resulte del conflicto. Esta disposición no será aplicable</span></div>
+<div class="blame-linea"><span class="blame-num">330</span><span class="blame-texto">        en los casos de las acciones consignadas en la fracción</span></div>
+<div class="blame-linea"><span class="blame-num">331</span><span class="blame-texto">        siguiente. Si la negativa fuere de los trabajadores, se dará por</span></div>
+<div class="blame-linea"><span class="blame-num">332</span><span class="blame-texto">        terminado el contrato de trabajo.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">333</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f5f8b">
+<div class="blame-fuente" title="DECRETO que reforma el artículo 123 de la Constitución Política de los Estados Unidos Mexicanos. · 21 de noviembre de 1962 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/60.html#123">Decreto 60</a>
+<time class="blame-fecha" datetime="1962-11-21">21 nov 1962</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">334</span><span class="blame-texto">   XXII. El patrono que despida a un obrero sin causa justificada, o por</span></div>
+<div class="blame-linea"><span class="blame-num">335</span><span class="blame-texto">         haber ingresado a una asociación o sindicato, o por haber</span></div>
+<div class="blame-linea"><span class="blame-num">336</span><span class="blame-texto">         tomado parte en una huelga lícita, estará obligado, a elección</span></div>
+<div class="blame-linea"><span class="blame-num">337</span><span class="blame-texto">         del trabajador, a cumplir el contrato o a indemnizarlo con el</span></div>
+<div class="blame-linea"><span class="blame-num">338</span><span class="blame-texto">         importe de tres meses de salario. La Ley determinará los casos</span></div>
+<div class="blame-linea"><span class="blame-num">339</span><span class="blame-texto">         en que el patrono podrá ser eximido de la obligación de cumplir</span></div>
+<div class="blame-linea"><span class="blame-num">340</span><span class="blame-texto">         el contrato, mediante el pago de una indemnización. Igualmente</span></div>
+<div class="blame-linea"><span class="blame-num">341</span><span class="blame-texto">         tendrá la obligación de indemnizar al trabajador con el importe</span></div>
+<div class="blame-linea"><span class="blame-num">342</span><span class="blame-texto">         de tres meses de salario, cuando se retire del servicio por</span></div>
+<div class="blame-linea"><span class="blame-num">343</span><span class="blame-texto">         falta de probidad del patrono o por recibir de él malos</span></div>
+<div class="blame-linea"><span class="blame-num">344</span><span class="blame-texto">         tratamientos, ya sea en su persona o en la de su cónyuge,</span></div>
+<div class="blame-linea"><span class="blame-num">345</span><span class="blame-texto">         padres, hijos o hermanos. El patrono no podrá eximirse de esta</span></div>
+<div class="blame-linea"><span class="blame-num">346</span><span class="blame-texto">         responsabilidad, cuando los malos tratamientos provengan de</span></div>
+<div class="blame-linea"><span class="blame-num">347</span><span class="blame-texto">         dependientes o familiares que obren con el consentimiento o</span></div>
+<div class="blame-linea"><span class="blame-num">348</span><span class="blame-texto">         tolerancia de él.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">349</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#8a4b12">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y adicionadas diversas disposiciones de los artículos 107 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Justicia Laboral. · 24 de febrero de 2017 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/231.html#123">Decreto 231</a>
+<time class="blame-fecha" datetime="2017-02-24">24 feb 2017</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">350</span><span class="blame-texto">         *XXII Bis*</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">351</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">352</span><span class="blame-texto">         Los procedimientos y requisitos que establezca la ley para</span></div>
+<div class="blame-linea"><span class="blame-num">353</span><span class="blame-texto">         asegurar la libertad de negociación colectiva y los legítimos</span></div>
+<div class="blame-linea"><span class="blame-num">354</span><span class="blame-texto">         intereses de trabajadores y patrones, deberán garantizar, entre</span></div>
+<div class="blame-linea"><span class="blame-num">355</span><span class="blame-texto">         otros, los siguientes principios:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">356</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">357</span><span class="blame-texto">         a. Representatividad de las organizaciones sindicales, y</span></div>
+<div class="blame-linea"><span class="blame-num">358</span><span class="blame-texto">         b. Certeza en la firma, registro y depósito de los contratos</span></div>
+<div class="blame-linea"><span class="blame-num">359</span><span class="blame-texto">            colectivos de trabajo.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">360</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">361</span><span class="blame-texto">         Para la resolución de conflictos entre sindicatos, la solicitud</span></div>
+<div class="blame-linea"><span class="blame-num">362</span><span class="blame-texto">         de celebración de un contrato colectivo de trabajo y la</span></div>
+<div class="blame-linea"><span class="blame-num">363</span><span class="blame-texto">         elección de dirigentes, el voto de los trabajadores será</span></div>
+<div class="blame-linea"><span class="blame-num">364</span><span class="blame-texto">         personal, libre y secreto. La ley garantizará el cumplimiento</span></div>
+<div class="blame-linea"><span class="blame-num">365</span><span class="blame-texto">         de estos principios. Con base en lo anterior, para la elección</span></div>
+<div class="blame-linea"><span class="blame-num">366</span><span class="blame-texto">         de dirigentes, los estatutos sindicales podrán, de conformidad</span></div>
+<div class="blame-linea"><span class="blame-num">367</span><span class="blame-texto">         con lo dispuesto en la ley, fijar modalidades procedimentales</span></div>
+<div class="blame-linea"><span class="blame-num">368</span><span class="blame-texto">         aplicables a los respectivos procesos.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">369</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">370</span><span class="blame-texto">   XXIII. Los créditos en favor de los trabajadores por salario o</span></div>
+<div class="blame-linea"><span class="blame-num">371</span><span class="blame-texto">          sueldos devengados en el último año, y por indemnizaciones,</span></div>
+<div class="blame-linea"><span class="blame-num">372</span><span class="blame-texto">          tendrán preferencia sobre cualquiera otros en los casos de</span></div>
+<div class="blame-linea"><span class="blame-num">373</span><span class="blame-texto">          concurso o de quiebra.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">374</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">375</span><span class="blame-texto">   XXIV. De las deudas contraídas por los trabajadores a favor de sus</span></div>
+<div class="blame-linea"><span class="blame-num">376</span><span class="blame-texto">         patronos, de sus asociados, familiares o dependientes, sólo</span></div>
+<div class="blame-linea"><span class="blame-num">377</span><span class="blame-texto">         será responsable el mismo trabajador, y en ningún caso y por</span></div>
+<div class="blame-linea"><span class="blame-num">378</span><span class="blame-texto">         ningún motivo se podrá exigir a los miembros de su familia, ni</span></div>
+<div class="blame-linea"><span class="blame-num">379</span><span class="blame-texto">         serán exigibles dichas deudas por la cantidad excedente del</span></div>
+<div class="blame-linea"><span class="blame-num">380</span><span class="blame-texto">         sueldo del trabajador en un mes.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">381</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO que Reforma y Adiciona los Artículos 4o., 5o., 30 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en relación con la Igualdad Jurídica de la Mujer. · 31 de diciembre de 1974 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/79.html#123">Decreto 79</a>
+<time class="blame-fecha" datetime="1974-12-31">31 dic 1974</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">382</span><span class="blame-texto">   XXV. El servicio para la colocación de los trabajadores será gratuito</span></div>
+<div class="blame-linea"><span class="blame-num">383</span><span class="blame-texto">        para éstos, ya se efectúe por oficinas municipales, bolsas de</span></div>
+<div class="blame-linea"><span class="blame-num">384</span><span class="blame-texto">        trabajo o por cualquier otra institución oficial o particular.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">385</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">386</span><span class="blame-texto">        En la prestación de este servicio se tomará en cuenta la demanda</span></div>
+<div class="blame-linea"><span class="blame-num">387</span><span class="blame-texto">        de trabajo y, en igualdad de condiciones, tendrán prioridad</span></div>
+<div class="blame-linea"><span class="blame-num">388</span><span class="blame-texto">        quienes representen la única fuente de ingresos en su familia.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">389</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">390</span><span class="blame-texto">   XXVI. Todo contrato de trabajo celebrado entre un mexicano y un</span></div>
+<div class="blame-linea"><span class="blame-num">391</span><span class="blame-texto">         empresario extranjero, deberá ser legalizado por la autoridad</span></div>
+<div class="blame-linea"><span class="blame-num">392</span><span class="blame-texto">         municipal competente y visado por el Cónsul de la Nación a</span></div>
+<div class="blame-linea"><span class="blame-num">393</span><span class="blame-texto">         donde el trabajador tenga que ir, en el concepto de que además</span></div>
+<div class="blame-linea"><span class="blame-num">394</span><span class="blame-texto">         de las cláusulas ordinarias, se especificará claramente que los</span></div>
+<div class="blame-linea"><span class="blame-num">395</span><span class="blame-texto">         gastos de repatriación quedan a cargo del empresario</span></div>
+<div class="blame-linea"><span class="blame-num">396</span><span class="blame-texto">         contratante.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">397</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">398</span><span class="blame-texto">   XXVII. Serán condiciones nulas y no obligarán a los contrayentes,</span></div>
+<div class="blame-linea"><span class="blame-num">399</span><span class="blame-texto">          aunque se expresen en el contrato:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">400</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#8a4b12">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y adicionadas diversas disposiciones de los artículos 107 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Justicia Laboral. · 24 de febrero de 2017 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/231.html#123">Decreto 231</a>
+<time class="blame-fecha" datetime="2017-02-24">24 feb 2017</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">401</span><span class="blame-texto">          a. Las que estipulen una jornada inhumana por lo notoriamente</span></div>
+<div class="blame-linea"><span class="blame-num">402</span><span class="blame-texto">             excesiva, dada la índole del trabajo.</span></div>
+<div class="blame-linea"><span class="blame-num">403</span><span class="blame-texto">          b. Las que fijen un salario que no sea remunerador a juicio de</span></div>
+<div class="blame-linea"><span class="blame-num">404</span><span class="blame-texto">             los tribunales laborales.</span></div>
+<div class="blame-linea"><span class="blame-num">405</span><span class="blame-texto">          c. Las que estipulen un plazo mayor de una semana para la</span></div>
+<div class="blame-linea"><span class="blame-num">406</span><span class="blame-texto">             percepción del jornal.</span></div>
+<div class="blame-linea"><span class="blame-num">407</span><span class="blame-texto">          d. Las que señalen un lugar de receso, fonda, café, taberna,</span></div>
+<div class="blame-linea"><span class="blame-num">408</span><span class="blame-texto">             cantina o tienda para efectuar el pago del salario, cuando</span></div>
+<div class="blame-linea"><span class="blame-num">409</span><span class="blame-texto">             no se trate de empleados en esos establecimientos.</span></div>
+<div class="blame-linea"><span class="blame-num">410</span><span class="blame-texto">          e. Las que entrañen obligación directa o indirecta de adquirir</span></div>
+<div class="blame-linea"><span class="blame-num">411</span><span class="blame-texto">             los artículos de consumo en tiendas o lugares determinados.</span></div>
+<div class="blame-linea"><span class="blame-num">412</span><span class="blame-texto">          f. Las que permitan retener el salario en concepto de multa.</span></div>
+<div class="blame-linea"><span class="blame-num">413</span><span class="blame-texto">          g. Las que constituyan renuncia hecha por el obrero de las</span></div>
+<div class="blame-linea"><span class="blame-num">414</span><span class="blame-texto">             indemnizaciones a que tenga derecho por accidente del</span></div>
+<div class="blame-linea"><span class="blame-num">415</span><span class="blame-texto">             trabajo, y enfermedades profesionales, perjuicios</span></div>
+<div class="blame-linea"><span class="blame-num">416</span><span class="blame-texto">             ocasionados por el incumplimiento del contrato o</span></div>
+<div class="blame-linea"><span class="blame-num">417</span><span class="blame-texto">             despedírsele de la obra.</span></div>
+<div class="blame-linea"><span class="blame-num">418</span><span class="blame-texto">          h. Todas las demás estipulaciones que impliquen renuncia de</span></div>
+<div class="blame-linea"><span class="blame-num">419</span><span class="blame-texto">             algún derecho consagrado a favor del obrero en las leyes de</span></div>
+<div class="blame-linea"><span class="blame-num">420</span><span class="blame-texto">             protección y auxilio a los trabajadores.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">421</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">422</span><span class="blame-texto">   XXVIII. Las leyes determinarán los bienes que constituyan el</span></div>
+<div class="blame-linea"><span class="blame-num">423</span><span class="blame-texto">           patrimonio de la familia, bienes que serán inalienables, no</span></div>
+<div class="blame-linea"><span class="blame-num">424</span><span class="blame-texto">           podrán sujetarse a gravámenes reales ni embargos, y serán</span></div>
+<div class="blame-linea"><span class="blame-num">425</span><span class="blame-texto">           transmisibles a título de herencia con simplificación de las</span></div>
+<div class="blame-linea"><span class="blame-num">426</span><span class="blame-texto">           formalidades de los juicios sucesorios.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">427</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO que Reforma y Adiciona los Artículos 4o., 5o., 30 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en relación con la Igualdad Jurídica de la Mujer. · 31 de diciembre de 1974 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/79.html#123">Decreto 79</a>
+<time class="blame-fecha" datetime="1974-12-31">31 dic 1974</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">428</span><span class="blame-texto">   XXIX. Es de utilidad pública la Ley del Seguro Social, y ella</span></div>
+<div class="blame-linea"><span class="blame-num">429</span><span class="blame-texto">         comprenderá seguros de invalidez, de vejez, de vida, de</span></div>
+<div class="blame-linea"><span class="blame-num">430</span><span class="blame-texto">         cesación involuntaria del trabajo, de enfermedades y</span></div>
+<div class="blame-linea"><span class="blame-num">431</span><span class="blame-texto">         accidentes, de servicios de guardería y cualquier otro</span></div>
+<div class="blame-linea"><span class="blame-num">432</span><span class="blame-texto">         encaminado a la protección y bienestar de los trabajadores,</span></div>
+<div class="blame-linea"><span class="blame-num">433</span><span class="blame-texto">         campesinos, no asalariados y otros sectores sociales y sus</span></div>
+<div class="blame-linea"><span class="blame-num">434</span><span class="blame-texto">         familiares.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">435</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">436</span><span class="blame-texto">   XXX. Asimismo serán consideradas de utilidad social, las sociedades</span></div>
+<div class="blame-linea"><span class="blame-num">437</span><span class="blame-texto">        cooperativas para la construcción de casas baratas e higiénicas,</span></div>
+<div class="blame-linea"><span class="blame-num">438</span><span class="blame-texto">        destinadas a ser adquiridas en propiedad, por los trabajadores</span></div>
+<div class="blame-linea"><span class="blame-num">439</span><span class="blame-texto">        en plazos determinados.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">440</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#7a3e65">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la reforma política de la Ciudad de México. · 29 de enero de 2016 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/227.html#123">Decreto 227</a>
+<time class="blame-fecha" datetime="2016-01-29">29 ene 2016</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">441</span><span class="blame-texto">   XXXI. La aplicación de las leyes del trabajo corresponde a las</span></div>
+<div class="blame-linea"><span class="blame-num">442</span><span class="blame-texto">         autoridades de las entidades federativas, de sus respectivas</span></div>
+<div class="blame-linea"><span class="blame-num">443</span><span class="blame-texto">         jurisdicciones, pero es de la competencia exclusiva de las</span></div>
+<div class="blame-linea"><span class="blame-num">444</span><span class="blame-texto">         autoridades federales en los asuntos relativos a:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">445</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO que deroga el párrafo quinto del Artículo 28, modifica y adiciona el inciso a) de la fracción XXXI del apartado A del Artículo 123 y reforma la fracción XIII bis del apartado B del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos. · 27 de junio de 1990 · Carlos Salinas de Gortari">
+<a class="blame-insignia" href="../decretos/119.html#123">Decreto 119</a>
+<time class="blame-fecha" datetime="1990-06-27">27 jun 1990</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">446</span><span class="blame-texto">         a) Ramas industriales y servicios:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">447</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">448</span><span class="blame-texto">            1. Textil;</span></div>
+<div class="blame-linea"><span class="blame-num">449</span><span class="blame-texto">            2. Eléctrica;</span></div>
+<div class="blame-linea"><span class="blame-num">450</span><span class="blame-texto">            3. Cinematográfica;</span></div>
+<div class="blame-linea"><span class="blame-num">451</span><span class="blame-texto">            4. Hulera;</span></div>
+<div class="blame-linea"><span class="blame-num">452</span><span class="blame-texto">            5. Azucarera;</span></div>
+<div class="blame-linea"><span class="blame-num">453</span><span class="blame-texto">            6. Minera;</span></div>
+<div class="blame-linea"><span class="blame-num">454</span><span class="blame-texto">            7. Metalúrgica y siderúrgica, abarcando la explotación de</span></div>
+<div class="blame-linea"><span class="blame-num">455</span><span class="blame-texto">               los minerales básicos, el beneficio y la fundición de los</span></div>
+<div class="blame-linea"><span class="blame-num">456</span><span class="blame-texto">               mismos, así como la obtención de hierro metálico y acero</span></div>
+<div class="blame-linea"><span class="blame-num">457</span><span class="blame-texto">               a todas sus formas y ligas y los productos laminados de</span></div>
+<div class="blame-linea"><span class="blame-num">458</span><span class="blame-texto">               los mismos;</span></div>
+<div class="blame-linea"><span class="blame-num">459</span><span class="blame-texto">            8. De hidrocarburos;</span></div>
+<div class="blame-linea"><span class="blame-num">460</span><span class="blame-texto">            9. Petroquímica;</span></div>
+<div class="blame-linea"><span class="blame-num">461</span><span class="blame-texto">            10. Cementera;</span></div>
+<div class="blame-linea"><span class="blame-num">462</span><span class="blame-texto">            11. Calera;</span></div>
+<div class="blame-linea"><span class="blame-num">463</span><span class="blame-texto">            12. Automotriz, incluyendo autopartes mecánicas o</span></div>
+<div class="blame-linea"><span class="blame-num">464</span><span class="blame-texto">                eléctricas;</span></div>
+<div class="blame-linea"><span class="blame-num">465</span><span class="blame-texto">            13. Química, incluyendo la química farmacéutica y</span></div>
+<div class="blame-linea"><span class="blame-num">466</span><span class="blame-texto">                medicamentos;</span></div>
+<div class="blame-linea"><span class="blame-num">467</span><span class="blame-texto">            14. De celulosa y papel;</span></div>
+<div class="blame-linea"><span class="blame-num">468</span><span class="blame-texto">            15. De aceites y grasas vegetales;</span></div>
+<div class="blame-linea"><span class="blame-num">469</span><span class="blame-texto">            16. Productora de alimentos, abarcando exclusivamente la</span></div>
+<div class="blame-linea"><span class="blame-num">470</span><span class="blame-texto">                fabricación de los que sean empacados, enlatados o</span></div>
+<div class="blame-linea"><span class="blame-num">471</span><span class="blame-texto">                envasados o que se destinen a ello;</span></div>
+<div class="blame-linea"><span class="blame-num">472</span><span class="blame-texto">            17. Elaboradora de bebidas que sean envasadas o enlatadas o</span></div>
+<div class="blame-linea"><span class="blame-num">473</span><span class="blame-texto">                que se destinen a ello;</span></div>
+<div class="blame-linea"><span class="blame-num">474</span><span class="blame-texto">            18. Ferrocarrilera;</span></div>
+<div class="blame-linea"><span class="blame-num">475</span><span class="blame-texto">            19. Maderera básica, que comprende la producción de</span></div>
+<div class="blame-linea"><span class="blame-num">476</span><span class="blame-texto">                aserradero y la fabricación de triplay y aglutinados de</span></div>
+<div class="blame-linea"><span class="blame-num">477</span><span class="blame-texto">                madera;</span></div>
+<div class="blame-linea"><span class="blame-num">478</span><span class="blame-texto">            20. Vidriera, exclusivamente por lo que toca a la</span></div>
+<div class="blame-linea"><span class="blame-num">479</span><span class="blame-texto">                fabricación de vidrio plano, liso o labrado, o de</span></div>
+<div class="blame-linea"><span class="blame-num">480</span><span class="blame-texto">                envases de vidrio; y</span></div>
+<div class="blame-linea"><span class="blame-num">481</span><span class="blame-texto">            21. Tabacalera, que comprende el beneficio o fabricación de</span></div>
+<div class="blame-linea"><span class="blame-num">482</span><span class="blame-texto">                productos de tabaco;</span></div>
+<div class="blame-linea"><span class="blame-num">483</span><span class="blame-texto">            22. Servicios de banca y crédito.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">484</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforma a la fracción XXXI, del Apartado &quot;A&quot; del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos. · 9 de enero de 1978 · José López Portillo">
+<a class="blame-insignia" href="../decretos/88.html#123">Decreto 88</a>
+<time class="blame-fecha" datetime="1978-01-09">9 ene 1978</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">485</span><span class="blame-texto">         b) Empresas:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">486</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">487</span><span class="blame-texto">            1. Aquéllas que sean administradas en forma directa o</span></div>
+<div class="blame-linea"><span class="blame-num">488</span><span class="blame-texto">               descentralizada por el Gobierno Federal;</span></div>
+<div class="blame-linea"><span class="blame-num">489</span><span class="blame-texto">            2. Aquéllas que actúen en virtud de un contrato o concesión</span></div>
+<div class="blame-linea"><span class="blame-num">490</span><span class="blame-texto">               federal y las industrias que las sean conexas; y</span></div>
+<div class="blame-linea"><span class="blame-num">491</span><span class="blame-texto">            3. Aquéllas que ejecuten trabajos en zonas federales o que</span></div>
+<div class="blame-linea"><span class="blame-num">492</span><span class="blame-texto">               se encuentren bajo jurisdicción federal, en las aguas</span></div>
+<div class="blame-linea"><span class="blame-num">493</span><span class="blame-texto">               territoriales o en las comprendidas en la zona económica</span></div>
+<div class="blame-linea"><span class="blame-num">494</span><span class="blame-texto">               exclusiva de la Nación.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">495</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#8a4b12">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y adicionadas diversas disposiciones de los artículos 107 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Justicia Laboral. · 24 de febrero de 2017 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/231.html#123">Decreto 231</a>
+<time class="blame-fecha" datetime="2017-02-24">24 feb 2017</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">496</span><span class="blame-texto">         c) Materias:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">497</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">498</span><span class="blame-texto">            1. El registro de todos los contratos colectivos de trabajo</span></div>
+<div class="blame-linea"><span class="blame-num">499</span><span class="blame-texto">               y las organizaciones sindicales, así como todos los</span></div>
+<div class="blame-linea"><span class="blame-num">500</span><span class="blame-texto">               procesos administrativos relacionados;</span></div>
+<div class="blame-linea"><span class="blame-num">501</span><span class="blame-texto">            2. La aplicación de las disposiciones de trabajo en los</span></div>
+<div class="blame-linea"><span class="blame-num">502</span><span class="blame-texto">               asuntos relativos a conflictos que afecten a dos o más</span></div>
+<div class="blame-linea"><span class="blame-num">503</span><span class="blame-texto">               entidades federativas;</span></div>
+<div class="blame-linea"><span class="blame-num">504</span><span class="blame-texto">            3. Contratos colectivos que hayan sido declarados</span></div>
+<div class="blame-linea"><span class="blame-num">505</span><span class="blame-texto">               obligatorios en más de una entidad federativa;</span></div>
+<div class="blame-linea"><span class="blame-num">506</span><span class="blame-texto">            4. Obligaciones patronales en materia educativa, en los</span></div>
+<div class="blame-linea"><span class="blame-num">507</span><span class="blame-texto">               términos de ley, y</span></div>
+<div class="blame-linea"><span class="blame-num">508</span><span class="blame-texto">            5. Obligaciones de los patrones en materia de capacitación y</span></div>
+<div class="blame-linea"><span class="blame-num">509</span><span class="blame-texto">               adiestramiento de sus trabajadores, así como de seguridad</span></div>
+<div class="blame-linea"><span class="blame-num">510</span><span class="blame-texto">               e higiene en los centros de trabajo, para lo cual, las</span></div>
+<div class="blame-linea"><span class="blame-num">511</span><span class="blame-texto">               autoridades federales contarán con el auxilio de las</span></div>
+<div class="blame-linea"><span class="blame-num">512</span><span class="blame-texto">               estatales, cuando se trate de ramas o actividades de</span></div>
+<div class="blame-linea"><span class="blame-num">513</span><span class="blame-texto">               jurisdicción local, en los términos de la ley</span></div>
+<div class="blame-linea"><span class="blame-num">514</span><span class="blame-texto">               correspondiente.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">515</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#7a3e65">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la reforma política de la Ciudad de México. · 29 de enero de 2016 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/227.html#123">Decreto 227</a>
+<time class="blame-fecha" datetime="2016-01-29">29 ene 2016</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">516</span><span class="blame-texto">B. Entre los Poderes de la Unión y sus trabajadores:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">517</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">518</span><span class="blame-texto">   I. La jornada diaria máxima de trabajo diurna y nocturna será de ocho</span></div>
+<div class="blame-linea"><span class="blame-num">519</span><span class="blame-texto">      y siete horas respectivamente. Las que excedan serán</span></div>
+<div class="blame-linea"><span class="blame-num">520</span><span class="blame-texto">      extraordinarias y se pagarán con un ciento por ciento más de la</span></div>
+<div class="blame-linea"><span class="blame-num">521</span><span class="blame-texto">      remuneración fijada para el servicio ordinario. En ningún caso el</span></div>
+<div class="blame-linea"><span class="blame-num">522</span><span class="blame-texto">      trabajo extraordinario podrá exceder de tres horas diarias ni de</span></div>
+<div class="blame-linea"><span class="blame-num">523</span><span class="blame-texto">      tres veces consecutivas.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">524</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">525</span><span class="blame-texto">   II. Por cada seis días de trabajo, disfrutará el trabajador de un día</span></div>
+<div class="blame-linea"><span class="blame-num">526</span><span class="blame-texto">       de descanso, cuando menos, con goce de salario íntegro;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">527</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">528</span><span class="blame-texto">   III. Los trabajadores gozarán de vacaciones que nunca serán menores</span></div>
+<div class="blame-linea"><span class="blame-num">529</span><span class="blame-texto">        de veinte días al año;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">530</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan los artículos 75, 115, 116, 122, 123 y 127 de la Constitución Política de los Estados Unidos Mexicanos. · 24 de agosto de 2009 · Felipe de Jesús Calderón Hinojosa">
+<a class="blame-insignia" href="../decretos/189.html#123">Decreto 189</a>
+<time class="blame-fecha" datetime="2009-08-24">24 ago 2009</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">531</span><span class="blame-texto">   IV. Los salarios serán fijados en los presupuestos respectivos sin</span></div>
+<div class="blame-linea"><span class="blame-num">532</span><span class="blame-texto">       que su cuantía pueda ser disminuida durante la vigencia de éstos,</span></div>
+<div class="blame-linea"><span class="blame-num">533</span><span class="blame-texto">       sujetándose a lo dispuesto en el artículo 127 de esta</span></div>
+<div class="blame-linea"><span class="blame-num">534</span><span class="blame-texto">       Constitución y en la ley.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">535</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#7a3e65">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la reforma política de la Ciudad de México. · 29 de enero de 2016 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/227.html#123">Decreto 227</a>
+<time class="blame-fecha" datetime="2016-01-29">29 ene 2016</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">536</span><span class="blame-texto">       En ningún caso los salarios podrán ser inferiores al mínimo para</span></div>
+<div class="blame-linea"><span class="blame-num">537</span><span class="blame-texto">       los trabajadores en general en las entidades federativas.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">538</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#4a4a8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan los artículos 4o., 21, 41, 73, 116, 122 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en materia de igualdad sustantiva, perspectiva de género, derecho de las mujeres a una vida libre de violencia y erradicación de la brecha salarial por razones de género. · 15 de noviembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/264.html#123">Decreto 264</a>
+<time class="blame-fecha" datetime="2024-11-15">15 nov 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">539</span><span class="blame-texto">   V. A trabajo igual corresponderá salario igual, sin tener en cuenta</span></div>
+<div class="blame-linea"><span class="blame-num">540</span><span class="blame-texto">      el sexo ni género. Las leyes establecerán los mecanismos</span></div>
+<div class="blame-linea"><span class="blame-num">541</span><span class="blame-texto">      tendientes a reducir y erradicar la brecha salarial de género;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">542</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">543</span><span class="blame-texto">   VI. Sólo podrán hacerse retenciones, descuentos, deducciones o</span></div>
+<div class="blame-linea"><span class="blame-num">544</span><span class="blame-texto">       embargos al salario, en los casos previstos en las leyes;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">545</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">546</span><span class="blame-texto">   VII. La designación del personal se hará mediante sistemas que</span></div>
+<div class="blame-linea"><span class="blame-num">547</span><span class="blame-texto">        permitan apreciar los conocimientos y aptitudes de los</span></div>
+<div class="blame-linea"><span class="blame-num">548</span><span class="blame-texto">        aspirantes. El Estado organizará escuelas de Administración</span></div>
+<div class="blame-linea"><span class="blame-num">549</span><span class="blame-texto">        Pública;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">550</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO que Reforma y Adiciona los Artículos 4o., 5o., 30 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en relación con la Igualdad Jurídica de la Mujer. · 31 de diciembre de 1974 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/79.html#123">Decreto 79</a>
+<time class="blame-fecha" datetime="1974-12-31">31 dic 1974</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">551</span><span class="blame-texto">   VIII. Los trabajadores gozarán de derechos de escalafón a fin de que</span></div>
+<div class="blame-linea"><span class="blame-num">552</span><span class="blame-texto">         los ascensos se otorguen en función de los conocimientos,</span></div>
+<div class="blame-linea"><span class="blame-num">553</span><span class="blame-texto">         aptitudes y antigüedad. En igualdad de condiciones tendrá</span></div>
+<div class="blame-linea"><span class="blame-num">554</span><span class="blame-texto">         prioridad quien represente la única fuente de ingresos en su</span></div>
+<div class="blame-linea"><span class="blame-num">555</span><span class="blame-texto">         familia;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">556</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">557</span><span class="blame-texto">   IX. Los trabajadores sólo podrán ser suspendidos o cesados por causa</span></div>
+<div class="blame-linea"><span class="blame-num">558</span><span class="blame-texto">       justificada, en los términos que fije la ley.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">559</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">560</span><span class="blame-texto">       En caso de separación injustificada tendrá derecho a optar por la</span></div>
+<div class="blame-linea"><span class="blame-num">561</span><span class="blame-texto">       reinstalación en su trabajo o por la indemnización</span></div>
+<div class="blame-linea"><span class="blame-num">562</span><span class="blame-texto">       correspondiente, previo el procedimiento legal. En los casos de</span></div>
+<div class="blame-linea"><span class="blame-num">563</span><span class="blame-texto">       supresión de plazas, los trabajadores afectados tendrán derecho a</span></div>
+<div class="blame-linea"><span class="blame-num">564</span><span class="blame-texto">       que se les otorgue otra equivalente a la suprimida o a la</span></div>
+<div class="blame-linea"><span class="blame-num">565</span><span class="blame-texto">       indemnización de ley;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">566</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">567</span><span class="blame-texto">   X. Los trabajadores tendrán el derecho de asociarse para la defensa</span></div>
+<div class="blame-linea"><span class="blame-num">568</span><span class="blame-texto">      de sus intereses comunes. Podrán, asimismo, hacer uso del derecho</span></div>
+<div class="blame-linea"><span class="blame-num">569</span><span class="blame-texto">      de huelga previo el cumplimiento de los requisitos que determine</span></div>
+<div class="blame-linea"><span class="blame-num">570</span><span class="blame-texto">      la ley, respecto de una o varias dependencias de los Poderes</span></div>
+<div class="blame-linea"><span class="blame-num">571</span><span class="blame-texto">      Públicos, cuando se violen de manera general y sistemática los</span></div>
+<div class="blame-linea"><span class="blame-num">572</span><span class="blame-texto">      derechos que este artículo les consagra;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">573</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">574</span><span class="blame-texto">   XI. La seguridad social se organizará conforme a las siguientes bases</span></div>
+<div class="blame-linea"><span class="blame-num">575</span><span class="blame-texto">       mínimas:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">576</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO que Reforma y Adiciona los Artículos 4o., 5o., 30 y 123 de la Constitución Política de los Estados Unidos Mexicanos, en relación con la Igualdad Jurídica de la Mujer. · 31 de diciembre de 1974 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/79.html#123">Decreto 79</a>
+<time class="blame-fecha" datetime="1974-12-31">31 dic 1974</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">577</span><span class="blame-texto">       a. Cubrirá los accidentes y enfermedades profesionales; las</span></div>
+<div class="blame-linea"><span class="blame-num">578</span><span class="blame-texto">          enfermedades no profesionales y maternidad; y la jubilación,</span></div>
+<div class="blame-linea"><span class="blame-num">579</span><span class="blame-texto">          la invalidez, vejez y muerte.</span></div>
+<div class="blame-linea"><span class="blame-num">580</span><span class="blame-texto">       b. En caso de accidente o enfermedad, se conservará el derecho al</span></div>
+<div class="blame-linea"><span class="blame-num">581</span><span class="blame-texto">          trabajo por el tiempo que determine la ley.</span></div>
+<div class="blame-linea"><span class="blame-num">582</span><span class="blame-texto">       c. Las mujeres durante el embarazo no realizarán trabajos que</span></div>
+<div class="blame-linea"><span class="blame-num">583</span><span class="blame-texto">          exijan un esfuerzo considerable y signifiquen un peligro para</span></div>
+<div class="blame-linea"><span class="blame-num">584</span><span class="blame-texto">          su salud en relación con la gestación; gozarán forzosamente de</span></div>
+<div class="blame-linea"><span class="blame-num">585</span><span class="blame-texto">          un mes de descanso antes de la fecha fijada aproximadamente</span></div>
+<div class="blame-linea"><span class="blame-num">586</span><span class="blame-texto">          para el parto y de otros dos después del mismo, debiendo</span></div>
+<div class="blame-linea"><span class="blame-num">587</span><span class="blame-texto">          percibir su salario íntegro y conservar su empleo y los</span></div>
+<div class="blame-linea"><span class="blame-num">588</span><span class="blame-texto">          derechos que hubieren adquirido por la relación de trabajo. En</span></div>
+<div class="blame-linea"><span class="blame-num">589</span><span class="blame-texto">          el periodo de lactancia tendrán dos descansos extraordinarios</span></div>
+<div class="blame-linea"><span class="blame-num">590</span><span class="blame-texto">          por día, media hora cada uno, para alimentar a sus hijos.</span></div>
+<div class="blame-linea"><span class="blame-num">591</span><span class="blame-texto">          Además, disfrutarán de asistencia médica y obstétrica, de</span></div>
+<div class="blame-linea"><span class="blame-num">592</span><span class="blame-texto">          medicinas, de ayudas para la lactancia y del servicio de</span></div>
+<div class="blame-linea"><span class="blame-num">593</span><span class="blame-texto">          guarderías infantiles.</span></div>
+<div class="blame-linea"><span class="blame-num">594</span><span class="blame-texto">       d. Los familiares de los trabajadores tendrán derecho a</span></div>
+<div class="blame-linea"><span class="blame-num">595</span><span class="blame-texto">          asistencia médica y medicinas, en los casos y en la proporción</span></div>
+<div class="blame-linea"><span class="blame-num">596</span><span class="blame-texto">          que determine la ley.</span></div>
+<div class="blame-linea"><span class="blame-num">597</span><span class="blame-texto">       e. Se establecerán centros para vacaciones y para recuperación,</span></div>
+<div class="blame-linea"><span class="blame-num">598</span><span class="blame-texto">          así como tiendas económicas para beneficio de los trabajadores</span></div>
+<div class="blame-linea"><span class="blame-num">599</span><span class="blame-texto">          y sus familiares.</span></div>
+<div class="blame-linea"><span class="blame-num">600</span><span class="blame-texto">       f. Se proporcionarán a los trabajadores habitaciones baratas, en</span></div>
+<div class="blame-linea"><span class="blame-num">601</span><span class="blame-texto">          arrendamiento o venta, conforme a los programas previamente</span></div>
+<div class="blame-linea"><span class="blame-num">602</span><span class="blame-texto">          aprobados. Además, el Estado mediante las aportaciones que</span></div>
+<div class="blame-linea"><span class="blame-num">603</span><span class="blame-texto">          haga, establecerá un fondo nacional de la vivienda a fin de</span></div>
+<div class="blame-linea"><span class="blame-num">604</span><span class="blame-texto">          constituir depósitos en favor de dichos trabajadores y</span></div>
+<div class="blame-linea"><span class="blame-num">605</span><span class="blame-texto">          establecer un sistema de financiamiento que permita otorgar a</span></div>
+<div class="blame-linea"><span class="blame-num">606</span><span class="blame-texto">          éstos crédito barato y suficiente para que adquieran en</span></div>
+<div class="blame-linea"><span class="blame-num">607</span><span class="blame-texto">          propiedad habitaciones cómodas e higiénicas, o bien para</span></div>
+<div class="blame-linea"><span class="blame-num">608</span><span class="blame-texto">          construirlas, repararlas, mejorarlas o pagar pasivos</span></div>
+<div class="blame-linea"><span class="blame-num">609</span><span class="blame-texto">          adquiridos por estos conceptos.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">610</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO por el que se reforma el inciso f) de la fracción XI y se adiciona con el párrafo segundo la fracción XIII, del Apartado B) del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos. · 10 de noviembre de 1972 · Luis Echeverría Álvarez">
+<a class="blame-insignia" href="../decretos/75.html#123">Decreto 75</a>
+<time class="blame-fecha" datetime="1972-11-10">10 nov 1972</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">611</span><span class="blame-texto">          Las aportaciones que se hagan a dicho fondo serán enteradas al</span></div>
+<div class="blame-linea"><span class="blame-num">612</span><span class="blame-texto">          organismo encargado de la seguridad social regulándose en su</span></div>
+<div class="blame-linea"><span class="blame-num">613</span><span class="blame-texto">          Ley y en las que corresponda la forma y el procedimiento</span></div>
+<div class="blame-linea"><span class="blame-num">614</span><span class="blame-texto">          conforme a los cuales se administrará el citado fondo y se</span></div>
+<div class="blame-linea"><span class="blame-num">615</span><span class="blame-texto">          otorgarán y adjudicarán los créditos respectivos.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">616</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica. · 20 de diciembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/268.html#123">Decreto 268</a>
+<time class="blame-fecha" datetime="2024-12-20">20 dic 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">617</span><span class="blame-texto">   XII. Los conflictos individuales, colectivos o intersindicales serán</span></div>
+<div class="blame-linea"><span class="blame-num">618</span><span class="blame-texto">        sometidos a un Tribunal Federal de Conciliación y Arbitraje</span></div>
+<div class="blame-linea"><span class="blame-num">619</span><span class="blame-texto">        integrado según lo prevenido en la ley reglamentaria. Asimismo,</span></div>
+<div class="blame-linea"><span class="blame-num">620</span><span class="blame-texto">        conocerá de los asuntos relacionados con el acceso a la</span></div>
+<div class="blame-linea"><span class="blame-num">621</span><span class="blame-texto">        información pública de los sindicatos de los trabajadores al</span></div>
+<div class="blame-linea"><span class="blame-num">622</span><span class="blame-texto">        servicio del Estado y de los recursos de revisión que</span></div>
+<div class="blame-linea"><span class="blame-num">623</span><span class="blame-texto">        interpongan los particulares respecto de las resoluciones de los</span></div>
+<div class="blame-linea"><span class="blame-num">624</span><span class="blame-texto">        mismos.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">625</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de reforma del Poder Judicial. · 15 de septiembre de 2024 · Andrés Manuel López Obrador">
+<a class="blame-insignia" href="../decretos/258.html#123">Decreto 258</a>
+<time class="blame-fecha" datetime="2024-09-15">15 sep 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">626</span><span class="blame-texto">        Los conflictos entre el Poder Judicial de la Federación y sus</span></div>
+<div class="blame-linea"><span class="blame-num">627</span><span class="blame-texto">        servidores, así como los que se susciten entre la Suprema Corte</span></div>
+<div class="blame-linea"><span class="blame-num">628</span><span class="blame-texto">        de Justicia y sus empleados, serán resueltos por el Tribunal de</span></div>
+<div class="blame-linea"><span class="blame-num">629</span><span class="blame-texto">        Disciplina Judicial.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">630</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f5f8b">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan los artículos 13, 16, 21, 32, 55, 73, 76, 78, 82, 89, 123 y 129 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional. · 30 de septiembre de 2024 · Andrés Manuel López Obrador">
+<a class="blame-insignia" href="../decretos/259.html#123">Decreto 259</a>
+<time class="blame-fecha" datetime="2024-09-30">30 sep 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">631</span><span class="blame-texto">   XIII. Los militares, marinos, integrantes de la Guardia Nacional,</span></div>
+<div class="blame-linea"><span class="blame-num">632</span><span class="blame-texto">         personal del servicio exterior, agentes del Ministerio Público,</span></div>
+<div class="blame-linea"><span class="blame-num">633</span><span class="blame-texto">         peritos y los miembros de las instituciones policiales, se</span></div>
+<div class="blame-linea"><span class="blame-num">634</span><span class="blame-texto">         regirán por sus propias leyes.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">635</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#7a3e65">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la reforma política de la Ciudad de México. · 29 de enero de 2016 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/227.html#123">Decreto 227</a>
+<time class="blame-fecha" datetime="2016-01-29">29 ene 2016</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">636</span><span class="blame-texto">         Los agentes del Ministerio Público, los peritos y los miembros</span></div>
+<div class="blame-linea"><span class="blame-num">637</span><span class="blame-texto">         de las instituciones policiales de la Federación, las entidades</span></div>
+<div class="blame-linea"><span class="blame-num">638</span><span class="blame-texto">         federativas y los Municipios, podrán ser separados de sus</span></div>
+<div class="blame-linea"><span class="blame-num">639</span><span class="blame-texto">         cargos si no cumplen con los requisitos que las leyes vigentes</span></div>
+<div class="blame-linea"><span class="blame-num">640</span><span class="blame-texto">         en el momento del acto señalen para permanecer en dichas</span></div>
+<div class="blame-linea"><span class="blame-num">641</span><span class="blame-texto">         instituciones, o removidos por incurrir en responsabilidad en</span></div>
+<div class="blame-linea"><span class="blame-num">642</span><span class="blame-texto">         el desempeño de sus funciones. Si la autoridad jurisdiccional</span></div>
+<div class="blame-linea"><span class="blame-num">643</span><span class="blame-texto">         resolviere que la separación, remoción, baja, cese o cualquier</span></div>
+<div class="blame-linea"><span class="blame-num">644</span><span class="blame-texto">         otra forma de terminación del servicio fue injustificada, el</span></div>
+<div class="blame-linea"><span class="blame-num">645</span><span class="blame-texto">         Estado sólo estará obligado a pagar la indemnización y demás</span></div>
+<div class="blame-linea"><span class="blame-num">646</span><span class="blame-texto">         prestaciones a que tenga derecho, sin que en ningún caso</span></div>
+<div class="blame-linea"><span class="blame-num">647</span><span class="blame-texto">         proceda su reincorporación al servicio, cualquiera que sea el</span></div>
+<div class="blame-linea"><span class="blame-num">648</span><span class="blame-texto">         resultado del juicio o medio de defensa que se hubiere</span></div>
+<div class="blame-linea"><span class="blame-num">649</span><span class="blame-texto">         promovido.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">650</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">651</span><span class="blame-texto">         Las autoridades federales, de las entidades federativas y</span></div>
+<div class="blame-linea"><span class="blame-num">652</span><span class="blame-texto">         municipales, a fin de propiciar el fortalecimiento del sistema</span></div>
+<div class="blame-linea"><span class="blame-num">653</span><span class="blame-texto">         de seguridad social del personal del Ministerio Público, de las</span></div>
+<div class="blame-linea"><span class="blame-num">654</span><span class="blame-texto">         corporaciones policiales y de los servicios periciales, de sus</span></div>
+<div class="blame-linea"><span class="blame-num">655</span><span class="blame-texto">         familias y dependientes, instrumentarán sistemas</span></div>
+<div class="blame-linea"><span class="blame-num">656</span><span class="blame-texto">         complementarios de seguridad social.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">657</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan los artículos 13, 16, 21, 32, 55, 73, 76, 78, 82, 89, 123 y 129 de la Constitución Política de los Estados Unidos Mexicanos, en materia de Guardia Nacional. · 30 de septiembre de 2024 · Andrés Manuel López Obrador">
+<a class="blame-insignia" href="../decretos/259.html#123">Decreto 259</a>
+<time class="blame-fecha" datetime="2024-09-30">30 sep 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">658</span><span class="blame-texto">         El Estado proporcionará a los miembros en el activo del</span></div>
+<div class="blame-linea"><span class="blame-num">659</span><span class="blame-texto">         Ejército, Fuerza Aérea, Armada y Guardia Nacional, las</span></div>
+<div class="blame-linea"><span class="blame-num">660</span><span class="blame-texto">         prestaciones a que se refiere el inciso f) de la fracción XI de</span></div>
+<div class="blame-linea"><span class="blame-num">661</span><span class="blame-texto">         este apartado, en términos similares y a través del organismo</span></div>
+<div class="blame-linea"><span class="blame-num">662</span><span class="blame-texto">         encargado de la seguridad social de los componentes de dichas</span></div>
+<div class="blame-linea"><span class="blame-num">663</span><span class="blame-texto">         instituciones;</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">664</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#7a3e65">
+<div class="blame-fuente" title="DECRETO que modifica el artículo 73 en sus fracciones X y XVIII, y adiciona los artículos 28 y 123, apartado B, de la Constitución Política de los Estados Unidos Mexicanos. · 17 de noviembre de 1982 · José López Portillo">
+<a class="blame-insignia" href="../decretos/97.html#123">Decreto 97</a>
+<time class="blame-fecha" datetime="1982-11-17">17 nov 1982</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">665</span><span class="blame-texto">         *XIII bis*</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">666</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#1f6b6b">
+<div class="blame-fuente" title="DECRETO por el que se reforman los artículos 28, 73 y 123 de la Constitución Política de los Estados Unidos Mexicanos. · 20 de agosto de 1993 · Carlos Salinas de Gortari">
+<a class="blame-insignia" href="../decretos/126.html#123">Decreto 126</a>
+<time class="blame-fecha" datetime="1993-08-20">20 ago 1993</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">667</span><span class="blame-texto">         El banco central y las entidades de la Administración Pública</span></div>
+<div class="blame-linea"><span class="blame-num">668</span><span class="blame-texto">         Federal que formen parte del sistema bancario mexicano regirán</span></div>
+<div class="blame-linea"><span class="blame-num">669</span><span class="blame-texto">         sus relaciones laborales con sus trabajadores por lo dispuesto</span></div>
+<div class="blame-linea"><span class="blame-num">670</span><span class="blame-texto">         en el presente Apartado.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">671</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO que reforma y adiciona el artículo 123 de la Constitución General de la República. · 5 de diciembre de 1960 · Adolfo López Mateos">
+<a class="blame-insignia" href="../decretos/55.html#123">Decreto 55</a>
+<time class="blame-fecha" datetime="1960-12-05">5 dic 1960</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">672</span><span class="blame-texto">   XIV. La ley determinará los cargos que serán considerados de</span></div>
+<div class="blame-linea"><span class="blame-num">673</span><span class="blame-texto">        confianza. Las personas que los desempeñen disfrutarán de las</span></div>
+<div class="blame-linea"><span class="blame-num">674</span><span class="blame-texto">        medidas de protección al salario y gozarán de los beneficios de</span></div>
+<div class="blame-linea"><span class="blame-num">675</span><span class="blame-texto">        la seguridad social.</span></div>
+</div>
+</section>
+</div>
+<p class="blame-nota">La atribución se calcula a partir del historial de git del repositorio de datos; las fe de erratas y aclaraciones aparecen como fuentes propias. <a href="https://github.com/ceyusa/cpeum-decretos" rel="external noreferrer" target="_blank">Código y datos en GitHub ↗</a></p>
+
+</body>
+</html>

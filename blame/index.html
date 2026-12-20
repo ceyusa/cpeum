@@ -1,0 +1,829 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPEUM — Trazabilidad de los artículos</title>
+    <meta name="description" content="Constitución Política de los Estados Unidos Mexicanos — texto reconstruido a partir de decretos constitucionales desde 1917" />
+    <meta property="og:title" content="CPEUM — Trazabilidad de los artículos" />
+    <meta property="og:description" content="Constitución Política de los Estados Unidos Mexicanos — texto reconstruido a partir de decretos constitucionales desde 1917" />
+    <meta property="og:image" content="https://cpeum.mx/img/cpeum.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://cpeum.mx/blame/" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CPEUM — Trazabilidad de los artículos" />
+    <meta name="keywords" content="constitución, méxico, cpeum, derechos humanos, legislación, historia constitucional" />
+    <meta name="author" content="Víctor Jáquez" />
+    <link rel="canonical" href="https://cpeum.mx/blame/" />
+    <link rel="author" href="../humans.txt" />
+    <link rel="icon" href="../img/cpeum.ico" sizes="48x48" />
+    <link rel="icon" href="../img/cpeum-32x32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="../img/cpeum-16x16.png" sizes="16x16" type="image/png" />
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png" type="image/png" />
+<style>
+/* CSS compartido del "chrome" del sitio: paleta, base tipográfica del cuerpo,
+   banner superior fijo y botón hamburguesa. Estas reglas son idénticas en
+   todas las páginas del sitio (artículos de la CPEUM, decretos y
+   trazabilidad), por lo que aquí viven una sola vez y las consumen
+   scripts/rst2html5.py (vía docutils.conf), scripts/generar_reformas.js y
+   scripts/generar_blame.py. */
+
+:root {
+	color-scheme: light dark;
+	--fondo: #ffffff;
+	--fondo-suave: #f4f6f8;
+	--tinta: #1b1e24;
+	--tinta-suave: #59616d;
+	--linea: #dfe3e8;
+	--acento: #1d4e89;
+	--acento-suave: #e6eef7;
+	--marca: #ffe48a;
+	--banner: 56px;
+	--escala: 1;
+	--serif:
+		Charter, "Bitstream Charter", "Sitka Text", Cambria, "Noto Serif", Georgia,
+		"DejaVu Serif", serif;
+	--sans: system-ui, "Segoe UI", Roboto, "Noto Sans", "DejaVu Sans", sans-serif;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+	:root {
+		--fondo: #15181d;
+		--fondo-suave: #1d2127;
+		--tinta: #e2e4e8;
+		--tinta-suave: #a0a8b3;
+		--linea: #313740;
+		--acento: #92bceb;
+		--acento-suave: #22344a;
+		--marca: #6b5610;
+	}
+}
+
+html {
+	scroll-padding-top: calc(var(--banner) + 16px);
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	padding: var(--banner) 0 0;
+	font-family: var(--serif);
+	font-size: 1.0625rem;
+	line-height: 1.65;
+	color: var(--tinta);
+	background: var(--fondo);
+}
+
+a {
+	color: var(--acento);
+	text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+	outline: 2px solid var(--acento);
+	outline-offset: 2px;
+}
+
+/* Banner superior fijo */
+#top-banner {
+	position: fixed;
+	inset: 0 0 auto;
+	height: var(--banner);
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 0 24px;
+	box-sizing: border-box;
+	background: var(--fondo);
+	border-bottom: 1px solid var(--linea);
+	font-family: var(--sans);
+	font-size: 0.9375rem;
+	z-index: 200;
+}
+
+#top-banner .banner-link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	color: var(--tinta);
+	text-decoration: none;
+}
+
+#top-banner > .banner-link {
+	font-size: 1.125rem;
+	font-weight: 700;
+	color: var(--acento);
+}
+
+#top-banner .banner-links {
+	margin-left: auto;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+#top-banner .banner-icon {
+	display: block;
+	fill: currentColor;
+}
+
+#top-banner .banner-link:hover {
+	color: var(--acento);
+	text-decoration: underline;
+}
+
+/* Hamburguesa del banner (sólo en pantallas angostas) */
+.menu-toggle {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	margin-left: -10px;
+	padding: 0;
+	background: transparent;
+	border: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+.menu-toggle svg {
+	display: block;
+	fill: currentColor;
+}
+
+@media (max-width: 56em) {
+	#top-banner {
+		padding: 0 16px;
+		gap: 8px;
+	}
+
+	#top-banner .banner-links {
+		gap: 14px;
+	}
+
+	/* Sólo tiene sentido si la página tiene tabla de contenidos */
+	body.with-toc .menu-toggle {
+		display: inline-flex;
+	}
+}
+
+@media (max-width: 30em) {
+	#top-banner {
+		font-size: 0.875rem;
+	}
+
+	#top-banner .banner-links {
+		gap: 10px;
+	}
+
+	/* El código fuente también se enlaza desde "Acerca de" */
+	#top-banner .banner-link[rel~="external"] {
+		display: none;
+	}
+}
+
+@media print {
+	#top-banner {
+		display: none;
+	}
+
+	body {
+		padding: 0;
+	}
+}
+
+/* CSS específico de las páginas de trazabilidad (git blame) por artículo,
+   generadas por scripts/generar_blame.py. Se agrega a css/sitio.css, que
+   aporta el chrome del sitio (banner y botón hamburguesa). */
+
+body.blame {
+	max-width: 115ch;
+	margin: 0 auto;
+	padding: calc(var(--banner) + 24px) 1.5em 1.5em;
+	display: block;
+	min-height: auto;
+}
+
+h1 {
+	font-size: 1.35em;
+	border-bottom: 2px solid var(--linea);
+	padding-bottom: 0.3em;
+	margin-bottom: 0.4em;
+}
+
+h2 {
+	font-size: 1.1em;
+	margin-top: 1.8em;
+}
+
+a {
+	color: var(--acento);
+}
+
+.blame-nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 1em;
+	font-size: 0.9em;
+	margin-bottom: 1em;
+}
+
+.blame-nav a {
+	text-decoration: none;
+}
+
+.blame-nav a:hover {
+	text-decoration: underline;
+}
+
+.blame-intro {
+	color: var(--tinta-suave);
+	font-size: 0.95em;
+	margin: 0.5em 0 1.5em;
+}
+
+.blame-intro code {
+	font-size: 0.95em;
+}
+
+.blame-tabla {
+	border: 1px solid var(--linea);
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.blame-bloque {
+	display: grid;
+	grid-template-columns: 10.5em minmax(0, 1fr);
+	border-top: 1px solid var(--linea);
+}
+
+.blame-bloque:first-child {
+	border-top: 0;
+}
+
+.blame-fuente {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.15em;
+	padding: 0.3em 0.5em;
+	background: var(--fondo-suave);
+	border-left: 4px solid var(--blame-color, #888);
+	font-size: 0.72em;
+	line-height: 1.35;
+	overflow: hidden;
+}
+
+.blame-insignia {
+	background: var(--blame-color, #666);
+	color: #fff;
+	padding: 0.05em 0.4em;
+	border-radius: 3px;
+	font-weight: 600;
+	text-decoration: none;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+}
+
+.blame-insignia:hover {
+	text-decoration: underline;
+}
+
+.blame-fecha {
+	color: var(--tinta-suave);
+	font-size: 0.95em;
+}
+
+.blame-codigo {
+	padding: 0.2em 0;
+	min-width: 0;
+}
+
+.blame-linea {
+	display: flex;
+	gap: 0.6em;
+	padding: 0 0.6em;
+	line-height: 1.55;
+}
+
+.blame-linea:hover {
+	background: var(--acento-suave);
+}
+
+.blame-num {
+	flex: 0 0 2.8em;
+	text-align: right;
+	color: var(--tinta-suave);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.7em;
+	user-select: none;
+}
+
+.blame-texto {
+	flex: 1;
+	min-width: 0;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.85em;
+}
+
+.blame-vacia .blame-texto {
+	min-height: 1.55em;
+}
+
+.blame-indice {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(20ch, 1fr));
+	gap: 0.25em 1em;
+	list-style: none;
+	padding: 0;
+	margin: 0.5em 0 1.5em;
+}
+
+.blame-indice li {
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.blame-indice a {
+	text-decoration: none;
+}
+
+.blame-indice a:hover {
+	text-decoration: underline;
+}
+
+.blame-nota {
+	color: var(--tinta-suave);
+	font-size: 0.85em;
+	margin-top: 2em;
+	border-top: 1px solid var(--linea);
+	padding-top: 0.75em;
+}
+
+@media (max-width: 600px) {
+	body.blame {
+		padding: calc(var(--banner) + 24px) 0.75em 1.5em;
+	}
+
+	/* En pantallas angostas la columna del decreto apila el texto en una
+	   franja ilegible: la fuente pasa a encabezar el bloque y el texto
+	   ocupa todo el ancho. */
+	.blame-bloque {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.blame-fuente {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.5em;
+		padding: 0.35em 0.6em;
+		font-size: 0.72em;
+		border-left: none;
+		border-bottom: 3px solid var(--blame-color, #888);
+	}
+
+	.blame-num {
+		display: none;
+	}
+
+	.blame-indice li {
+		white-space: normal;
+	}
+}
+</style>
+</head>
+<body class="blame">
+    <div id="top-banner">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="contenido">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+    <path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/>
+    </svg>
+    </button>
+    <a class="banner-link" rel="bookmark" href="../index.html">CPEUM</a>
+    <div class="banner-links">
+    <a class="banner-link" rel="bookmark" href="../decretos/index.html">Decretos</a>
+    <a class="banner-link" rel="bookmark" href="../estadisticas.html" title="Estadísticas de los decretos">Estadísticas</a>
+    <a class="banner-link" rel="bookmark" href="../acercade.html" title="Acerca del sitio">&#x1F6C8;</a>
+    <a class="banner-link" rel="external noreferrer" target="_blank" href="https://github.com/ceyusa/cpeum-decretos" title="Código fuente en GitHub">
+    <svg class="banner-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+    </svg>
+    </a>
+    </div>
+    </div>
+
+<nav class="blame-nav">
+<a href="../index.html">← Texto de la Constitución</a>
+<a href="../decretos/index.html">Índice de decretos</a>
+</nav>
+<h1>Trazabilidad de los artículos</h1>
+<p class="blame-intro">Cada página muestra el texto de un artículo agrupado por párrafos. Cada bloque apunta al decreto que modificó su redacción por última vez, con su fecha de publicación en el DOF, el diff del decreto y el commit correspondiente. La atribución se obtiene del historial de git del repositorio de datos y no se ve afectada por el reflujo de líneas.</p>
+<h2>Artículos</h2>
+<ul class="blame-indice">
+<li><a href="001.html">Artículo 1</a></li>
+<li><a href="002.html">Artículo 2</a></li>
+<li><a href="003.html">Artículo 3</a></li>
+<li><a href="004.html">Artículo 4</a></li>
+<li><a href="005.html">Artículo 5</a></li>
+<li><a href="006.html">Artículo 6</a></li>
+<li><a href="007.html">Artículo 7</a></li>
+<li><a href="008.html">Artículo 8</a></li>
+<li><a href="009.html">Artículo 9</a></li>
+<li><a href="010.html">Artículo 10</a></li>
+<li><a href="011.html">Artículo 11</a></li>
+<li><a href="012.html">Artículo 12</a></li>
+<li><a href="013.html">Artículo 13</a></li>
+<li><a href="014.html">Artículo 14</a></li>
+<li><a href="015.html">Artículo 15</a></li>
+<li><a href="016.html">Artículo 16</a></li>
+<li><a href="017.html">Artículo 17</a></li>
+<li><a href="018.html">Artículo 18</a></li>
+<li><a href="019.html">Artículo 19</a></li>
+<li><a href="020.html">Artículo 20</a></li>
+<li><a href="021.html">Artículo 21</a></li>
+<li><a href="022.html">Artículo 22</a></li>
+<li><a href="023.html">Artículo 23</a></li>
+<li><a href="024.html">Artículo 24</a></li>
+<li><a href="025.html">Artículo 25</a></li>
+<li><a href="026.html">Artículo 26</a></li>
+<li><a href="027.html">Artículo 27</a></li>
+<li><a href="028.html">Artículo 28</a></li>
+<li><a href="029.html">Artículo 29</a></li>
+<li><a href="030.html">Artículo 30</a></li>
+<li><a href="031.html">Artículo 31</a></li>
+<li><a href="032.html">Artículo 32</a></li>
+<li><a href="033.html">Artículo 33</a></li>
+<li><a href="034.html">Artículo 34</a></li>
+<li><a href="035.html">Artículo 35</a></li>
+<li><a href="036.html">Artículo 36</a></li>
+<li><a href="037.html">Artículo 37</a></li>
+<li><a href="038.html">Artículo 38</a></li>
+<li><a href="039.html">Artículo 39</a></li>
+<li><a href="040.html">Artículo 40</a></li>
+<li><a href="041.html">Artículo 41</a></li>
+<li><a href="042.html">Artículo 42</a></li>
+<li><a href="043.html">Artículo 43</a></li>
+<li><a href="044.html">Artículo 44</a></li>
+<li><a href="045.html">Artículo 45</a></li>
+<li><a href="046.html">Artículo 46</a></li>
+<li><a href="047.html">Artículo 47</a></li>
+<li><a href="048.html">Artículo 48</a></li>
+<li><a href="049.html">Artículo 49</a></li>
+<li><a href="050.html">Artículo 50</a></li>
+<li><a href="051.html">Artículo 51</a></li>
+<li><a href="052.html">Artículo 52</a></li>
+<li><a href="053.html">Artículo 53</a></li>
+<li><a href="054.html">Artículo 54</a></li>
+<li><a href="055.html">Artículo 55</a></li>
+<li><a href="056.html">Artículo 56</a></li>
+<li><a href="057.html">Artículo 57</a></li>
+<li><a href="058.html">Artículo 58</a></li>
+<li><a href="059.html">Artículo 59</a></li>
+<li><a href="060.html">Artículo 60</a></li>
+<li><a href="061.html">Artículo 61</a></li>
+<li><a href="062.html">Artículo 62</a></li>
+<li><a href="063.html">Artículo 63</a></li>
+<li><a href="064.html">Artículo 64</a></li>
+<li><a href="065.html">Artículo 65</a></li>
+<li><a href="066.html">Artículo 66</a></li>
+<li><a href="067.html">Artículo 67</a></li>
+<li><a href="068.html">Artículo 68</a></li>
+<li><a href="069.html">Artículo 69</a></li>
+<li><a href="070.html">Artículo 70</a></li>
+<li><a href="071.html">Artículo 71</a></li>
+<li><a href="072.html">Artículo 72</a></li>
+<li><a href="073.html">Artículo 73</a></li>
+<li><a href="074.html">Artículo 74</a></li>
+<li><a href="075.html">Artículo 75</a></li>
+<li><a href="076.html">Artículo 76</a></li>
+<li><a href="077.html">Artículo 77</a></li>
+<li><a href="078.html">Artículo 78</a></li>
+<li><a href="079.html">Artículo 79</a></li>
+<li><a href="080.html">Artículo 80</a></li>
+<li><a href="081.html">Artículo 81</a></li>
+<li><a href="082.html">Artículo 82</a></li>
+<li><a href="083.html">Artículo 83</a></li>
+<li><a href="084.html">Artículo 84</a></li>
+<li><a href="085.html">Artículo 85</a></li>
+<li><a href="086.html">Artículo 86</a></li>
+<li><a href="087.html">Artículo 87</a></li>
+<li><a href="088.html">Artículo 88</a></li>
+<li><a href="089.html">Artículo 89</a></li>
+<li><a href="090.html">Artículo 90</a></li>
+<li><a href="091.html">Artículo 91</a></li>
+<li><a href="092.html">Artículo 92</a></li>
+<li><a href="093.html">Artículo 93</a></li>
+<li><a href="094.html">Artículo 94</a></li>
+<li><a href="095.html">Artículo 95</a></li>
+<li><a href="096.html">Artículo 96</a></li>
+<li><a href="097.html">Artículo 97</a></li>
+<li><a href="098.html">Artículo 98</a></li>
+<li><a href="099.html">Artículo 99</a></li>
+<li><a href="100.html">Artículo 100</a></li>
+<li><a href="101.html">Artículo 101</a></li>
+<li><a href="102.html">Artículo 102</a></li>
+<li><a href="103.html">Artículo 103</a></li>
+<li><a href="104.html">Artículo 104</a></li>
+<li><a href="105.html">Artículo 105</a></li>
+<li><a href="106.html">Artículo 106</a></li>
+<li><a href="107.html">Artículo 107</a></li>
+<li><a href="108.html">Artículo 108</a></li>
+<li><a href="109.html">Artículo 109</a></li>
+<li><a href="110.html">Artículo 110</a></li>
+<li><a href="111.html">Artículo 111</a></li>
+<li><a href="112.html">Artículo 112</a></li>
+<li><a href="113.html">Artículo 113</a></li>
+<li><a href="114.html">Artículo 114</a></li>
+<li><a href="115.html">Artículo 115</a></li>
+<li><a href="116.html">Artículo 116</a></li>
+<li><a href="117.html">Artículo 117</a></li>
+<li><a href="118.html">Artículo 118</a></li>
+<li><a href="119.html">Artículo 119</a></li>
+<li><a href="120.html">Artículo 120</a></li>
+<li><a href="121.html">Artículo 121</a></li>
+<li><a href="122.html">Artículo 122</a></li>
+<li><a href="123.html">Artículo 123</a></li>
+<li><a href="124.html">Artículo 124</a></li>
+<li><a href="125.html">Artículo 125</a></li>
+<li><a href="126.html">Artículo 126</a></li>
+<li><a href="127.html">Artículo 127</a></li>
+<li><a href="128.html">Artículo 128</a></li>
+<li><a href="129.html">Artículo 129</a></li>
+<li><a href="130.html">Artículo 130</a></li>
+<li><a href="131.html">Artículo 131</a></li>
+<li><a href="132.html">Artículo 132</a></li>
+<li><a href="133.html">Artículo 133</a></li>
+<li><a href="134.html">Artículo 134</a></li>
+<li><a href="135.html">Artículo 135</a></li>
+<li><a href="136.html">Artículo 136</a></li>
+</ul>
+<h2>Artículos transitorios</h2>
+<ul class="blame-indice">
+<li><a href="T000.html">Artículos transitorios originales (1917)</a></li>
+<li><a href="T005.html">Transitorios del Decreto 5</a></li>
+<li><a href="T006.html">Transitorios del Decreto 6</a></li>
+<li><a href="T007.html">Transitorios del Decreto 7</a></li>
+<li><a href="T008.html">Transitorios del Decreto 8</a></li>
+<li><a href="T012.html">Transitorios del Decreto 12</a></li>
+<li><a href="T014.html">Transitorios del Decreto 14</a></li>
+<li><a href="T018.html">Transitorios del Decreto 18</a></li>
+<li><a href="T019.html">Transitorios del Decreto 19</a></li>
+<li><a href="T020.html">Transitorios del Decreto 20</a></li>
+<li><a href="T021.html">Transitorios del Decreto 21</a></li>
+<li><a href="T022.html">Transitorios del Decreto 22</a></li>
+<li><a href="T023.html">Transitorios del Decreto 23</a></li>
+<li><a href="T032.html">Transitorios del Decreto 32</a></li>
+<li><a href="T035.html">Transitorios del Decreto 35</a></li>
+<li><a href="T038.html">Transitorios del Decreto 38</a></li>
+<li><a href="T040.html">Transitorios del Decreto 40</a></li>
+<li><a href="T042.html">Transitorios del Decreto 42</a></li>
+<li><a href="T047.html">Transitorios del Decreto 47</a></li>
+<li><a href="T049.html">Transitorios del Decreto 49</a></li>
+<li><a href="T050.html">Transitorios del Decreto 50</a></li>
+<li><a href="T051.html">Transitorios del Decreto 51</a></li>
+<li><a href="T052.html">Transitorios del Decreto 52</a></li>
+<li><a href="T054.html">Transitorios del Decreto 54</a></li>
+<li><a href="T055.html">Transitorios del Decreto 55</a></li>
+<li><a href="T056.html">Transitorios del Decreto 56</a></li>
+<li><a href="T057.html">Transitorios del Decreto 57</a></li>
+<li><a href="T058.html">Transitorios del Decreto 58</a></li>
+<li><a href="T059.html">Transitorios del Decreto 59</a></li>
+<li><a href="T060.html">Transitorios del Decreto 60</a></li>
+<li><a href="T061.html">Transitorios del Decreto 61</a></li>
+<li><a href="T062.html">Transitorios del Decreto 62</a></li>
+<li><a href="T063.html">Transitorios del Decreto 63</a></li>
+<li><a href="T064.html">Transitorios del Decreto 64</a></li>
+<li><a href="T065.html">Transitorios del Decreto 65</a></li>
+<li><a href="T066.html">Transitorios del Decreto 66</a></li>
+<li><a href="T067.html">Transitorios del Decreto 67</a></li>
+<li><a href="T068.html">Transitorios del Decreto 68</a></li>
+<li><a href="T069.html">Transitorios del Decreto 69</a></li>
+<li><a href="T071.html">Transitorios del Decreto 71</a></li>
+<li><a href="T072.html">Transitorios del Decreto 72</a></li>
+<li><a href="T073.html">Transitorios del Decreto 73</a></li>
+<li><a href="T074.html">Transitorios del Decreto 74</a></li>
+<li><a href="T075.html">Transitorios del Decreto 75</a></li>
+<li><a href="T076.html">Transitorios del Decreto 76</a></li>
+<li><a href="T077.html">Transitorios del Decreto 77</a></li>
+<li><a href="T078.html">Transitorios del Decreto 78</a></li>
+<li><a href="T079.html">Transitorios del Decreto 79</a></li>
+<li><a href="T080.html">Transitorios del Decreto 80</a></li>
+<li><a href="T081.html">Transitorios del Decreto 81</a></li>
+<li><a href="T082.html">Transitorios del Decreto 82</a></li>
+<li><a href="T083.html">Transitorios del Decreto 83</a></li>
+<li><a href="T084.html">Transitorios del Decreto 84</a></li>
+<li><a href="T085.html">Transitorios del Decreto 85</a></li>
+<li><a href="T086.html">Transitorios del Decreto 86</a></li>
+<li><a href="T087.html">Transitorios del Decreto 87</a></li>
+<li><a href="T088.html">Transitorios del Decreto 88</a></li>
+<li><a href="T089.html">Transitorios del Decreto 89</a></li>
+<li><a href="T090.html">Transitorios del Decreto 90</a></li>
+<li><a href="T091.html">Transitorios del Decreto 91</a></li>
+<li><a href="T092.html">Transitorios del Decreto 92</a></li>
+<li><a href="T093.html">Transitorios del Decreto 93</a></li>
+<li><a href="T094.html">Transitorios del Decreto 94</a></li>
+<li><a href="T095.html">Transitorios del Decreto 95</a></li>
+<li><a href="T096.html">Transitorios del Decreto 96</a></li>
+<li><a href="T097.html">Transitorios del Decreto 97</a></li>
+<li><a href="T098.html">Transitorios del Decreto 98</a></li>
+<li><a href="T099.html">Transitorios del Decreto 99</a></li>
+<li><a href="T100.html">Transitorios del Decreto 100</a></li>
+<li><a href="T101.html">Transitorios del Decreto 101</a></li>
+<li><a href="T102.html">Transitorios del Decreto 102</a></li>
+<li><a href="T103.html">Transitorios del Decreto 103</a></li>
+<li><a href="T104.html">Transitorios del Decreto 104</a></li>
+<li><a href="T105.html">Transitorios del Decreto 105</a></li>
+<li><a href="T106.html">Transitorios del Decreto 106</a></li>
+<li><a href="T107.html">Transitorios del Decreto 107</a></li>
+<li><a href="T108.html">Transitorios del Decreto 108</a></li>
+<li><a href="T109.html">Transitorios del Decreto 109</a></li>
+<li><a href="T110.html">Transitorios del Decreto 110</a></li>
+<li><a href="T111.html">Transitorios del Decreto 111</a></li>
+<li><a href="T112.html">Transitorios del Decreto 112</a></li>
+<li><a href="T113.html">Transitorios del Decreto 113</a></li>
+<li><a href="T114.html">Transitorios del Decreto 114</a></li>
+<li><a href="T115.html">Transitorios del Decreto 115</a></li>
+<li><a href="T116.html">Transitorios del Decreto 116</a></li>
+<li><a href="T117.html">Transitorios del Decreto 117</a></li>
+<li><a href="T118.html">Transitorios del Decreto 118</a></li>
+<li><a href="T119.html">Transitorios del Decreto 119</a></li>
+<li><a href="T120.html">Transitorios del Decreto 120</a></li>
+<li><a href="T121.html">Transitorios del Decreto 121</a></li>
+<li><a href="T122.html">Transitorios del Decreto 122</a></li>
+<li><a href="T123.html">Transitorios del Decreto 123</a></li>
+<li><a href="T124.html">Transitorios del Decreto 124</a></li>
+<li><a href="T125.html">Transitorios del Decreto 125</a></li>
+<li><a href="T126.html">Transitorios del Decreto 126</a></li>
+<li><a href="T127.html">Transitorios del Decreto 127</a></li>
+<li><a href="T128.html">Transitorios del Decreto 128</a></li>
+<li><a href="T129.html">Transitorios del Decreto 129</a></li>
+<li><a href="T130.html">Transitorios del Decreto 130</a></li>
+<li><a href="T131.html">Transitorios del Decreto 131</a></li>
+<li><a href="T132.html">Transitorios del Decreto 132</a></li>
+<li><a href="T133.html">Transitorios del Decreto 133</a></li>
+<li><a href="T134.html">Transitorios del Decreto 134</a></li>
+<li><a href="T135.html">Transitorios del Decreto 135</a></li>
+<li><a href="T136.html">Transitorios del Decreto 136</a></li>
+<li><a href="T137.html">Transitorios del Decreto 137</a></li>
+<li><a href="T138.html">Transitorios del Decreto 138</a></li>
+<li><a href="T139.html">Transitorios del Decreto 139</a></li>
+<li><a href="T140.html">Transitorios del Decreto 140</a></li>
+<li><a href="T141.html">Transitorios del Decreto 141</a></li>
+<li><a href="T142.html">Transitorios del Decreto 142</a></li>
+<li><a href="T143.html">Transitorios del Decreto 143</a></li>
+<li><a href="T144.html">Transitorios del Decreto 144</a></li>
+<li><a href="T145.html">Transitorios del Decreto 145</a></li>
+<li><a href="T146.html">Transitorios del Decreto 146</a></li>
+<li><a href="T147.html">Transitorios del Decreto 147</a></li>
+<li><a href="T148.html">Transitorios del Decreto 148</a></li>
+<li><a href="T149.html">Transitorios del Decreto 149</a></li>
+<li><a href="T150.html">Transitorios del Decreto 150</a></li>
+<li><a href="T151.html">Transitorios del Decreto 151</a></li>
+<li><a href="T152.html">Transitorios del Decreto 152</a></li>
+<li><a href="T153.html">Transitorios del Decreto 153</a></li>
+<li><a href="T154.html">Transitorios del Decreto 154</a></li>
+<li><a href="T155.html">Transitorios del Decreto 155</a></li>
+<li><a href="T156.html">Transitorios del Decreto 156</a></li>
+<li><a href="T157.html">Transitorios del Decreto 157</a></li>
+<li><a href="T158.html">Transitorios del Decreto 158</a></li>
+<li><a href="T159.html">Transitorios del Decreto 159</a></li>
+<li><a href="T160.html">Transitorios del Decreto 160</a></li>
+<li><a href="T161.html">Transitorios del Decreto 161</a></li>
+<li><a href="T162.html">Transitorios del Decreto 162</a></li>
+<li><a href="T163.html">Transitorios del Decreto 163</a></li>
+<li><a href="T164.html">Transitorios del Decreto 164</a></li>
+<li><a href="T165.html">Transitorios del Decreto 165</a></li>
+<li><a href="T166.html">Transitorios del Decreto 166</a></li>
+<li><a href="T167.html">Transitorios del Decreto 167</a></li>
+<li><a href="T168.html">Transitorios del Decreto 168</a></li>
+<li><a href="T169.html">Transitorios del Decreto 169</a></li>
+<li><a href="T170.html">Transitorios del Decreto 170</a></li>
+<li><a href="T171.html">Transitorios del Decreto 171</a></li>
+<li><a href="T172.html">Transitorios del Decreto 172</a></li>
+<li><a href="T173.html">Transitorios del Decreto 173</a></li>
+<li><a href="T174.html">Transitorios del Decreto 174</a></li>
+<li><a href="T175.html">Transitorios del Decreto 175</a></li>
+<li><a href="T176.html">Transitorios del Decreto 176</a></li>
+<li><a href="T177.html">Transitorios del Decreto 177</a></li>
+<li><a href="T178.html">Transitorios del Decreto 178</a></li>
+<li><a href="T179.html">Transitorios del Decreto 179</a></li>
+<li><a href="T180.html">Transitorios del Decreto 180</a></li>
+<li><a href="T181.html">Transitorios del Decreto 181</a></li>
+<li><a href="T182.html">Transitorios del Decreto 182</a></li>
+<li><a href="T183.html">Transitorios del Decreto 183</a></li>
+<li><a href="T184.html">Transitorios del Decreto 184</a></li>
+<li><a href="T185.html">Transitorios del Decreto 185</a></li>
+<li><a href="T186.html">Transitorios del Decreto 186</a></li>
+<li><a href="T187.html">Transitorios del Decreto 187</a></li>
+<li><a href="T188.html">Transitorios del Decreto 188</a></li>
+<li><a href="T189.html">Transitorios del Decreto 189</a></li>
+<li><a href="T190.html">Transitorios del Decreto 190</a></li>
+<li><a href="T191.html">Transitorios del Decreto 191</a></li>
+<li><a href="T192.html">Transitorios del Decreto 192</a></li>
+<li><a href="T193.html">Transitorios del Decreto 193</a></li>
+<li><a href="T194.html">Transitorios del Decreto 194</a></li>
+<li><a href="T195.html">Transitorios del Decreto 195</a></li>
+<li><a href="T196.html">Transitorios del Decreto 196</a></li>
+<li><a href="T197.html">Transitorios del Decreto 197</a></li>
+<li><a href="T198.html">Transitorios del Decreto 198</a></li>
+<li><a href="T199.html">Transitorios del Decreto 199</a></li>
+<li><a href="T200.html">Transitorios del Decreto 200</a></li>
+<li><a href="T201.html">Transitorios del Decreto 201</a></li>
+<li><a href="T202.html">Transitorios del Decreto 202</a></li>
+<li><a href="T203.html">Transitorios del Decreto 203</a></li>
+<li><a href="T204.html">Transitorios del Decreto 204</a></li>
+<li><a href="T205.html">Transitorios del Decreto 205</a></li>
+<li><a href="T206.html">Transitorios del Decreto 206</a></li>
+<li><a href="T207.html">Transitorios del Decreto 207</a></li>
+<li><a href="T208.html">Transitorios del Decreto 208</a></li>
+<li><a href="T209.html">Transitorios del Decreto 209</a></li>
+<li><a href="T210.html">Transitorios del Decreto 210</a></li>
+<li><a href="T211.html">Transitorios del Decreto 211</a></li>
+<li><a href="T212.html">Transitorios del Decreto 212</a></li>
+<li><a href="T213.html">Transitorios del Decreto 213</a></li>
+<li><a href="T214.html">Transitorios del Decreto 214</a></li>
+<li><a href="T215.html">Transitorios del Decreto 215</a></li>
+<li><a href="T216.html">Transitorios del Decreto 216</a></li>
+<li><a href="T217.html">Transitorios del Decreto 217</a></li>
+<li><a href="T218.html">Transitorios del Decreto 218</a></li>
+<li><a href="T219.html">Transitorios del Decreto 219</a></li>
+<li><a href="T220.html">Transitorios del Decreto 220</a></li>
+<li><a href="T221.html">Transitorios del Decreto 221</a></li>
+<li><a href="T222.html">Transitorios del Decreto 222</a></li>
+<li><a href="T223.html">Transitorios del Decreto 223</a></li>
+<li><a href="T224.html">Transitorios del Decreto 224</a></li>
+<li><a href="T225.html">Transitorios del Decreto 225</a></li>
+<li><a href="T226.html">Transitorios del Decreto 226</a></li>
+<li><a href="T227.html">Transitorios del Decreto 227</a></li>
+<li><a href="T228.html">Transitorios del Decreto 228</a></li>
+<li><a href="T229.html">Transitorios del Decreto 229</a></li>
+<li><a href="T230.html">Transitorios del Decreto 230</a></li>
+<li><a href="T231.html">Transitorios del Decreto 231</a></li>
+<li><a href="T232.html">Transitorios del Decreto 232</a></li>
+<li><a href="T233.html">Transitorios del Decreto 233</a></li>
+<li><a href="T234.html">Transitorios del Decreto 234</a></li>
+<li><a href="T235.html">Transitorios del Decreto 235</a></li>
+<li><a href="T236.html">Transitorios del Decreto 236</a></li>
+<li><a href="T237.html">Transitorios del Decreto 237</a></li>
+<li><a href="T238.html">Transitorios del Decreto 238</a></li>
+<li><a href="T239.html">Transitorios del Decreto 239</a></li>
+<li><a href="T240.html">Transitorios del Decreto 240</a></li>
+<li><a href="T241.html">Transitorios del Decreto 241</a></li>
+<li><a href="T242.html">Transitorios del Decreto 242</a></li>
+<li><a href="T243.html">Transitorios del Decreto 243</a></li>
+<li><a href="T244.html">Transitorios del Decreto 244</a></li>
+<li><a href="T245.html">Transitorios del Decreto 245</a></li>
+<li><a href="T246.html">Transitorios del Decreto 246</a></li>
+<li><a href="T247.html">Transitorios del Decreto 247</a></li>
+<li><a href="T248.html">Transitorios del Decreto 248</a></li>
+<li><a href="T249.html">Transitorios del Decreto 249</a></li>
+<li><a href="T250.html">Transitorios del Decreto 250</a></li>
+<li><a href="T251.html">Transitorios del Decreto 251</a></li>
+<li><a href="T252.html">Transitorios del Decreto 252</a></li>
+<li><a href="T253.html">Transitorios del Decreto 253</a></li>
+<li><a href="T254.html">Transitorios del Decreto 254</a></li>
+<li><a href="T255.html">Transitorios del Decreto 255</a></li>
+<li><a href="T256.html">Transitorios del Decreto 256</a></li>
+<li><a href="T257.html">Transitorios del Decreto 257</a></li>
+<li><a href="T258.html">Transitorios del Decreto 258</a></li>
+<li><a href="T259.html">Transitorios del Decreto 259</a></li>
+<li><a href="T260.html">Transitorios del Decreto 260</a></li>
+<li><a href="T261.html">Transitorios del Decreto 261</a></li>
+<li><a href="T262.html">Transitorios del Decreto 262</a></li>
+<li><a href="T263.html">Transitorios del Decreto 263</a></li>
+<li><a href="T264.html">Transitorios del Decreto 264</a></li>
+<li><a href="T265.html">Transitorios del Decreto 265</a></li>
+<li><a href="T266.html">Transitorios del Decreto 266</a></li>
+<li><a href="T267.html">Transitorios del Decreto 267</a></li>
+<li><a href="T268.html">Transitorios del Decreto 268</a></li>
+<li><a href="T269.html">Transitorios del Decreto 269</a></li>
+<li><a href="T270.html">Transitorios del Decreto 270</a></li>
+<li><a href="T271.html">Transitorios del Decreto 271</a></li>
+<li><a href="T272.html">Transitorios del Decreto 272</a></li>
+<li><a href="T273.html">Transitorios del Decreto 273</a></li>
+<li><a href="T274.html">Transitorios del Decreto 274</a></li>
+<li><a href="T275.html">Transitorios del Decreto 275</a></li>
+<li><a href="T276.html">Transitorios del Decreto 276</a></li>
+<li><a href="T277.html">Transitorios del Decreto 277</a></li>
+<li><a href="T278.html">Transitorios del Decreto 278</a></li>
+<li><a href="T279.html">Transitorios del Decreto 279</a></li>
+<li><a href="T280.html">Transitorios del Decreto 280</a></li>
+<li><a href="T281.html">Transitorios del Decreto 281</a></li>
+<li><a href="T282.html">Transitorios del Decreto 282</a></li>
+<li><a href="T283.html">Transitorios del Decreto 283</a></li>
+<li><a href="T284.html">Transitorios del Decreto 284</a></li>
+<li><a href="T285.html">Transitorios del Decreto 285</a></li>
+</ul>
+<p class="blame-nota">Los artículos transitorios se agrupan por decreto (un archivo por decreto). Las fe de erratas y las aclaraciones aparecen como fuentes propias cuando modificaron el texto. <a href="https://github.com/ceyusa/cpeum-decretos" rel="external noreferrer" target="_blank">Código y datos en GitHub ↗</a></p>
+
+</body>
+</html>

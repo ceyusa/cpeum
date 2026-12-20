@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CPEUM — Artículo 6 — trazabilidad</title>
+    <meta name="description" content="Constitución Política de los Estados Unidos Mexicanos — texto reconstruido a partir de decretos constitucionales desde 1917" />
+    <meta property="og:title" content="CPEUM — Artículo 6 — trazabilidad" />
+    <meta property="og:description" content="Constitución Política de los Estados Unidos Mexicanos — texto reconstruido a partir de decretos constitucionales desde 1917" />
+    <meta property="og:image" content="https://cpeum.mx/img/cpeum.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://cpeum.mx/blame/006.html" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CPEUM — Artículo 6 — trazabilidad" />
+    <meta name="keywords" content="constitución, méxico, cpeum, derechos humanos, legislación, historia constitucional" />
+    <meta name="author" content="Víctor Jáquez" />
+    <link rel="canonical" href="https://cpeum.mx/blame/006.html" />
+    <link rel="author" href="../humans.txt" />
+    <link rel="icon" href="../img/cpeum.ico" sizes="48x48" />
+    <link rel="icon" href="../img/cpeum-32x32.png" sizes="32x32" type="image/png" />
+    <link rel="icon" href="../img/cpeum-16x16.png" sizes="16x16" type="image/png" />
+    <link rel="apple-touch-icon" href="../img/apple-touch-icon.png" type="image/png" />
+<style>
+/* CSS compartido del "chrome" del sitio: paleta, base tipográfica del cuerpo,
+   banner superior fijo y botón hamburguesa. Estas reglas son idénticas en
+   todas las páginas del sitio (artículos de la CPEUM, decretos y
+   trazabilidad), por lo que aquí viven una sola vez y las consumen
+   scripts/rst2html5.py (vía docutils.conf), scripts/generar_reformas.js y
+   scripts/generar_blame.py. */
+
+:root {
+	color-scheme: light dark;
+	--fondo: #ffffff;
+	--fondo-suave: #f4f6f8;
+	--tinta: #1b1e24;
+	--tinta-suave: #59616d;
+	--linea: #dfe3e8;
+	--acento: #1d4e89;
+	--acento-suave: #e6eef7;
+	--marca: #ffe48a;
+	--banner: 56px;
+	--escala: 1;
+	--serif:
+		Charter, "Bitstream Charter", "Sitka Text", Cambria, "Noto Serif", Georgia,
+		"DejaVu Serif", serif;
+	--sans: system-ui, "Segoe UI", Roboto, "Noto Sans", "DejaVu Sans", sans-serif;
+}
+
+@media screen and (prefers-color-scheme: dark) {
+	:root {
+		--fondo: #15181d;
+		--fondo-suave: #1d2127;
+		--tinta: #e2e4e8;
+		--tinta-suave: #a0a8b3;
+		--linea: #313740;
+		--acento: #92bceb;
+		--acento-suave: #22344a;
+		--marca: #6b5610;
+	}
+}
+
+html {
+	scroll-padding-top: calc(var(--banner) + 16px);
+	-webkit-text-size-adjust: 100%;
+	text-size-adjust: 100%;
+}
+
+body {
+	margin: 0;
+	padding: var(--banner) 0 0;
+	font-family: var(--serif);
+	font-size: 1.0625rem;
+	line-height: 1.65;
+	color: var(--tinta);
+	background: var(--fondo);
+}
+
+a {
+	color: var(--acento);
+	text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+	outline: 2px solid var(--acento);
+	outline-offset: 2px;
+}
+
+/* Banner superior fijo */
+#top-banner {
+	position: fixed;
+	inset: 0 0 auto;
+	height: var(--banner);
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	padding: 0 24px;
+	box-sizing: border-box;
+	background: var(--fondo);
+	border-bottom: 1px solid var(--linea);
+	font-family: var(--sans);
+	font-size: 0.9375rem;
+	z-index: 200;
+}
+
+#top-banner .banner-link {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	color: var(--tinta);
+	text-decoration: none;
+}
+
+#top-banner > .banner-link {
+	font-size: 1.125rem;
+	font-weight: 700;
+	color: var(--acento);
+}
+
+#top-banner .banner-links {
+	margin-left: auto;
+	display: flex;
+	align-items: center;
+	gap: 20px;
+}
+
+#top-banner .banner-icon {
+	display: block;
+	fill: currentColor;
+}
+
+#top-banner .banner-link:hover {
+	color: var(--acento);
+	text-decoration: underline;
+}
+
+/* Hamburguesa del banner (sólo en pantallas angostas) */
+.menu-toggle {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	margin-left: -10px;
+	padding: 0;
+	background: transparent;
+	border: none;
+	color: inherit;
+	cursor: pointer;
+}
+
+.menu-toggle svg {
+	display: block;
+	fill: currentColor;
+}
+
+@media (max-width: 56em) {
+	#top-banner {
+		padding: 0 16px;
+		gap: 8px;
+	}
+
+	#top-banner .banner-links {
+		gap: 14px;
+	}
+
+	/* Sólo tiene sentido si la página tiene tabla de contenidos */
+	body.with-toc .menu-toggle {
+		display: inline-flex;
+	}
+}
+
+@media (max-width: 30em) {
+	#top-banner {
+		font-size: 0.875rem;
+	}
+
+	#top-banner .banner-links {
+		gap: 10px;
+	}
+
+	/* El código fuente también se enlaza desde "Acerca de" */
+	#top-banner .banner-link[rel~="external"] {
+		display: none;
+	}
+}
+
+@media print {
+	#top-banner {
+		display: none;
+	}
+
+	body {
+		padding: 0;
+	}
+}
+
+/* CSS específico de las páginas de trazabilidad (git blame) por artículo,
+   generadas por scripts/generar_blame.py. Se agrega a css/sitio.css, que
+   aporta el chrome del sitio (banner y botón hamburguesa). */
+
+body.blame {
+	max-width: 115ch;
+	margin: 0 auto;
+	padding: calc(var(--banner) + 24px) 1.5em 1.5em;
+	display: block;
+	min-height: auto;
+}
+
+h1 {
+	font-size: 1.35em;
+	border-bottom: 2px solid var(--linea);
+	padding-bottom: 0.3em;
+	margin-bottom: 0.4em;
+}
+
+h2 {
+	font-size: 1.1em;
+	margin-top: 1.8em;
+}
+
+a {
+	color: var(--acento);
+}
+
+.blame-nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	gap: 1em;
+	font-size: 0.9em;
+	margin-bottom: 1em;
+}
+
+.blame-nav a {
+	text-decoration: none;
+}
+
+.blame-nav a:hover {
+	text-decoration: underline;
+}
+
+.blame-intro {
+	color: var(--tinta-suave);
+	font-size: 0.95em;
+	margin: 0.5em 0 1.5em;
+}
+
+.blame-intro code {
+	font-size: 0.95em;
+}
+
+.blame-tabla {
+	border: 1px solid var(--linea);
+	border-radius: 4px;
+	overflow: hidden;
+}
+
+.blame-bloque {
+	display: grid;
+	grid-template-columns: 10.5em minmax(0, 1fr);
+	border-top: 1px solid var(--linea);
+}
+
+.blame-bloque:first-child {
+	border-top: 0;
+}
+
+.blame-fuente {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 0.15em;
+	padding: 0.3em 0.5em;
+	background: var(--fondo-suave);
+	border-left: 4px solid var(--blame-color, #888);
+	font-size: 0.72em;
+	line-height: 1.35;
+	overflow: hidden;
+}
+
+.blame-insignia {
+	background: var(--blame-color, #666);
+	color: #fff;
+	padding: 0.05em 0.4em;
+	border-radius: 3px;
+	font-weight: 600;
+	text-decoration: none;
+	max-width: 100%;
+	overflow-wrap: anywhere;
+}
+
+.blame-insignia:hover {
+	text-decoration: underline;
+}
+
+.blame-fecha {
+	color: var(--tinta-suave);
+	font-size: 0.95em;
+}
+
+.blame-codigo {
+	padding: 0.2em 0;
+	min-width: 0;
+}
+
+.blame-linea {
+	display: flex;
+	gap: 0.6em;
+	padding: 0 0.6em;
+	line-height: 1.55;
+}
+
+.blame-linea:hover {
+	background: var(--acento-suave);
+}
+
+.blame-num {
+	flex: 0 0 2.8em;
+	text-align: right;
+	color: var(--tinta-suave);
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.7em;
+	user-select: none;
+}
+
+.blame-texto {
+	flex: 1;
+	min-width: 0;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+	font-size: 0.85em;
+}
+
+.blame-vacia .blame-texto {
+	min-height: 1.55em;
+}
+
+.blame-indice {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(20ch, 1fr));
+	gap: 0.25em 1em;
+	list-style: none;
+	padding: 0;
+	margin: 0.5em 0 1.5em;
+}
+
+.blame-indice li {
+	min-width: 0;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.blame-indice a {
+	text-decoration: none;
+}
+
+.blame-indice a:hover {
+	text-decoration: underline;
+}
+
+.blame-nota {
+	color: var(--tinta-suave);
+	font-size: 0.85em;
+	margin-top: 2em;
+	border-top: 1px solid var(--linea);
+	padding-top: 0.75em;
+}
+
+@media (max-width: 600px) {
+	body.blame {
+		padding: calc(var(--banner) + 24px) 0.75em 1.5em;
+	}
+
+	/* En pantallas angostas la columna del decreto apila el texto en una
+	   franja ilegible: la fuente pasa a encabezar el bloque y el texto
+	   ocupa todo el ancho. */
+	.blame-bloque {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.blame-fuente {
+		flex-direction: row;
+		flex-wrap: wrap;
+		align-items: baseline;
+		gap: 0.5em;
+		padding: 0.35em 0.6em;
+		font-size: 0.72em;
+		border-left: none;
+		border-bottom: 3px solid var(--blame-color, #888);
+	}
+
+	.blame-num {
+		display: none;
+	}
+
+	.blame-indice li {
+		white-space: normal;
+	}
+}
+</style>
+</head>
+<body class="blame">
+    <div id="top-banner">
+    <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="contenido">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+    <path d="M3 6h18v2H3zM3 11h18v2H3zM3 16h18v2H3z"/>
+    </svg>
+    </button>
+    <a class="banner-link" rel="bookmark" href="../index.html">CPEUM</a>
+    <div class="banner-links">
+    <a class="banner-link" rel="bookmark" href="../decretos/index.html">Decretos</a>
+    <a class="banner-link" rel="bookmark" href="../estadisticas.html" title="Estadísticas de los decretos">Estadísticas</a>
+    <a class="banner-link" rel="bookmark" href="../acercade.html" title="Acerca del sitio">&#x1F6C8;</a>
+    <a class="banner-link" rel="external noreferrer" target="_blank" href="https://github.com/ceyusa/cpeum-decretos" title="Código fuente en GitHub">
+    <svg class="banner-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+    </svg>
+    </a>
+    </div>
+    </div>
+
+<nav class="blame-nav">
+<a href="index.html">← Índice de trazabilidad</a>
+<a href="../index.html#006">Texto vigente ↗</a>
+</nav>
+<h1>Artículo 6</h1>
+<p class="blame-intro">194 líneas en 40 bloques; 4 decretos y 5 fuentes. El decreto que modificó por última vez cada bloque se muestra junto a su texto (git blame a nivel de párrafo, insensible al reflujo de líneas). <a href="../decretos/index.html">Índice de decretos ↗</a></p>
+<div class="blame-tabla">
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="Constitución Política de los Estados Unidos Mexicanos (texto original de 1917) · 5 de febrero de 1917">
+<a class="blame-insignia" href="https://github.com/ceyusa/cpeum-decretos/commit/6e024d67f974481907acf21845c8ac03489f5d09" rel="external noreferrer" target="_blank">Texto original</a>
+<time class="blame-fecha" datetime="1917-02-05">5 feb 1917</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">1</span><span class="blame-texto"><strong>Artículo 6</strong></span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">2</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de los artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos, en materia de telecomunicaciones. · 11 de junio de 2013 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/208.html#006">Decreto 208</a>
+<time class="blame-fecha" datetime="2013-06-11">11 jun 2013</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">3</span><span class="blame-texto">La manifestación de las ideas no será objeto de ninguna inquisición</span></div>
+<div class="blame-linea"><span class="blame-num">4</span><span class="blame-texto">judicial o administrativa, sino en el caso de que ataque a la moral, la</span></div>
+<div class="blame-linea"><span class="blame-num">5</span><span class="blame-texto">vida privada o los derechos de terceros, provoque algún delito, o</span></div>
+<div class="blame-linea"><span class="blame-num">6</span><span class="blame-texto">perturbe el orden público; el derecho de réplica será ejercido en los</span></div>
+<div class="blame-linea"><span class="blame-num">7</span><span class="blame-texto">términos dispuestos por la ley. El derecho a la información será</span></div>
+<div class="blame-linea"><span class="blame-num">8</span><span class="blame-texto">garantizado por el Estado.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">9</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">10</span><span class="blame-texto">Toda persona tiene derecho al libre acceso a información plural y</span></div>
+<div class="blame-linea"><span class="blame-num">11</span><span class="blame-texto">oportuna, así como a buscar, recibir y difundir información e ideas de</span></div>
+<div class="blame-linea"><span class="blame-num">12</span><span class="blame-texto">toda índole por cualquier medio de expresión.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">13</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica. · 20 de diciembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/268.html#006">Decreto 268</a>
+<time class="blame-fecha" datetime="2024-12-20">20 dic 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">14</span><span class="blame-texto">El Estado garantizará el derecho de acceso a las tecnologías de la</span></div>
+<div class="blame-linea"><span class="blame-num">15</span><span class="blame-texto">información y comunicación, así como a los servicios de radiodifusión y</span></div>
+<div class="blame-linea"><span class="blame-num">16</span><span class="blame-texto">telecomunicaciones, incluido el de banda ancha e Internet. Para tales</span></div>
+<div class="blame-linea"><span class="blame-num">17</span><span class="blame-texto">efectos, el Ejecutivo Federal a través de la dependencia encargada de</span></div>
+<div class="blame-linea"><span class="blame-num">18</span><span class="blame-texto">elaborar y conducir las políticas de telecomunicaciones y radiodifusión,</span></div>
+<div class="blame-linea"><span class="blame-num">19</span><span class="blame-texto">establecerá condiciones de competencia efectiva en la prestación de</span></div>
+<div class="blame-linea"><span class="blame-num">20</span><span class="blame-texto">dichos servicios.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">21</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de los artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos, en materia de telecomunicaciones. · 11 de junio de 2013 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/208.html#006">Decreto 208</a>
+<time class="blame-fecha" datetime="2013-06-11">11 jun 2013</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">22</span><span class="blame-texto">Para efectos de lo dispuesto en el presente artículo se observará lo</span></div>
+<div class="blame-linea"><span class="blame-num">23</span><span class="blame-texto">siguiente:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">24</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#7a3e65">
+<div class="blame-fuente" title="DECRETO por el que se declaran reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la reforma política de la Ciudad de México. · 29 de enero de 2016 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/227.html#006">Decreto 227</a>
+<time class="blame-fecha" datetime="2016-01-29">29 ene 2016</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">25</span><span class="blame-texto">A. Para el ejercicio del derecho de acceso a la información, la</span></div>
+<div class="blame-linea"><span class="blame-num">26</span><span class="blame-texto">   Federación y las entidades federativas, en el ámbito de sus</span></div>
+<div class="blame-linea"><span class="blame-num">27</span><span class="blame-texto">   respectivas competencias, se regirán por los siguientes principios y</span></div>
+<div class="blame-linea"><span class="blame-num">28</span><span class="blame-texto">   bases:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">29</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de transparencia. · 7 de febrero de 2014 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/215.html#006">Decreto 215</a>
+<time class="blame-fecha" datetime="2014-02-07">7 feb 2014</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">30</span><span class="blame-texto">   I. Toda la información en posesión de cualquier autoridad, entidad,</span></div>
+<div class="blame-linea"><span class="blame-num">31</span><span class="blame-texto">      órgano y organismo de los Poderes Ejecutivo, Legislativo y</span></div>
+<div class="blame-linea"><span class="blame-num">32</span><span class="blame-texto">      Judicial, órganos autónomos, partidos políticos, fideicomisos y</span></div>
+<div class="blame-linea"><span class="blame-num">33</span><span class="blame-texto">      fondos públicos, así como de cualquier persona física, moral o</span></div>
+<div class="blame-linea"><span class="blame-num">34</span><span class="blame-texto">      sindicato que reciba y ejerza recursos públicos o realice actos de</span></div>
+<div class="blame-linea"><span class="blame-num">35</span><span class="blame-texto">      autoridad en el ámbito federal, estatal y municipal, es pública y</span></div>
+<div class="blame-linea"><span class="blame-num">36</span><span class="blame-texto">      sólo podrá ser reservada temporalmente por razones de interés</span></div>
+<div class="blame-linea"><span class="blame-num">37</span><span class="blame-texto">      público y seguridad nacional, en los términos que fijen las leyes.</span></div>
+<div class="blame-linea"><span class="blame-num">38</span><span class="blame-texto">      En la interpretación de este derecho deberá prevalecer el</span></div>
+<div class="blame-linea"><span class="blame-num">39</span><span class="blame-texto">      principio de máxima publicidad. Los sujetos obligados deberán</span></div>
+<div class="blame-linea"><span class="blame-num">40</span><span class="blame-texto">      documentar todo acto que derive del ejercicio de sus facultades,</span></div>
+<div class="blame-linea"><span class="blame-num">41</span><span class="blame-texto">      competencias o funciones, la ley determinará los supuestos</span></div>
+<div class="blame-linea"><span class="blame-num">42</span><span class="blame-texto">      específicos bajo los cuales procederá la declaración de</span></div>
+<div class="blame-linea"><span class="blame-num">43</span><span class="blame-texto">      inexistencia de la información.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">44</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica. · 20 de diciembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/268.html#006">Decreto 268</a>
+<time class="blame-fecha" datetime="2024-12-20">20 dic 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">45</span><span class="blame-texto">   II. La información que se refiere a la vida privada y los datos</span></div>
+<div class="blame-linea"><span class="blame-num">46</span><span class="blame-texto">       personales será protegida en los términos y con las excepciones</span></div>
+<div class="blame-linea"><span class="blame-num">47</span><span class="blame-texto">       que fijen las leyes. Para tal efecto, los sujetos obligados</span></div>
+<div class="blame-linea"><span class="blame-num">48</span><span class="blame-texto">       contarán con las facultades suficientes para su atención.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">49</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">50</span><span class="blame-texto">       Por lo que hace a la información relacionada con los datos</span></div>
+<div class="blame-linea"><span class="blame-num">51</span><span class="blame-texto">       personales en posesión de particulares, la ley a la que se</span></div>
+<div class="blame-linea"><span class="blame-num">52</span><span class="blame-texto">       refiere el artículo 90 de esta Constitución determinará la</span></div>
+<div class="blame-linea"><span class="blame-num">53</span><span class="blame-texto">       competencia para conocer de los procedimientos relativos a su</span></div>
+<div class="blame-linea"><span class="blame-num">54</span><span class="blame-texto">       protección, verificación e imposición de sanciones.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">55</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de los artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos, en materia de telecomunicaciones. · 11 de junio de 2013 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/208.html#006">Decreto 208</a>
+<time class="blame-fecha" datetime="2013-06-11">11 jun 2013</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">56</span><span class="blame-texto">   III. Toda persona, sin necesidad de acreditar interés alguno o</span></div>
+<div class="blame-linea"><span class="blame-num">57</span><span class="blame-texto">        justificar su utilización, tendrá acceso gratuito a la</span></div>
+<div class="blame-linea"><span class="blame-num">58</span><span class="blame-texto">        información pública, a sus datos personales o a la rectificación</span></div>
+<div class="blame-linea"><span class="blame-num">59</span><span class="blame-texto">        de éstos.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">60</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica. · 20 de diciembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/268.html#006">Decreto 268</a>
+<time class="blame-fecha" datetime="2024-12-20">20 dic 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">61</span><span class="blame-texto">   IV. Se establecerán mecanismos de acceso a la información pública y</span></div>
+<div class="blame-linea"><span class="blame-num">62</span><span class="blame-texto">       procedimientos de revisión expeditos que se sustanciarán ante las</span></div>
+<div class="blame-linea"><span class="blame-num">63</span><span class="blame-texto">       instancias competentes en los términos que fija esta Constitución</span></div>
+<div class="blame-linea"><span class="blame-num">64</span><span class="blame-texto">       y las leyes.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">65</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de transparencia. · 7 de febrero de 2014 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/215.html#006">Decreto 215</a>
+<time class="blame-fecha" datetime="2014-02-07">7 feb 2014</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">66</span><span class="blame-texto">   V. Los sujetos obligados deberán preservar sus documentos en archivos</span></div>
+<div class="blame-linea"><span class="blame-num">67</span><span class="blame-texto">      administrativos actualizados y publicarán, a través de los medios</span></div>
+<div class="blame-linea"><span class="blame-num">68</span><span class="blame-texto">      electrónicos disponibles, la información completa y actualizada</span></div>
+<div class="blame-linea"><span class="blame-num">69</span><span class="blame-texto">      sobre el ejercicio de los recursos públicos y los indicadores que</span></div>
+<div class="blame-linea"><span class="blame-num">70</span><span class="blame-texto">      permitan rendir cuenta del cumplimiento de sus objetivos y de los</span></div>
+<div class="blame-linea"><span class="blame-num">71</span><span class="blame-texto">      resultados obtenidos.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">72</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de los artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos, en materia de telecomunicaciones. · 11 de junio de 2013 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/208.html#006">Decreto 208</a>
+<time class="blame-fecha" datetime="2013-06-11">11 jun 2013</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">73</span><span class="blame-texto">   VI. Las leyes determinarán la manera en que los sujetos obligados</span></div>
+<div class="blame-linea"><span class="blame-num">74</span><span class="blame-texto">       deberán hacer pública la información relativa a los recursos</span></div>
+<div class="blame-linea"><span class="blame-num">75</span><span class="blame-texto">       públicos que entreguen a personas físicas o morales.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">76</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">77</span><span class="blame-texto">   VII. La inobservancia a las disposiciones en materia de acceso a la</span></div>
+<div class="blame-linea"><span class="blame-num">78</span><span class="blame-texto">        información pública será sancionada en los términos que</span></div>
+<div class="blame-linea"><span class="blame-num">79</span><span class="blame-texto">        dispongan las leyes.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">80</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica. · 20 de diciembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/268.html#006">Decreto 268</a>
+<time class="blame-fecha" datetime="2024-12-20">20 dic 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">81</span><span class="blame-texto">   VIII. Los sujetos obligados deberán promover, respetar, proteger y</span></div>
+<div class="blame-linea"><span class="blame-num">82</span><span class="blame-texto">         garantizar los derechos de acceso a la información pública y a</span></div>
+<div class="blame-linea"><span class="blame-num">83</span><span class="blame-texto">         la protección de datos personales. Las leyes en la materia</span></div>
+<div class="blame-linea"><span class="blame-num">84</span><span class="blame-texto">         determinarán las bases, principios generales y procedimientos</span></div>
+<div class="blame-linea"><span class="blame-num">85</span><span class="blame-texto">         del ejercicio de estos derechos, así como la competencia de las</span></div>
+<div class="blame-linea"><span class="blame-num">86</span><span class="blame-texto">         autoridades de control interno y vigilancia u homólogos en el</span></div>
+<div class="blame-linea"><span class="blame-num">87</span><span class="blame-texto">         ámbito federal y local para conocer de los procedimientos de</span></div>
+<div class="blame-linea"><span class="blame-num">88</span><span class="blame-texto">         revisión contra los actos que emitan los sujetos obligados.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">89</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">90</span><span class="blame-texto">         Los sujetos obligados se regirán por la ley general en materia</span></div>
+<div class="blame-linea"><span class="blame-num">91</span><span class="blame-texto">         de transparencia y acceso a la información pública y protección</span></div>
+<div class="blame-linea"><span class="blame-num">92</span><span class="blame-texto">         de datos personales, en los términos que ésta se emita por el</span></div>
+<div class="blame-linea"><span class="blame-num">93</span><span class="blame-texto">         Congreso de la Unión para establecer las bases, principios</span></div>
+<div class="blame-linea"><span class="blame-num">94</span><span class="blame-texto">         generales y procedimientos del ejercicio de este derecho.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">95</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">96</span><span class="blame-texto">         El ejercicio de este derecho se regirá por los principios de</span></div>
+<div class="blame-linea"><span class="blame-num">97</span><span class="blame-texto">         certeza, legalidad, independencia, imparcialidad, eficacia,</span></div>
+<div class="blame-linea"><span class="blame-num">98</span><span class="blame-texto">         objetividad, profesionalismo, transparencia y máxima</span></div>
+<div class="blame-linea"><span class="blame-num">99</span><span class="blame-texto">         publicidad.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">100</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">101</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">102</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">103</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">104</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#6b5b1f">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de transparencia. · 7 de febrero de 2014 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/215.html#006">Decreto 215</a>
+<time class="blame-fecha" datetime="2014-02-07">7 feb 2014</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">105</span><span class="blame-texto">         La ley establecerá aquella información que se considere</span></div>
+<div class="blame-linea"><span class="blame-num">106</span><span class="blame-texto">         reservada o confidencial.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">107</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#3f6b8a">
+<div class="blame-fuente" title="DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de simplificación orgánica. · 20 de diciembre de 2024 · Claudia Sheinbaum Pardo">
+<a class="blame-insignia" href="../decretos/268.html#006">Decreto 268</a>
+<time class="blame-fecha" datetime="2024-12-20">20 dic 2024</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">108</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">109</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">110</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">111</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">112</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">113</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">114</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">115</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">116</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">117</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">118</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">119</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">120</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">121</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">122</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">123</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">124</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">125</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">126</span><span class="blame-texto">         Se deroga párrafo</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">127</span><span class="blame-texto">&nbsp;</span></div>
+</div>
+</section>
+<section class="blame-bloque" style="--blame-color:#5c4b2f">
+<div class="blame-fuente" title="DECRETO por el que se reforman y adicionan diversas disposiciones de los artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos, en materia de telecomunicaciones. · 11 de junio de 2013 · Enrique Peña Nieto">
+<a class="blame-insignia" href="../decretos/208.html#006">Decreto 208</a>
+<time class="blame-fecha" datetime="2013-06-11">11 jun 2013</time>
+</div>
+<div class="blame-codigo">
+<div class="blame-linea"><span class="blame-num">128</span><span class="blame-texto">B. En materia de radiodifusión y telecomunicaciones:</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">129</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">130</span><span class="blame-texto">   I. El Estado garantizará a la población su integración a la sociedad</span></div>
+<div class="blame-linea"><span class="blame-num">131</span><span class="blame-texto">      de la información y el conocimiento, mediante una política de</span></div>
+<div class="blame-linea"><span class="blame-num">132</span><span class="blame-texto">      inclusión digital universal con metas anuales y sexenales.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">133</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">134</span><span class="blame-texto">   II. Las telecomunicaciones son servicios públicos de interés general,</span></div>
+<div class="blame-linea"><span class="blame-num">135</span><span class="blame-texto">       por lo que el Estado garantizará que sean prestados en</span></div>
+<div class="blame-linea"><span class="blame-num">136</span><span class="blame-texto">       condiciones de competencia, calidad, pluralidad, cobertura</span></div>
+<div class="blame-linea"><span class="blame-num">137</span><span class="blame-texto">       universal, interconexión, convergencia, continuidad, acceso libre</span></div>
+<div class="blame-linea"><span class="blame-num">138</span><span class="blame-texto">       y sin injerencias arbitrarias.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">139</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">140</span><span class="blame-texto">   III. La radiodifusión es un servicio público de interés general, por</span></div>
+<div class="blame-linea"><span class="blame-num">141</span><span class="blame-texto">        lo que el Estado garantizará que sea prestado en condiciones de</span></div>
+<div class="blame-linea"><span class="blame-num">142</span><span class="blame-texto">        competencia y calidad y brinde los beneficios de la cultura a</span></div>
+<div class="blame-linea"><span class="blame-num">143</span><span class="blame-texto">        toda la población, preservando la pluralidad y la veracidad de</span></div>
+<div class="blame-linea"><span class="blame-num">144</span><span class="blame-texto">        la información, así como el fomento de los valores de la</span></div>
+<div class="blame-linea"><span class="blame-num">145</span><span class="blame-texto">        identidad nacional, contribuyendo a los fines establecidos en el</span></div>
+<div class="blame-linea"><span class="blame-num">146</span><span class="blame-texto">        artículo 3o. de esta Constitución.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">147</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">148</span><span class="blame-texto">   IV. Se prohíbe la transmisión de publicidad o propaganda presentada</span></div>
+<div class="blame-linea"><span class="blame-num">149</span><span class="blame-texto">       como información periodística o noticiosa; se establecerán las</span></div>
+<div class="blame-linea"><span class="blame-num">150</span><span class="blame-texto">       condiciones que deben regir los contenidos y la contratación de</span></div>
+<div class="blame-linea"><span class="blame-num">151</span><span class="blame-texto">       los servicios para su transmisión al público, incluidas aquellas</span></div>
+<div class="blame-linea"><span class="blame-num">152</span><span class="blame-texto">       relativas a la responsabilidad de los concesionarios respecto de</span></div>
+<div class="blame-linea"><span class="blame-num">153</span><span class="blame-texto">       la información transmitida por cuenta de terceros, sin afectar la</span></div>
+<div class="blame-linea"><span class="blame-num">154</span><span class="blame-texto">       libertad de expresión y de difusión.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">155</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">156</span><span class="blame-texto">   V. La ley establecerá un organismo público descentralizado con</span></div>
+<div class="blame-linea"><span class="blame-num">157</span><span class="blame-texto">      autonomía técnica, operativa, de decisión y de gestión, que tendrá</span></div>
+<div class="blame-linea"><span class="blame-num">158</span><span class="blame-texto">      por objeto proveer el servicio de radiodifusión sin fines de</span></div>
+<div class="blame-linea"><span class="blame-num">159</span><span class="blame-texto">      lucro, a efecto de asegurar el acceso al mayor número de personas</span></div>
+<div class="blame-linea"><span class="blame-num">160</span><span class="blame-texto">      en cada una de las entidades de la Federación, a contenidos que</span></div>
+<div class="blame-linea"><span class="blame-num">161</span><span class="blame-texto">      promuevan la integración nacional, la formación educativa,</span></div>
+<div class="blame-linea"><span class="blame-num">162</span><span class="blame-texto">      cultural y cívica, la igualdad entre mujeres y hombres, la</span></div>
+<div class="blame-linea"><span class="blame-num">163</span><span class="blame-texto">      difusión de información imparcial, objetiva, oportuna y veraz del</span></div>
+<div class="blame-linea"><span class="blame-num">164</span><span class="blame-texto">      acontecer nacional e internacional, y dar espacio a las obras de</span></div>
+<div class="blame-linea"><span class="blame-num">165</span><span class="blame-texto">      producción independiente, así como a la expresión de la diversidad</span></div>
+<div class="blame-linea"><span class="blame-num">166</span><span class="blame-texto">      y pluralidad de ideas y opiniones que fortalezcan la vida</span></div>
+<div class="blame-linea"><span class="blame-num">167</span><span class="blame-texto">      democrática de la sociedad.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">168</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">169</span><span class="blame-texto">      El organismo público contará con un Consejo Ciudadano con el</span></div>
+<div class="blame-linea"><span class="blame-num">170</span><span class="blame-texto">      objeto de asegurar su independencia y una política editorial</span></div>
+<div class="blame-linea"><span class="blame-num">171</span><span class="blame-texto">      imparcial y objetiva. Será integrado por nueve consejeros</span></div>
+<div class="blame-linea"><span class="blame-num">172</span><span class="blame-texto">      honorarios que serán elegidos mediante una amplia consulta pública</span></div>
+<div class="blame-linea"><span class="blame-num">173</span><span class="blame-texto">      por el voto de dos terceras partes de los miembros presentes de la</span></div>
+<div class="blame-linea"><span class="blame-num">174</span><span class="blame-texto">      Cámara de Senadores o, en sus recesos, de la Comisión Permanente.</span></div>
+<div class="blame-linea"><span class="blame-num">175</span><span class="blame-texto">      Los consejeros desempeñarán su encargo en forma escalonada, por lo</span></div>
+<div class="blame-linea"><span class="blame-num">176</span><span class="blame-texto">      que anualmente serán sustituidos los dos de mayor antigüedad en el</span></div>
+<div class="blame-linea"><span class="blame-num">177</span><span class="blame-texto">      cargo, salvo que fuesen ratificados por el Senado para un segundo</span></div>
+<div class="blame-linea"><span class="blame-num">178</span><span class="blame-texto">      periodo.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">179</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">180</span><span class="blame-texto">      El Presidente del organismo público será designado, a propuesta</span></div>
+<div class="blame-linea"><span class="blame-num">181</span><span class="blame-texto">      del Ejecutivo Federal, con el voto de dos terceras partes de los</span></div>
+<div class="blame-linea"><span class="blame-num">182</span><span class="blame-texto">      miembros presentes de la Cámara de Senadores o, en sus recesos, de</span></div>
+<div class="blame-linea"><span class="blame-num">183</span><span class="blame-texto">      la Comisión Permanente; durará en su encargo cinco años, podrá ser</span></div>
+<div class="blame-linea"><span class="blame-num">184</span><span class="blame-texto">      designado para un nuevo periodo por una sola vez, y sólo podrá ser</span></div>
+<div class="blame-linea"><span class="blame-num">185</span><span class="blame-texto">      removido por el Senado mediante la misma mayoría.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">186</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">187</span><span class="blame-texto">      El Presidente del organismo presentará anualmente a los Poderes</span></div>
+<div class="blame-linea"><span class="blame-num">188</span><span class="blame-texto">      Ejecutivo y Legislativo de la Unión un informe de actividades; al</span></div>
+<div class="blame-linea"><span class="blame-num">189</span><span class="blame-texto">      efecto comparecerá ante las Cámaras del Congreso en los términos</span></div>
+<div class="blame-linea"><span class="blame-num">190</span><span class="blame-texto">      que dispongan las leyes.</span></div>
+<div class="blame-linea blame-vacia"><span class="blame-num">191</span><span class="blame-texto">&nbsp;</span></div>
+<div class="blame-linea"><span class="blame-num">192</span><span class="blame-texto">   VI. La ley establecerá los derechos de los usuarios de</span></div>
+<div class="blame-linea"><span class="blame-num">193</span><span class="blame-texto">       telecomunicaciones, de las audiencias, así como los mecanismos</span></div>
+<div class="blame-linea"><span class="blame-num">194</span><span class="blame-texto">       para su protección.</span></div>
+</div>
+</section>
+</div>
+<p class="blame-nota">La atribución se calcula a partir del historial de git del repositorio de datos; las fe de erratas y aclaraciones aparecen como fuentes propias. <a href="https://github.com/ceyusa/cpeum-decretos" rel="external noreferrer" target="_blank">Código y datos en GitHub ↗</a></p>
+
+</body>
+</html>
