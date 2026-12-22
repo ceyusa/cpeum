@@ -92,7 +92,7 @@ jobs:
           submodules: recursive
 
       - name: Install system dependencies
-        run: sudo apt-get update && sudo apt-get install -y tidy libxml2-utils
+        run: sudo apt-get update && sudo apt-get install -y tidy libxml2-utils minify
 
       - name: Install uv
         uses: astral-sh/setup-uv@v10.4.2
@@ -133,6 +133,9 @@ jobs:
 
       - name: Validate generated SVG charts
         run: xmllint --noout html/graficos/*.svg
+
+      - name: Minify HTML and JavaScript
+        run: minify -q --html-keep-document-tags -r -i html --match '*.html' --match '*.js'
 
       - name: Validate generated HTML
         run: |
