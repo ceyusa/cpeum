@@ -39,7 +39,10 @@ El flujo completo de compilación está documentado y ejecutable localmente
 en `run.sh` (compila el `cpeum.rst` del submódulo en `html/index.html`,
 junto con las páginas de soporte, los diffs de reformas, la trazabilidad
 por párrafo de cada artículo y las gráficas estadísticas). El CI en
-`.github/workflows/main.yml` replica esos pasos sin el servidor HTTP.
+`.github/workflows/main.yml` replica esos pasos sin el servidor HTTP y,
+después de generar los archivos, los minifica (HTML y JavaScript) con el
+paquete Debian [`minify`](https://github.com/tdewolff/minify), antes de
+validar el HTML generado con `tidy`.
 
 ## Scripts
 
